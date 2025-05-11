@@ -80,7 +80,7 @@ def process_directory(directory_path, output_file, filename_prefix, parser_func)
 
 if __name__ == "__main__":
 
-    input_directory = "./search-results"
-    output_csv = "./search-results/arizona_article_data.csv"
+    input_directory = "./article_links"
+    output_csv = "./out/article_data_houston.csv"
 
-    process_directory(input_directory, output_csv, "ari", parse_arizona_file)
+    process_directory(input_directory, output_csv, "_hous", parse_houston_file()
