@@ -63,35 +63,9 @@ def fetch_html_with_respect(url, base_url, output_filename=None, max_retries=3):
     return None
 
 
-def process_article_contents(file_path):
-    with open(file_path, "r", encoding="utf-8") as file:
-        html_content = file.read()
-
-    soup = BeautifulSoup(html_content, "html.parser")
-
-    par_containers = soup.find_all("div", {"class": "lee-article-text"})
-
-    the_ones_we_care_about = []
-    for par_container in par_containers:
-        the_ones_we_care_about.append(par_container)
-        if par_container == soup.find("div", {"class": "lee-article-text first-p"}):
-            the_ones_we_care_about = []
-
-    paragraphs = []
-    for c in the_ones_we_care_about:
-        p = c.find_all("p")
-        paragraphs.extend(p)
-
-    hello =  " ".join(x.contents[0] for x in paragraphs)
-
-    print(hello)
-
-    return hello
-
 
 def something():
     pass
-
 
 def process_directory(directory_path, output_file, filename_prefix, parser_func):
     all_results = []
@@ -113,19 +87,47 @@ def process_directory(directory_path, output_file, filename_prefix, parser_func)
     print(f"Processed {len(all_results)} articles and saved to {output_file}")
 
 
+def process_article_contents(file_path):
+    """
+    given a filepath will extract the html content from that file and parse it using bs4.
+    will return a single string containing the article paragraph
+    """
+    with open(file_path, "r", encoding="utf-8") as file:
+        html_content = file.read()
+
+    soup = BeautifulSoup(html_content, "lxml")
+
+    headline = soup.find("h1", {"class":"headline"}).get_text().strip()
+
+    par_containers = soup.find_all("div", {"class": "lee-article-text"})
+
+    the_ones_we_care_about = []
+    for par_container in par_containers:
+        the_ones_we_care_about.append(par_container)
+        if par_container == soup.find("div", {"class": "lee-article-text first-p"}):
+            the_ones_we_care_about = []
+
+    paragraphs = []
+    for c in the_ones_we_care_about:
+        p = c.find_all("p")
+        paragraphs.extend(p)
+
+    return  {"Headline": headline, "Content": " ".join(x.get_text() for x in paragraphs) }
+
+
 if __name__ == "__main__":
 
     # # input_directory = "./articles"
     # # output_csv = "./articles/article_data.csv"
 
-    article_url = "/news/local/border/article_b384f156-dd22-11ec-8421-6b2c96a47942.html"
+    # article_url = "/news/local/border/article_b384f156-dd22-11ec-8421-6b2c96a47942.html"
 
-    html_content = fetch_html_with_respect(
-        url=article_url,
-        base_url="https://www.tucson.com",
-        output_filename="article_pages/arizona_example_1.html",
-    )
+    # html_content = fetch_html_with_respect(
+    #     url=article_url,
+    #     base_url="https://www.tucson.com",
+    #     output_filename="article_pages/arizona_example_1.html",
+    # )
 
-    hello = process_article_contents(html_content)
+    hello = process_article_contents("./article_pages/arizona_example_1.html")
 
-    # print(hello)
+    print(hello)
