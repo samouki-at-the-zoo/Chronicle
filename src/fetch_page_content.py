@@ -82,7 +82,11 @@ def process_article_contents(file_path):
         p = c.find_all("p")
         paragraphs.extend(p)
 
-    return " ".join(x.contents[0] for x in paragraphs)
+    hello =  " ".join(x.contents[0] for x in paragraphs)
+
+    print(hello)
+
+    return hello
 
 
 def something():
@@ -109,22 +113,19 @@ def process_directory(directory_path, output_file, filename_prefix, parser_func)
     print(f"Processed {len(all_results)} articles and saved to {output_file}")
 
 
-if __name_Waiting 1.07 seconds before request...
-Fetching https://www.houstonchronicle.com/news/houston-texas/houston/article/Dead-migrants-recovered-floating-in-Rio-Grande-17383249.php (Attempt 1/3)...
-Error fetching https://www.houstonchronicle.com/news/houston-texas/houston/article/Dead-migrants-recovered-floating-in-Rio-Grande-17383249.php: 403 Client Error: Forbidden for url: https://www.houstonchronicle.com/news/houston-texas/houston/article/Dead-migrants-recovered-floating-in-Rio-Grande-17383249.php
-Waiting 3 seconds before retrying...
-Waiting 4.45 seconds before request...
-Fetching https://www.houstonchronicle.com/news/houston-texas/houston/article/Dead-migrants-recovered-floating-in-Rio-Grande-17383249.php (Attempt 2/3)... == "__main__":
+if __name__ == "__main__":
 
-    # input_directory = "./articles"
-    # output_csv = "./articles/article_data.csv"
+    # # input_directory = "./articles"
+    # # output_csv = "./articles/article_data.csv"
 
-    article_url = "/news/houston-texas/houston/article/Dead-migrants-recovered-floating-in-Rio-Grande-17383249.php"
+    article_url = "/news/local/border/article_b384f156-dd22-11ec-8421-6b2c96a47942.html"
 
-    text = fetch_html_with_respect(
+    html_content = fetch_html_with_respect(
         url=article_url,
-        base_url="https://www.houstonchronicle.com",
-        output_filename="article_pages/houston_example.html",
+        base_url="https://www.tucson.com",
+        output_filename="article_pages/arizona_example_1.html",
     )
 
-    # hello = process_article_contents(html_content)
+    hello = process_article_contents(html_content)
+
+    # print(hello)
