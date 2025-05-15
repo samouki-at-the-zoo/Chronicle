@@ -1,5 +1,6 @@
 import os
 import csv
+import json
 import requests
 import time
 import random
@@ -7,7 +8,25 @@ from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 
 
-def fetch_html_with_respect(url, base_url, output_filename=None, max_retries=3):
+ERROR = "error"
+OK = "ok"
+
+
+def sleep_for_a_bit():
+    delay = 1 + random.random() * 4
+    print(f"Waiting {delay:.2f} seconds before request...")
+    time.sleep(delay)
+
+
+def write_to_file(output_filename: str, response_text: str):
+    with open(output_filename, "w", encoding="utf-8") as file:
+        file.write(response_text)
+    print(f"Successfully saved HTML to {output_filename}")
+
+
+def fetch_and_store_page_html(
+    id: int, base_url: str, url: str, output_filename: str, max_retries=3, delta=5
+):
 
     session = requests.Session()
 
@@ -27,13 +46,12 @@ def fetch_html_with_respect(url, base_url, output_filename=None, max_retries=3):
     for attempt in range(max_retries):
         try:
 
-            delay = 1 + random.random() * 4
+            delay = 4 + random.random() * 4
             print(f"Waiting {delay:.2f} seconds before request...")
             time.sleep(delay)
 
-            # Make the request
-            print(f"Fetching {full_url} (Attempt {attempt + 1}/{max_retries})...")
-            response = session.get(full_url, timeout=30)
+            print(f"Fetching article_{id} (Attempt {attempt + 1}/{max_retries})...")
+            response = session.get(full_url, timeout=45)
 
             # If we get a 429, wait longer and retry
             if response.status_code == 429:
@@ -42,52 +60,28 @@ def fetch_html_with_respect(url, base_url, output_filename=None, max_retries=3):
                 time.sleep(retry_after)
                 continue
 
-            response.raise_for_status()  # Raise an exception for other 4XX/5XX responses
+            response.raise_for_status()
 
-            # Save the raw HTML to a file if filename is provided
-            if output_filename:
-                with open(output_filename, "w", encoding="utf-8") as file:
-                    file.write(response.text)
-                print(f"Successfully saved HTML from {full_url} to {output_filename}")
+            soup = BeautifulSoup(response.text, "lxml")
+            maybe_headline = soup.find("h1", {"class": "headline"})
+            if not maybe_headline:
+                continue
 
-            # Return the BeautifulSoup object
-            return response.text
+            write_to_file(output_filename, response.text)
+
+            return (OK, (output_filename, full_url))
 
         except requests.exceptions.RequestException as e:
             wait_time = (2**attempt) * 3  # Exponential backoff: 3, 6, 12 seconds
-            print(f"Error fetching {full_url}: {e}")
+            print(f"Error fetching article_{id}: {e}")
             print(f"Waiting {wait_time} seconds before retrying...")
             time.sleep(wait_time)
 
-    print(f"Failed to fetch {full_url} after {max_retries} attempts.")
-    return None
+    print(f"Failed to fetch article_{id} after {max_retries} attempts.")
+    return (ERROR, id)
 
 
-
-def something():
-    pass
-
-def process_directory(directory_path, output_file, filename_prefix, parser_func):
-    all_results = []
-
-    for filename in os.listdir(directory_path):
-        if filename.startswith(filename_prefix) and filename.endswith(".html"):
-            file_path = os.path.join(directory_path, filename)
-            file_results = parser_func(file_path)
-            all_results.extend(file_results)
-
-    with open(output_file, "w", newline="", encoding="utf-8") as csvfile:
-        fieldnames = ["link", "datetime"]
-        writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
-
-        writer.writeheader()
-        for result in all_results:
-            writer.writerow(result)
-
-    print(f"Processed {len(all_results)} articles and saved to {output_file}")
-
-
-def process_article_contents(file_path):
+def process_article_contents(id: int, file_path: str) -> dict[str, str]:
     """
     given a filepath will extract the html content from that file and parse it using bs4.
     will return a single string containing the article paragraph
@@ -97,8 +91,13 @@ def process_article_contents(file_path):
 
     soup = BeautifulSoup(html_content, "lxml")
 
-    headline = soup.find("h1", {"class":"headline"}).get_text().strip()
+    maybe_headline = soup.find("h1", {"class": "headline"})
 
+    if not maybe_headline:
+        print(f"\nFailed to fetch article_{id} content\n")
+        return (ERROR, id)
+
+    headline = maybe_headline.get_text().strip()
     par_containers = soup.find_all("div", {"class": "lee-article-text"})
 
     the_ones_we_care_about = []
@@ -112,22 +111,81 @@ def process_article_contents(file_path):
         p = c.find_all("p")
         paragraphs.extend(p)
 
-    return  {"Headline": headline, "Content": " ".join(x.get_text() for x in paragraphs) }
+    article_content = {
+        "ID": id,
+        "Headline": headline,
+        "Content": " ".join(x.get_text() for x in paragraphs),
+    }
+
+    return (OK, article_content)
+
+
+def pipeline(file_path: str, chunk_id: int, skips=set()):
+    with open(file_path, "r") as f:
+        lines = f.readlines()
+
+    failure_ids = set()
+    success_ids = set()
+    with open(
+        f"./out/arizona_article_contents_{chunk_id}.json", "w", encoding="utf-8"
+    ) as f:
+
+        for idx, line in enumerate(lines[1:]):
+            (id, route, datetime) = line.split(",")
+            id = int(id)
+
+            if id in skips:
+                continue
+
+            res = fetch_and_store_page_html(
+                id=id,
+                base_url="https://www.tucson.com",
+                url=route,
+                output_filename=f"./article_pages/arizona_parsed/article_{id}.html",
+            )
+
+            (status, _) = res
+            if status == ERROR:
+                failure_ids.add(id)
+                continue
+
+            (_, (file_path, full_url)) = res
+            res = process_article_contents(id, file_path)
+
+            (status, _) = res
+            if status == ERROR:
+                failure_ids.add(id)
+                continue
+
+            (_, article_contents) = res
+            article_contents["URL"] = full_url
+            article_contents["Datetime"] = datetime
+
+            print(f"\nID: {id}\tHeadline: {article_contents['Headline']}\n\n")
+
+            json.dump(article_contents, f, ensure_ascii=False, indent=2)
+            success_ids.add(id)
+
+            if idx >= 22:
+                break
+
+    return (success_ids, failure_ids)
 
 
 if __name__ == "__main__":
 
-    # # input_directory = "./articles"
-    # # output_csv = "./articles/article_data.csv"
+    with open("./out/chunk_counter.txt", "r") as f:
+        chunk_id = int(f.readline()) + 1
 
-    # article_url = "/news/local/border/article_b384f156-dd22-11ec-8421-6b2c96a47942.html"
+    with open("./out/success_ids.txt", "r") as f:
+        lines = f.readlines()
 
-    # html_content = fetch_html_with_respect(
-    #     url=article_url,
-    #     base_url="https://www.tucson.com",
-    #     output_filename="article_pages/arizona_example_1.html",
-    # )
+    skips = set(map(int, lines))
 
-    hello = process_article_contents("./article_pages/arizona_example_1.html")
+    (success_ids, _) = pipeline(f"./out/article_data_arizona.csv", chunk_id, skips)
 
-    print(hello)
+    with open("./out/success_ids.txt", "w") as f:
+        f.write("\n".join(map(str, success_ids.union(skips))))
+
+    with open("./out/chunk_counter.txt", "w") as f:
+        f.write(str(chunk_id))
