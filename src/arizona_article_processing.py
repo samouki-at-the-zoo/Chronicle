@@ -6,10 +6,11 @@ from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 from utils import ERROR, OK
 
+ARTICLE_LIST = "./out/arizona/article_data.csv"
+BASE_URL = "https://www.tucson.com"
 
-def fetch_and_store_page_html(
-    id: int, base_url: str, url: str, output_filename: str, max_retries=3, delta=5
-):
+
+def fetch_and_store_page_html(id: int, url: str, max_retries=3):
 
     session = requests.Session()
 
@@ -17,14 +18,14 @@ def fetch_and_store_page_html(
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
         "Accept-Language": "en-US,en;q=0.5",
-        "Referer": base_url,
+        "Referer": BASE_URL,
         "DNT": "1",  # Do Not Track
         "Connection": "keep-alive",
         "Upgrade-Insecure-Requests": "1",
     }
     session.headers.update(headers)
 
-    full_url = urljoin(base_url, url)
+    full_url = urljoin(BASE_URL, url)
 
     for attempt in range(max_retries):
         try:
@@ -99,14 +100,14 @@ def process_article_contents(id: int, file_contents: str) -> dict[str, str]:
     return (OK, article_content)
 
 
-def pipeline(file_path: str, chunk_id: int, skips=set()):
-    with open(file_path, "r") as f:
+def pipeline(chunk_id: int, skips=set()):
+    with open(ARTICLE_LIST, "r") as f:
         lines = f.readlines()
 
     failure_ids = set()
     success_ids = set()
     with open(
-        f"./out/arizona_article_contents_{chunk_id}.json", "w", encoding="utf-8"
+        f"./out/arizona/article_contents_{chunk_id}.json", "w", encoding="utf-8"
     ) as f:
 
         for idx, line in enumerate(lines[1:]):
@@ -116,12 +117,7 @@ def pipeline(file_path: str, chunk_id: int, skips=set()):
             if id in skips:
                 continue
 
-            res = fetch_and_store_page_html(
-                id=id,
-                base_url="https://www.tucson.com",
-                url=route,
-                output_filename=f"./article_pages/arizona_parsed/article_{id}.html",
-            )
+            res = fetch_and_store_page_html(id=id, url=route)
 
             (status, _) = res
             if status == ERROR:
@@ -149,7 +145,7 @@ def pipeline(file_path: str, chunk_id: int, skips=set()):
 
 
 def check_success():
-    with open("./out/success_ids.txt", "r") as f:
+    with open("./out/arizona/success_ids.txt", "r") as f:
         lines = f.readlines()
 
     all = set(range(1, 3601))
@@ -157,24 +153,24 @@ def check_success():
 
     fails = sorted(list(all.difference(skips)))
 
-    with open("./out/fail_ids.txt", "w") as f:
+    with open("./out/arizona/fail_ids.txt", "w") as f:
         for id in fails:
             f.write(f"{id}\n")
 
 
 def main():
-    with open("./out/chunk_counter.txt", "r") as f:
+    with open("./out/arizona/chunk_counter.txt", "r") as f:
         chunk_id = int(f.readline()) + 1
 
-    with open("./out/success_ids.txt", "r") as f:
+    with open("./out/arizona/success_ids.txt", "r") as f:
         lines = f.readlines()
 
     skips = set(map(int, lines))
 
-    (success_ids, _) = pipeline(f"./out/article_data_arizona.csv", chunk_id, skips)
+    (success_ids, _) = pipeline(chunk_id, skips)
 
-    with open("./out/success_ids.txt", "w") as f:
+    with open("./out/arizona/success_ids.txt", "w") as f:
         f.write("\n".join(map(str, success_ids.union(skips))))
 
-    with open("./out/chunk_counter.txt", "w") as f:
+    with open("./out/arizona/chunk_counter.txt", "w") as f:
         f.write(str(chunk_id))
