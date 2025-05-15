@@ -4,9 +4,7 @@ import time
 import random
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin
-
-ERROR = "error"
-OK = "ok"
+from utils import ERROR, OK
 
 
 def fetch_and_store_page_html(
@@ -51,8 +49,6 @@ def fetch_and_store_page_html(
             maybe_headline = soup.find("h1", {"class": "headline"})
             if not maybe_headline:
                 continue
-
-            # write_to_file(output_filename, response.text)
 
             return (OK, (response.text, full_url))
 
