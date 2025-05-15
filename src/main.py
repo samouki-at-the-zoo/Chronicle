@@ -67,9 +67,9 @@ def fetch_and_store_page_html(
             if not maybe_headline:
                 continue
 
-            write_to_file(output_filename, response.text)
+            # write_to_file(output_filename, response.text)
 
-            return (OK, (output_filename, full_url))
+            return (OK, (response.text, full_url))
 
         except requests.exceptions.RequestException as e:
             wait_time = (2**attempt) * 3  # Exponential backoff: 3, 6, 12 seconds
@@ -81,15 +81,13 @@ def fetch_and_store_page_html(
     return (ERROR, id)
 
 
-def process_article_contents(id: int, file_path: str) -> dict[str, str]:
+def process_article_contents(id: int, file_contents: str) -> dict[str, str]:
     """
-    given a filepath will extract the html content from that file and parse it using bs4.
+    given the contents of an html file will parse it using bs4.
     will return a single string containing the article paragraph
     """
-    with open(file_path, "r", encoding="utf-8") as file:
-        html_content = file.read()
 
-    soup = BeautifulSoup(html_content, "lxml")
+    soup = BeautifulSoup(file_contents, "lxml")
 
     maybe_headline = soup.find("h1", {"class": "headline"})
 
@@ -149,8 +147,8 @@ def pipeline(file_path: str, chunk_id: int, skips=set()):
                 failure_ids.add(id)
                 continue
 
-            (_, (file_path, full_url)) = res
-            res = process_article_contents(id, file_path)
+            (_, (file_contents, full_url)) = res
+            res = process_article_contents(id, file_contents)
 
             (status, _) = res
             if status == ERROR:
@@ -166,14 +164,24 @@ def pipeline(file_path: str, chunk_id: int, skips=set()):
             json.dump(article_contents, f, ensure_ascii=False, indent=2)
             success_ids.add(id)
 
-            if idx >= 22:
-                break
-
     return (success_ids, failure_ids)
 
 
-if __name__ == "__main__":
+def check_success():
+    with open("./out/success_ids.txt", "r") as f:
+        lines = f.readlines()
 
+    all = set(range(1, 3601))
+    skips = set(map(int, lines))
+
+    fails = sorted(list(all.difference(skips)))
+
+    with open("./out/fail_ids.txt", "w") as f:
+        for id in fails:
+            f.write(f"{id}\n")
+
+
+def main():
     with open("./out/chunk_counter.txt", "r") as f:
         chunk_id = int(f.readline()) + 1
 
@@ -189,3 +197,7 @@ if __name__ == "__main__":
 
     with open("./out/chunk_counter.txt", "w") as f:
         f.write(str(chunk_id))
+
+
+if __name__ == "__main__":
+    main()
