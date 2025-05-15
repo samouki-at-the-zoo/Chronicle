@@ -200,4 +200,25 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+
+    all_article_contents = []
+    for article in os.listdir("./article_pages/arizona_parsed/"):
+
+        with open(f"./article_pages/arizona_parsed/{article}", "r") as f:
+            id = int(article.split("_")[1].split(".")[0])
+            file_contents = f.read()
+            res = process_article_contents(id, file_contents)
+            (status, _) = res
+            if status == ERROR:
+                print(f"Failed to process article_{id} content")
+                continue
+            (_, article_contents) = res
+            (_, article_contents) = res
+
+            article_contents["URL"] = "something"
+            article_contents["Datetime"] = "sometime"
+            all_article_contents.append(article_contents)
+
+    with open("./out/arizona_article_contents_all.json", "w", encoding="utf-8") as f:
+        json.dump(all_article_contents, f, ensure_ascii=False, indent=2)
+        print(f"Successfully saved {len(all_article_contents)} articles to JSON file")
