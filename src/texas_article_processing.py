@@ -184,25 +184,23 @@ def pipeline(chunk_id: int, skips=set()):
     return (success_ids, failure_ids)
 
 
+def find_invalid_links():
+    ids = set()
+    for file in os.listdir("./article_pages/texas_tribune_parsed"):
+        ids.add(file.split(".")[0].split("_")[-1])
+
+    with open("./out/texas/article_data.csv", "r") as f:
+        lines = f.readlines()
+        header = lines[0]
+
+    with open("./out/texas/article_data_invalid.csv", "w") as f:
+        f.write(header)
+        for line in lines[1:]:
+            if line.split(",")[0] in ids:
+                f.write(line)
+
+
 def main():
-    # base_url = "https://www.texastribune.org"
-    # # url = "/2022/06/28/texas-migrant-deaths-smuggling/"
-    # url = "/about/staff/julian-aguilar/?page=48"
-    # full_url = urljoin(base_url, url)
-    # output_filename = "./article_pages/texas_tribune_parsed/article_1.html"
-
-    # id = 42
-    # res = fetch_and_store_page_html(id, base_url, full_url, output_filename)
-    # (status, _) = res
-    # if status == ERROR:
-    #     print("Error fetching article")
-    #     return
-    # # with open("./article_pages/texas_tribune_parsed/article_1.html", "r") as f:
-    # #     page = f.read()
-
-    # (_, (page, full_url)) = res
-    # process_article(id, page, full_url)
-
     with open("./out/texas/chunk_counter.txt", "r") as f:
         chunk_id = int(f.readline()) + 1
 
