@@ -36,7 +36,6 @@ def parse_documents_1(input_file, output_file):
                 {
                     "Datetime": convert_datetime_to_iso(datetime),
                     "Headline": headline,
-                    "Newspaper": newspaper,
                     "Content": body_part,
                 }
             )
@@ -80,7 +79,6 @@ def parse_documents_2(input_file, output_file):
                 {
                     "Datetime": date_object.year,
                     "Headline": headline,
-                    "Newspaper": newspaper,
                     "Content": body_part,
                 }
             )
