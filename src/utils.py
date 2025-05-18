@@ -15,3 +15,14 @@ def write_to_file(output_filename: str, response_text: str):
     with open(output_filename, "w", encoding="utf-8") as file:
         file.write(response_text)
     print(f"Successfully saved HTML to {output_filename}")
+
+
+def next_step():
+    action = input("\ncontinue? y/n\t").strip()
+    print()
+    while action not in ["y", "n"]:
+        print("Invalid choice: ")
+        action = input("continue? y/n\t")
+        print()
+
+    return action == "y"

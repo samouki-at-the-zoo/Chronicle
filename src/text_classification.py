@@ -1,21 +1,37 @@
 import os
 import time
+import json
+from dotenv import load_dotenv
 import openai
 from openai import OpenAI
-import pandas as pd
-import numpy as np
-import json
 from output_errors import OpenaiError as E
-from prompt import system_prompt
+
+
+load_dotenv()
+
 
 MODEL = "gpt-4"
-MAX_TOKENS = 8000
-WAIT_TIME = 0.8
+MAX_CONTEXT_LENGTH = 8192
+MAX_COMPLETION_TOKENS = 1000
+MAX_INPUT_TOKENS = MAX_CONTEXT_LENGTH - MAX_COMPLETION_TOKENS
 
-client = OpenAI(api_key=os.environ["OPEN_AI_KEY"])
 
+def analyze_message(
+    text, instruction=system_prompt, model="gpt-4", temperature=0.2, max_tokens=1000
+):
+    """
+    Send text to OpenAI's API for analysis using the specified model and system instruction.
 
-def analyze_message(text, instruction, model="gpt-4", temperature=0.2):
+    Args:
+        text: The text content to analyze (in this case, JSON-formatted articles)
+        instruction: The system prompt that defines the task
+        model: The OpenAI model to use (default: gpt-4)
+        temperature: Controls randomness (lower = more deterministic)
+        max_tokens: Maximum tokens in the completion (default: 1000)
+
+    Returns:
+        The model's response text
+    """
     print(f"Analyzing message...")
 
     response = None
@@ -24,25 +40,25 @@ def analyze_message(text, instruction, model="gpt-4", temperature=0.2):
 
     while failed:
         try:
-            client.chat.completions.create(
+            # Use the provided max_tokens parameter
+            response = client.chat.completions.create(
                 model=model,
                 temperature=temperature,
+                max_tokens=max_tokens,  # Using the parameter value
                 messages=[
                     {
                         "role": "system",
-                        "content": f"'{instruction}'",
-                    },  # The system instruction tells the bot how it is supposed to behave
+                        "content": instruction,
+                    },
                     {
                         "role": "user",
-                        "content": f"'{text}'",
-                    },  # This provides the text to be analyzed.
+                        "content": text,
+                    },
                 ],
             )
             failed = False
 
-        # Handle errors.
-        # If the API gets an error, perhaps because it is overwhelmed, we wait 10 seconds and then we try again.
-        # We do this 10 times, and then we give up.
+        # Handle errors
         except openai.APIError as e:
             E.api_error(e)
 
@@ -74,10 +90,17 @@ def analyze_message(text, instruction, model="gpt-4", temperature=0.2):
             E.exceeded_rate_limit(e)
             pass
 
-        # If the text is too long, we truncate it and try again. Note that if you get this error, you probably want to chunk your texts.
+        # If the text is too long, we truncate it and try again
         except openai.InvalidRequestError as e:
-            # Shorten request text
+            # Log the error
             E.invalid_request(e)
+
+            # If it's a token limit error, print additional information
+            if "maximum context length" in str(e):
+                print(
+                    f"Token limit exceeded. Consider reducing batch size or shortening system prompt."
+                )
+
             time.sleep(5)
             words = text.split()
             num_words_to_remove = round(len(words) * 0.1)
@@ -86,8 +109,12 @@ def analyze_message(text, instruction, model="gpt-4", temperature=0.2):
             failed = True
 
         except Exception as e:
-            print(f"Caught unhandled error.")
-            pass
+            print(f"Caught unhandled error: {e}")
+            failed = True
+            tries += 1
+            if tries >= 10:
+                raise e
+            time.sleep(10)
 
     result = ""
     for choice in response.choices:
@@ -96,22 +123,34 @@ def analyze_message(text, instruction, model="gpt-4", temperature=0.2):
     return result
 
 
-def pipeline(chunk_size=10, round=1):
-    # we have a bunch of articles
-    # we want to chunk them up for classification
-    start = 10 * (round - 1)
-    end = start + chunk_size
+def pipeline(articles, max_completion_tokens=1000):
+    """Process a batch of articles through the classification pipeline."""
+    batch_size = len(articles)
+    print(f"Sending batch of {batch_size} articles to GPT-4...")
 
-    with open("./out/arizona/article_content.json", "r", encoding="utf-8") as f:
-        data = json.load()
+    # Convert the articles to JSON and send to GPT-4
+    res = analyze_message(
+        json.dumps(articles), system_prompt, MODEL, 0.2, max_completion_tokens
+    )
 
-        for idx in range(0, len(data), chunk_size):
-            yield data[idx : idx + chunk_size]
+    # Save the classifications to a file
+    timestamp = time.strftime("%Y%m%d-%H%M%S")
+    output_dir = "./out/texas"
+    os.makedirs(output_dir, exist_ok=True)
+    output_file = f"{output_dir}/classifications_batch_{batch_size}_{timestamp}.json"
 
-    # we will take 10 articles from a list
-    # and send those over to chatGPT
-    # we will get a response of up to 10 article classifications
-    # we will write those out to a CSV
+    try:
+        with open(output_file, "w") as f:
+            f.write(res)
+        print(f"Saved classifications to {output_file}")
+    except Exception as e:
+        print(f"Error saving classifications: {e}")
+        print("Classification results:")
+        print(res)
 
-    # continue on to the next chunk
-    ...
+    # Add a delay to avoid rate limiting
+    wait_time = WAIT_TIME * 10
+    print(f"Waiting {wait_time} seconds before next batch...")
+    time.sleep(wait_time)
+
+    return res
