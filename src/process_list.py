@@ -83,4 +83,4 @@ if __name__ == "__main__":
     input_directory = "./article_links"
     output_csv = "./out/article_data_houston.csv"
 
-    process_directory(input_directory, output_csv, "_hous", parse_houston_file()
+    process_directory(input_directory, output_csv, "_hous", parse_houston_file)

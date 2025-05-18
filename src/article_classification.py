@@ -99,7 +99,7 @@ def filter_article_fields(article):
 
 
 def process_articles_in_batches(
-    config, file_path, token_buffer=200, resume=True, interactive=False
+    config, token_buffer=200, resume=True, interactive=False
 ):
     """
     Process articles in dynamically sized batches based on token limits.
@@ -123,8 +123,8 @@ def process_articles_in_batches(
     print(f"Total context limit: {MAX_CONTEXT_LENGTH} tokens")
     print(f"Reserved for completion: {MAX_COMPLETION_TOKENS} tokens")
 
-    print(f"\nLoading articles from {file_path}...")
-    with open(file_path, "r") as f:
+    print(f"\nLoading articles from {config.DATA_FILE}...")
+    with open(config.DATA_FILE, "r") as f:
         all_articles = json.load(f)
 
     processed_ids = get_processed_article_ids(config) if resume else set()
@@ -280,15 +280,15 @@ def analyze_message(text, model="gpt-4", temperature=0.2, max_tokens=1000):
         # Handle errors
         except openai.APIError as e:
             E.api_error(e)
-            return (ERROR, [])
+            return (ERROR, None)
 
         except openai.APIConnectionError as e:
             E.failed_to_connect(e)
-            return (ERROR, [])
+            return (ERROR, None)
 
         except openai.RateLimitError as e:
             E.exceeded_rate_limit(e)
-            return (ERROR, [])
+            return (ERROR, None)
 
         # If the text is too long, we truncate it and try again
         except openai.InvalidRequestError as e:
@@ -299,11 +299,11 @@ def analyze_message(text, model="gpt-4", temperature=0.2, max_tokens=1000):
                 print(
                     f"Token limit exceeded. Consider reducing batch size or shortening system prompt."
                 )
-            return (ERROR, [])
+            return (ERROR, None)
 
         except Exception as e:
             print(f"Caught unhandled error: {e}")
-            return (ERROR, [])
+            return (ERROR, None)
 
     result = ""
     for choice in response.choices:

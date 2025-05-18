@@ -61,29 +61,3 @@ For each relevant article, create an entry in a list. Each entry should be a dic
 Note:
 Not all articles will be relevant. If the article does not mention deaths associated with migrant crossings, you do not need to classify it.  Exclude it from the output. It is especially important that general crime, death of border agents, and migrant deaths in detention centers are excluded.  Do not include any additional text, reasoning, or justification. Only list the id and classifications exactly as specified.
 """
-
-
-# long_system_prompt = f"""
-# {short_system_prompt}
-
-# Example input:
-
-# [
-#     {
-#         "ID": 1,
-#         "Headline": "Migrant dies in Border Patrol custody in Douglas",
-#         "Content": "A migrant has been killed by a Border Patrol agent in downtown Douglas, the second migrant death in a use-of-force incident this year in the border community involving the agency. The Mexican national was in Border Patrol custody a few blocks from the border, about 12:43 a.m. Tuesday. He died during a use-of-force incident, according to a statement from U.S. Customs and Border Protection. It gave no more details about how the man died. The Department of Homeland Security's Office of the Inspector General, Customs and Border Protection's Office of Professional Responsibility, the Douglas Police Department and the Federal Bureau of Investigation responded to the scene, the statement said. The FBI and CBP's Office of Professional Responsibility are investigating. In the past, such incidents were often investigated by Border Patrol's controversial Critical Incident Teams. CBP Commissioner Chris Magnus, however, announced earlier this month those teams would be disbanded in October. Similar use-of-force cases would be handled by the department's Office of Professional Responsibility. The man's body was taken to the Pima County Medical Examiner for an autopsy. The Consulate of Mexico in Douglas demanded an exhaustive investigation into the incident to clarify the facts and hold the agent accountable, if appropriate. "The government of Mexico regrets the incident in which a person lost his life at the hands of a Border Patrol agent," the consulate said in a tweet on Tuesday. In the previous incident, Border Patrol Agent Kendrek Bybee Staheli shot and killed a 32-year-old father of three from Puebla, Mexico, Carmelo Cruz Marcos, on Feb. 19, in a remote canyon about 30 miles northeast of Douglas. Staheli said that Cruz was about to throw a rock and he feared for his life. Cruz's family called for an independent investigation of the incident by the FBI and retained an attorney who called on Border Patrol to answer questions about how the agent failed to de-escalate the situation, why the use of force was deadly, and why the investigation into the shooting was not started until the next day. The Cochise County Attorney's Office declined to prosecute , saying there was insufficient evidence to contradict the agent's explanation of the events. Staheli's actions appear to be justified under Arizona laws on self-defense and use of deadly force by an officer, Cochise County Attorney Brian McIntyre wrote in a May 6 letter to the Cochise County Sheriff's Department. The letter was also the first time officials publicly released the agent's name. Officials have not released the identity of the agent in Tuesday's incident. The Mexican Consulate says the man who died was from Chiapas. They are in touch with his family and are helping repatriate his remains. The consul said they could not release the man's identity because of Mexican privacy laws. Consul Ricardo Pineda Albarrán said the man hurt himself jumping over the border fence. He was apprehended by the Border Patrol agent, who took him to the Copper Queen Community Hospital in Douglas. While at the hospital, the man apparently fled and had some sort of altercation with the Border Patrol agent, which resulted in his death, Pineda said. It's very important for the family and for the Consulate to get the details that led to this event, Pineda said."The government of Mexico regrets the death of a compatriot and condemns any act of violence against migrants," a news release said."
-#     },
-#     ...
-# ]
-
-# Example output:
-
-# [
-#     {
-#         "ID": 1,
-#         "Classifications": [6]
-#     },
-#     ...
-# ]
-# """
