@@ -2,7 +2,6 @@ import os
 import json
 import time
 import tiktoken
-from main import FAILED_ARTICLES_FILE, OUTPUT_DIR, PROCESSED_ARTICLES_FILE
 from utils import next_step, OK, ERROR
 from dotenv import load_dotenv
 from prompt import SYSTEM_PROMPT
@@ -12,34 +11,22 @@ from output_errors import OpenaiError as E
 
 load_dotenv()
 
+
 client = OpenAI(api_key=os.getenv("OPEN_AI_KEY"))
 
 
-class Config:
-    def __init__(self, model, max_context_length, max_completion_tokens):
-        self.model = model
-        self.max_context_length = max_context_length
-        self.max_completion_tokens = max_completion_tokens
-        self.max_input_tokens = max_context_length - max_completion_tokens
-        self.wait_time = 5
-        self.token_buffer = 200
-        self.resume = True
-        self.interactive = False
+class ClassificationConfig:
+    def __init__(
+        self, data_file, output_dir, processed_articles_file, failed_articles_file
+    ):
+        self.DATA_FILE = data_file
+        self.OUTPUT_DIR = output_dir
+        self.PROCESSED_ARTICLES_FILE = processed_articles_file
+        self.FAILED_ARTICLES_FILE = failed_articles_file
 
     def __str__(self):
-        """String representation showing all config values"""
-        return (
-            f"Config(model={self.model}, max_context_length={self.max_context_length}, "
-            f"max_completion_tokens={self.max_completion_tokens}, "
-            f"max_input_tokens={self.max_input_tokens}, wait_time={self.wait_time})"
-        )
+        return f"ClassificationConfig(data_file={self.DATA_FILE}, output_dir={self.OUTPUT_DIR}, processed_articles_file={self.PROCESSED_ARTICLES_FILE}, failed_articles_file={self.FAILED_ARTICLES_FILE})"
 
-
-config = Config(
-    model="gpt-4",
-    max_context_length=8192,
-    max_completion_tokens=1000,
-)
 
 MODEL = "gpt-4"
 MAX_CONTEXT_LENGTH = 8192
@@ -73,32 +60,32 @@ def num_tokens_from_string(string: str, model=MODEL) -> int:
     return num_tokens
 
 
-def get_processed_article_ids():
+def get_processed_article_ids(config):
     """Read the processed articles file and return a set of processed IDs."""
-    if not os.path.exists(PROCESSED_ARTICLES_FILE):
+    if not os.path.exists(config.PROCESSED_ARTICLES_FILE):
         return set()
 
-    with open(PROCESSED_ARTICLES_FILE, "r") as f:
+    with open(config.PROCESSED_ARTICLES_FILE, "r") as f:
         return set(int(line.strip()) for line in f if line.strip().isdigit())
 
 
-def log_processed_articles(article_ids):
+def log_processed_articles(config, article_ids):
     """Log processed article IDs to a file."""
-    os.makedirs(os.path.dirname(PROCESSED_ARTICLES_FILE), exist_ok=True)
+    os.makedirs(os.path.dirname(config.PROCESSED_ARTICLES_FILE), exist_ok=True)
 
-    processed_ids = get_processed_article_ids()
+    processed_ids = get_processed_article_ids(config)
     processed_ids.update(article_ids)
 
-    with open(PROCESSED_ARTICLES_FILE, "w") as f:
+    with open(config.PROCESSED_ARTICLES_FILE, "w") as f:
         for article_id in sorted(processed_ids):
             f.write(f"{article_id}\n")
 
 
-def log_failed_article(article_id):
+def log_failed_article(config, article_id):
     """Log a failed article ID to a file."""
-    os.makedirs(os.path.dirname(FAILED_ARTICLES_FILE), exist_ok=True)
+    os.makedirs(os.path.dirname(config.FAILED_ARTICLES_FILE), exist_ok=True)
 
-    with open(FAILED_ARTICLES_FILE, "a") as f:
+    with open(config.FAILED_ARTICLES_FILE, "a") as f:
         f.write(f"{article_id}\n")
 
 
@@ -112,7 +99,7 @@ def filter_article_fields(article):
 
 
 def process_articles_in_batches(
-    file_path, token_buffer=200, resume=True, interactive=False
+    config, file_path, token_buffer=200, resume=True, interactive=False
 ):
     """
     Process articles in dynamically sized batches based on token limits.
@@ -140,7 +127,7 @@ def process_articles_in_batches(
     with open(file_path, "r") as f:
         all_articles = json.load(f)
 
-    processed_ids = get_processed_article_ids() if resume else set()
+    processed_ids = get_processed_article_ids(config) if resume else set()
     if processed_ids:
         print(f"Skipping {len(processed_ids)} already processed articles")
 
@@ -164,7 +151,7 @@ def process_articles_in_batches(
                 f"\nWarning: Article {article.get('ID', 'unknown')} is too large ({article_tokens} tokens) to fit in a single batch."
             )
             print("Logging as failed and skipping this article.")
-            log_failed_article(article["ID"])
+            log_failed_article(config, article["ID"])
             continue
 
         # If adding this article would exceed our token limit, process the current batch
@@ -187,13 +174,13 @@ def process_articles_in_batches(
             batch_ids = [a["ID"] for a in current_batch]
 
             try:
-                log_processed_articles(batch_ids)
-                pipeline(current_batch, MAX_COMPLETION_TOKENS)
+                log_processed_articles(config, batch_ids)
+                pipeline(config, current_batch, MAX_COMPLETION_TOKENS)
 
             except Exception as e:
                 print(f"Error processing batch: {e}")
                 for article_id in batch_ids:
-                    log_failed_article(article_id)
+                    log_failed_article(config, article_id)
 
             processed_count += len(current_batch)
             print(
@@ -226,14 +213,14 @@ def process_articles_in_batches(
         batch_ids = [a["ID"] for a in current_batch]
 
         try:
-            log_processed_articles(batch_ids)
-            pipeline(current_batch, MAX_COMPLETION_TOKENS)
+            log_processed_articles(config, batch_ids)
+            pipeline(config, current_batch, MAX_COMPLETION_TOKENS)
 
         except Exception as e:
             print(f"Error processing batch: {e}")
 
             for article_id in batch_ids:
-                log_failed_article(article_id)
+                log_failed_article(config, article_id)
 
         processed_count += len(current_batch)
         print(
@@ -244,11 +231,11 @@ def process_articles_in_batches(
         f"\nProcessing complete. {processed_count}/{total_articles} articles processed."
     )
 
-    with open(FAILED_ARTICLES_FILE, "r") as f:
+    with open(config.FAILED_ARTICLES_FILE, "r") as f:
         failed_ids = [line.strip() for line in f if line.strip()]
     if failed_ids:
         print(
-            f"Note: {len(failed_ids)} articles failed processing. See {FAILED_ARTICLES_FILE}"
+            f"Note: {len(failed_ids)} articles failed processing. See {config.FAILED_ARTICLES_FILE}"
         )
 
 
@@ -269,7 +256,6 @@ def analyze_message(text, model="gpt-4", temperature=0.2, max_tokens=1000):
     print(f"Analyzing message...")
 
     response = None
-    tries = 0
     failed = True
 
     while failed:
@@ -326,7 +312,7 @@ def analyze_message(text, model="gpt-4", temperature=0.2, max_tokens=1000):
     return (OK, result)
 
 
-def pipeline(articles, max_completion_tokens=1000):
+def pipeline(config, articles, max_completion_tokens=1000):
     """Process a batch of articles through the classification pipeline."""
     batch_size = len(articles)
     print(f"Sending batch of {batch_size} articles to GPT-4...")
@@ -339,7 +325,7 @@ def pipeline(articles, max_completion_tokens=1000):
         return
 
     timestamp = time.strftime("%Y%m%d-%H%M%S")
-    output_file = f"{OUTPUT_DIR}/batch_{timestamp}.json"
+    output_file = f"{config.OUTPUT_DIR}/batch_{timestamp}.json"
 
     try:
         with open(output_file, "w") as f:

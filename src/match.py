@@ -28,7 +28,7 @@ def slugify(text):
     return text
 
 
-to_year = lambda x: datetime.strptime(x[:19], "%Y-%m-%dT%H:%M:%S").year
+to_date = lambda x: datetime.strptime(x[:19], "%Y-%m-%dT%H:%M:%S").strftime("%d-%m-%Y")
 
 to_labels = lambda x: {f"Label_{i+1}": 1 if i in x else 0 for i in range(10)}
 
@@ -40,7 +40,7 @@ def process_classifications(config):
     article_map = {
         article["ID"]: {
             "Headline": article["Headline"],
-            "Date": to_year(article["Datetime"]),
+            "Date": to_date(article["Datetime"]),
         }
         for article in all_articles
     }
@@ -49,9 +49,13 @@ def process_classifications(config):
     for file in sorted(os.listdir(config.OUTPUT_DIR)):
         if file.startswith("batch_"):
             with open(f"{config.OUTPUT_DIR}/{file}", "r") as tmp:
-                batch_classifications = json.load(tmp)
-                if type(batch_classifications) == type([]):
-                    all_classifications.extend(batch_classifications)
+                try:
+                    batch_classifications = json.load(tmp)
+                    if type(batch_classifications) == type([]):
+                        all_classifications.extend(batch_classifications)
+                except json.JSONDecodeError:
+                    print(f"Error decoding JSON from file: {file}")
+                    continue
 
     processed_data = [
         {
@@ -64,4 +68,4 @@ def process_classifications(config):
         for a in all_classifications
     ]
 
-    pd.DataFrame(processed_data).to_csv("output.csv", index=False)
+    pd.DataFrame(processed_data).to_csv(f"{config.OUTPUT_DIR}/output.csv", index=False)
