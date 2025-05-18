@@ -44,4 +44,5 @@ sandiego__match_config = MatchConfig(
 )
 
 if __name__ == "__main__":
-    process_classifications(sandiego__match_config)
+    # process_classifications(sandiego__match_config)
+    print("ok")
