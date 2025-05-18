@@ -1,4 +1,4 @@
-short_system_prompt = """
+SYSTEM_PROMPT = """
 Your task is to identify and classify the explanation(s) for migrant deaths on the US-Mexico border as presented in an article from an American newspaper.
 Classify the explanations according to the following categories (more than one label may apply):
 

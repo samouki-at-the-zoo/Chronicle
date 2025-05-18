@@ -2,9 +2,9 @@ import os
 import json
 import time
 import tiktoken
-from utils import next_step
+from utils import next_step, OK, ERROR
 from dotenv import load_dotenv
-from prompt import short_system_prompt
+from prompt import SYSTEM_PROMPT
 import openai
 from openai import OpenAI
 from output_errors import OpenaiError as E
@@ -12,19 +12,23 @@ from output_errors import OpenaiError as E
 load_dotenv()
 
 client = OpenAI(api_key=os.getenv("OPEN_AI_KEY"))
+
+
 MODEL = "gpt-4"
 MAX_CONTEXT_LENGTH = 8192
 MAX_COMPLETION_TOKENS = 1000
 MAX_INPUT_TOKENS = MAX_CONTEXT_LENGTH - MAX_COMPLETION_TOKENS
 WAIT_TIME = 5
 
+DATA_FILE = "./out/texas/article_content.json"
+OUTPUT_DIR = "./out/texas/classifications"
+PROCESSED_ARTICLES_FILE = "./out/texas/processed_articles.txt"
+FAILED_ARTICLES_FILE = "./out/texas/failed_articles.txt"
+
 
 def num_tokens_from_messages(messages, model=MODEL) -> int:
     """Return the number of tokens used by a list of messages."""
-    try:
-        encoding = tiktoken.encoding_for_model(model)
-    except KeyError:
-        encoding = tiktoken.get_encoding("cl100k_base")
+    encoding = tiktoken.encoding_for_model(model)
 
     tokens_per_message = 3
     tokens_per_name = 1
@@ -47,7 +51,47 @@ def num_tokens_from_string(string: str, model=MODEL) -> int:
     return num_tokens
 
 
-def process_articles_in_batches(file_path, system_prompt, token_buffer=200):
+def get_processed_article_ids():
+    """Read the processed articles file and return a set of processed IDs."""
+    if not os.path.exists(PROCESSED_ARTICLES_FILE):
+        return set()
+
+    with open(PROCESSED_ARTICLES_FILE, "r") as f:
+        return set(int(line.strip()) for line in f if line.strip().isdigit())
+
+
+def log_processed_articles(article_ids):
+    """Log processed article IDs to a file."""
+    os.makedirs(os.path.dirname(PROCESSED_ARTICLES_FILE), exist_ok=True)
+
+    processed_ids = get_processed_article_ids()
+    processed_ids.update(article_ids)
+
+    with open(PROCESSED_ARTICLES_FILE, "w") as f:
+        for article_id in sorted(processed_ids):
+            f.write(f"{article_id}\n")
+
+
+def log_failed_article(article_id):
+    """Log a failed article ID to a file."""
+    os.makedirs(os.path.dirname(FAILED_ARTICLES_FILE), exist_ok=True)
+
+    with open(FAILED_ARTICLES_FILE, "a") as f:
+        f.write(f"{article_id}\n")
+
+
+def filter_article_fields(article):
+    """Keep only the necessary fields for classification."""
+    return {
+        "ID": article["ID"],
+        "Headline": article["Headline"],
+        "Content": article["Content"],
+    }
+
+
+def process_articles_in_batches(
+    file_path, token_buffer=200, resume=True, interactive=False
+):
     """
     Process articles in dynamically sized batches based on token limits.
 
@@ -55,15 +99,14 @@ def process_articles_in_batches(file_path, system_prompt, token_buffer=200):
         file_path: Path to the JSON file containing articles
         system_prompt: The system prompt to use for classification
         token_buffer: Buffer tokens to avoid hitting the exact limit
+        resume: If True, skip already processed articles
     """
-
     messages = [
-        {"role": "system", "content": system_prompt},
+        {"role": "system", "content": SYSTEM_PROMPT},
         {"role": "user", "content": "[]"},
     ]
 
     base_tokens = num_tokens_from_messages(messages)
-
     available_tokens = MAX_INPUT_TOKENS - base_tokens - token_buffer
 
     print(f"System prompt and message overhead uses approximately {base_tokens} tokens")
@@ -71,29 +114,38 @@ def process_articles_in_batches(file_path, system_prompt, token_buffer=200):
     print(f"Total context limit: {MAX_CONTEXT_LENGTH} tokens")
     print(f"Reserved for completion: {MAX_COMPLETION_TOKENS} tokens")
 
-    print(f"Loading articles from {file_path}...")
+    print(f"\nLoading articles from {file_path}...")
     with open(file_path, "r") as f:
         all_articles = json.load(f)
 
-    total_articles = len(all_articles)
-    print(f"Loaded {total_articles} articles")
+    processed_ids = get_processed_article_ids() if resume else set()
+    if processed_ids:
+        print(f"Skipping {len(processed_ids)} already processed articles")
+
+    articles_to_process = [a for a in all_articles if a["ID"] not in processed_ids]
+    total_articles = len(articles_to_process)
+    print(f"Processing {total_articles} articles\n")
 
     processed_count = 0
     current_batch = []
     current_batch_tokens = 0
 
-    for article in all_articles:
-        article_json = json.dumps(article)
+    for article in articles_to_process:
+
+        filtered_article = filter_article_fields(article)
+        article_json = json.dumps(filtered_article)
         article_tokens = num_tokens_from_string(article_json)
 
-        # if this would be the first article in the batch but it's already too large
+        # If this would be the first article in the batch but it's already too large
         if not current_batch and article_tokens > available_tokens:
             print(
-                f"Warning: Article {article.get('ID', 'unknown')} is too large ({article_tokens} tokens) to fit in a single batch."
+                f"\nWarning: Article {article.get('ID', 'unknown')} is too large ({article_tokens} tokens) to fit in a single batch."
             )
-            print("Skipping this article. Consider truncating its content.")
+            print("Logging as failed and skipping this article.")
+            log_failed_article(article["ID"])
             continue
 
+        # If adding this article would exceed our token limit, process the current batch
         if current_batch and (
             current_batch_tokens + article_tokens + 10 > available_tokens
         ):
@@ -101,45 +153,65 @@ def process_articles_in_batches(file_path, system_prompt, token_buffer=200):
             batch_json = json.dumps(current_batch)
             final_message_tokens = num_tokens_from_messages(
                 [
-                    {"role": "system", "content": system_prompt},
+                    {"role": "system", "content": SYSTEM_PROMPT},
                     {"role": "user", "content": batch_json},
                 ]
             )
 
             print(
-                f"Processing batch of {len(current_batch)} articles (est. {final_message_tokens} input tokens)"
+                f"\nProcessing batch of {len(current_batch)} articles (est. {final_message_tokens+1000} input tokens)"
             )
 
-            result = pipeline(current_batch, system_prompt, MAX_COMPLETION_TOKENS)
+            batch_ids = [a["ID"] for a in current_batch]
+
+            try:
+                log_processed_articles(batch_ids)
+                pipeline(current_batch, MAX_COMPLETION_TOKENS)
+
+            except Exception as e:
+                print(f"Error processing batch: {e}")
+                for article_id in batch_ids:
+                    log_failed_article(article_id)
 
             processed_count += len(current_batch)
             print(
                 f"Progress: {processed_count}/{total_articles} articles processed ({processed_count/total_articles*100:.2f}%)"
             )
 
-            if not next_step():
+            if interactive and not next_step():
                 print("Processing stopped by user")
                 break
 
             current_batch = []
             current_batch_tokens = 0
 
-        current_batch.append(article)
+        current_batch.append(filtered_article)
         current_batch_tokens += article_tokens + 10
 
     if current_batch:
         batch_json = json.dumps(current_batch)
         final_message_tokens = num_tokens_from_messages(
             [
-                {"role": "system", "content": system_prompt},
+                {"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": batch_json},
             ]
         )
 
         print(
-            f"Processing final batch of {len(current_batch)} articles (est. {final_message_tokens} input tokens)"
+            f"\nProcessing final batch of {len(current_batch)} articles (est. {final_message_tokens} input tokens)"
         )
-        result = pipeline(current_batch, system_prompt, MAX_COMPLETION_TOKENS)
+
+        batch_ids = [a["ID"] for a in current_batch]
+
+        try:
+            log_processed_articles(batch_ids)
+            pipeline(current_batch, MAX_COMPLETION_TOKENS)
+
+        except Exception as e:
+            print(f"Error processing batch: {e}")
+
+            for article_id in batch_ids:
+                log_failed_article(article_id)
 
         processed_count += len(current_batch)
         print(
@@ -147,11 +219,18 @@ def process_articles_in_batches(file_path, system_prompt, token_buffer=200):
         )
 
     print(
-        f"Processing complete. {processed_count}/{total_articles} articles processed."
+        f"\nProcessing complete. {processed_count}/{total_articles} articles processed."
     )
 
+    with open(FAILED_ARTICLES_FILE, "r") as f:
+        failed_ids = [line.strip() for line in f if line.strip()]
+    if failed_ids:
+        print(
+            f"Note: {len(failed_ids)} articles failed processing. See {FAILED_ARTICLES_FILE}"
+        )
 
-def analyze_message(text, instruction, model="gpt-4", temperature=0.2, max_tokens=1000):
+
+def analyze_message(text, model="gpt-4", temperature=0.2, max_tokens=1000):
     """
     Send text to OpenAI's API for analysis using the specified model and system instruction.
 
@@ -180,7 +259,7 @@ def analyze_message(text, instruction, model="gpt-4", temperature=0.2, max_token
                 messages=[
                     {
                         "role": "system",
-                        "content": instruction,
+                        "content": SYSTEM_PROMPT,
                     },
                     {
                         "role": "user",
@@ -193,34 +272,15 @@ def analyze_message(text, instruction, model="gpt-4", temperature=0.2, max_token
         # Handle errors
         except openai.APIError as e:
             E.api_error(e)
-
-            if tries < 10:
-                E.api_error_retry(e)
-                failed = True
-                tries += 1
-                time.sleep(10)
-            else:
-                E.api_error_too_many_exceptions(e)
-                raise e
-
-        except openai.ServiceUnavailableError as e:
-            E.service_unavailable(e)
-
-            if tries < 10:
-                E.service_unavailable_retry(e)
-                failed = True
-                tries += 1
-                time.sleep(10)
-            else:
-                E.service_unavailable_too_many_exceptions(e)
-                raise e
+            return (ERROR, [])
 
         except openai.APIConnectionError as e:
             E.failed_to_connect(e)
-            pass
+            return (ERROR, [])
+
         except openai.RateLimitError as e:
             E.exceeded_rate_limit(e)
-            pass
+            return (ERROR, [])
 
         # If the text is too long, we truncate it and try again
         except openai.InvalidRequestError as e:
@@ -231,60 +291,51 @@ def analyze_message(text, instruction, model="gpt-4", temperature=0.2, max_token
                 print(
                     f"Token limit exceeded. Consider reducing batch size or shortening system prompt."
                 )
-
-            time.sleep(5)
-            words = text.split()
-            num_words_to_remove = round(len(words) * 0.1)
-            remaining_words = words[:-num_words_to_remove]
-            text = " ".join(remaining_words)
-            failed = True
+            return (ERROR, [])
 
         except Exception as e:
             print(f"Caught unhandled error: {e}")
-            failed = True
-            tries += 1
-            if tries >= 10:
-                raise e
-            time.sleep(10)
+            return (ERROR, [])
 
     result = ""
     for choice in response.choices:
         result += choice.message.content
 
-    return result
+    return (OK, result)
 
 
-def pipeline(articles, system_prompt, max_completion_tokens=1000):
+def pipeline(articles, max_completion_tokens=1000):
     """Process a batch of articles through the classification pipeline."""
     batch_size = len(articles)
     print(f"Sending batch of {batch_size} articles to GPT-4...")
 
-    # todo: remove unnecessary article properties
-    res = analyze_message(
-        json.dumps(articles), system_prompt, MODEL, 0.2, max_completion_tokens
+    (status, data) = analyze_message(
+        json.dumps(articles), MODEL, 0.2, max_completion_tokens
     )
 
+    if status == ERROR:
+        return
+
     timestamp = time.strftime("%Y%m%d-%H%M%S")
-    output_dir = "./out/texas"
-    os.makedirs(output_dir, exist_ok=True)
-    output_file = f"{output_dir}/classifications_batch_{batch_size}_{timestamp}.json"
+    output_file = f"{OUTPUT_DIR}/batch_{timestamp}.json"
 
     try:
         with open(output_file, "w") as f:
-            f.write(res)
+            f.write(data)
         print(f"Saved classifications to {output_file}")
+
     except Exception as e:
         print(f"Error saving classifications: {e}")
         print("Classification results:")
-        print(res)
+        print(data)
 
     wait_time = WAIT_TIME
     print(f"Waiting {wait_time} seconds before next batch...")
     time.sleep(wait_time)
 
-    return res
+    return data
 
 
 if __name__ == "__main__":
 
-    process_articles_in_batches("./out/texas/article_content.json", short_system_prompt)
+    process_articles_in_batches(DATA_FILE)
