@@ -1,34 +1,10 @@
-import argparse
-import os
-from utils.utils import next_step
+from utils.utils import data_exists, next_step, parse_args
 
 from classification.match import MatchConfig, export_classification_results
 from classification.article_classification import (
     ClassificationConfig,
     classify_in_batches,
 )
-
-
-def parse_args():
-    parser = argparse.ArgumentParser(description="Process newspaper articles")
-    parser.add_argument(
-        "--continue",
-        dest="continue_processing",
-        action="store_true",
-        help="Continue processing without confirmation",
-    )
-    return parser.parse_args()
-
-
-def data_exists():
-    newspapers = ["texas", "arizona", "sandiego"]
-    for newspaper in newspapers:
-        processed_path = f"./out/{newspaper}/processed_articles.txt"
-        if os.path.exists(processed_path):
-            with open(processed_path, "r") as f:
-                if f.read().strip():
-                    return True
-    return False
 
 
 texas__classification_config = ClassificationConfig(
@@ -99,18 +75,17 @@ if __name__ == "__main__":
 
     print("Finished article classification")
 
-    # After processing articles, we now process classifications
-    print("Starting classification processing")
+    # Export classification results
+    print("Starting article classification export")
 
-    print(f"Processing {texas__match_config.NEWSPAPER} classifications")
+    print(f"Exporting {texas__match_config.NEWSPAPER} articles")
     export_classification_results(texas__match_config)
 
-    print(f"Processing {arizona__match_config.NEWSPAPER} classifications")
+    print(f"Exporting {arizona__match_config.NEWSPAPER} articles")
     export_classification_results(arizona__match_config)
 
-    print(f"Processing {sandiego__match_config.NEWSPAPER} classifications")
+    print(f"Exporting {sandiego__match_config.NEWSPAPER} articles")
     export_classification_results(sandiego__match_config)
 
-    print("Finished classification processing")
-
+    print("Finished article classification export")
     print("ok")

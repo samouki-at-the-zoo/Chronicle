@@ -98,7 +98,9 @@ def filter_article_fields(article):
     }
 
 
-def classify_in_batches(config, token_buffer=200, resume=True, interactive=False):
+def classify_in_batches(
+    config, token_buffer=200, resume=True, interactive=False, max_articles=None
+):
     """
     Process articles in dynamically sized batches based on token limits.
 
@@ -130,6 +132,9 @@ def classify_in_batches(config, token_buffer=200, resume=True, interactive=False
         print(f"Skipping {len(processed_ids)} already processed articles")
 
     articles_to_process = [a for a in all_articles if a["ID"] not in processed_ids]
+    if max_articles:
+        articles_to_process = articles_to_process[:max_articles]
+
     total_articles = len(articles_to_process)
     print(f"Processing {total_articles} articles\n")
 

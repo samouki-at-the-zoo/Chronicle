@@ -42,19 +42,19 @@ Classification results are matched with the original articles and compiled into 
 
 1. Clone this repository
 2. Install dependencies using UV:
-    ```
-    uv pip install -e .
-    ```
+```bash
+uv pip install -e .
+```
 or to create a virtual environment:
-    ```
-    uv venv
-    source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-    uv pip install -e .
-    ```
+```bash
+uv venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+uv pip install -e .
+```
 3. Create a `.env` file in the project root with your OpenAI API key:
-   ```
-   OPEN_AI_KEY=your_openai_api_key_here
-   ```
+```
+OPEN_AI_KEY=your_openai_api_key_here
+```
 
 ## Running the Pipeline
 
@@ -106,15 +106,15 @@ python src/arizona_article_processing.py
 If you already have the article data and just want to run classification:
 
 ```bash
-
+python src/classify.py
 ```
 
-#### Results Processing Only
+#### Export Classification Results Only
 
 If you have already classified articles and just want to compile results:
 
 ```bash
-
+python  src/export.py
 ```
 
 ## Output Structure

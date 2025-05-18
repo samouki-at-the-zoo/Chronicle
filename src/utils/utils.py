@@ -1,5 +1,7 @@
 import random
 import time
+import os
+import argparse
 
 ERROR = "error"
 OK = "ok"
@@ -26,3 +28,25 @@ def next_step(message="continue?"):
         print()
 
     return action == "y"
+
+
+def parse_args():
+    parser = argparse.ArgumentParser(description="Process newspaper articles")
+    parser.add_argument(
+        "--continue",
+        dest="continue_processing",
+        action="store_true",
+        help="Continue processing without confirmation",
+    )
+    return parser.parse_args()
+
+
+def data_exists():
+    newspapers = ["texas", "arizona", "sandiego"]
+    for newspaper in newspapers:
+        processed_path = f"./out/{newspaper}/processed_articles.txt"
+        if os.path.exists(processed_path):
+            with open(processed_path, "r") as f:
+                if f.read().strip():
+                    return True
+    return False
