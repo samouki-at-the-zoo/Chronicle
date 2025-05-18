@@ -16,7 +16,7 @@ MODEL = "gpt-4"
 MAX_CONTEXT_LENGTH = 8192
 MAX_COMPLETION_TOKENS = 1000
 MAX_INPUT_TOKENS = MAX_CONTEXT_LENGTH - MAX_COMPLETION_TOKENS
-WAIT_TIME = 0.8
+WAIT_TIME = 5
 
 
 def num_tokens_from_messages(messages, model=MODEL) -> int:
@@ -110,7 +110,7 @@ def process_articles_in_batches(file_path, system_prompt, token_buffer=200):
                 f"Processing batch of {len(current_batch)} articles (est. {final_message_tokens} input tokens)"
             )
 
-            result = pipeline(current_batch, MAX_COMPLETION_TOKENS)
+            result = pipeline(current_batch, system_prompt, MAX_COMPLETION_TOKENS)
 
             processed_count += len(current_batch)
             print(
@@ -139,7 +139,7 @@ def process_articles_in_batches(file_path, system_prompt, token_buffer=200):
         print(
             f"Processing final batch of {len(current_batch)} articles (est. {final_message_tokens} input tokens)"
         )
-        result = pipeline(current_batch, MAX_COMPLETION_TOKENS)
+        result = pipeline(current_batch, system_prompt, MAX_COMPLETION_TOKENS)
 
         processed_count += len(current_batch)
         print(
@@ -259,12 +259,11 @@ def pipeline(articles, system_prompt, max_completion_tokens=1000):
     batch_size = len(articles)
     print(f"Sending batch of {batch_size} articles to GPT-4...")
 
-    # Convert the articles to JSON and send to GPT-4
+    # todo: remove unnecessary article properties
     res = analyze_message(
         json.dumps(articles), system_prompt, MODEL, 0.2, max_completion_tokens
     )
 
-    # Save the classifications to a file
     timestamp = time.strftime("%Y%m%d-%H%M%S")
     output_dir = "./out/texas"
     os.makedirs(output_dir, exist_ok=True)
@@ -279,8 +278,7 @@ def pipeline(articles, system_prompt, max_completion_tokens=1000):
         print("Classification results:")
         print(res)
 
-    # Add a delay to avoid rate limiting
-    wait_time = WAIT_TIME * 10
+    wait_time = WAIT_TIME
     print(f"Waiting {wait_time} seconds before next batch...")
     time.sleep(wait_time)
 
