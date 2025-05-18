@@ -4,7 +4,7 @@ import time
 import random
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin
-from utils import ERROR, OK
+from utils.utils import ERROR, OK
 
 ARTICLE_LIST = "./out/arizona/article_data.csv"
 BASE_URL = "https://www.tucson.com"

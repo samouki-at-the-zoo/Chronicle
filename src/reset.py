@@ -1,5 +1,7 @@
 import os
 
+from utils.utils import next_step
+
 
 def recursive_delete(path):
     """Recursively delete a directory and its contents."""
@@ -17,16 +19,17 @@ def recursive_delete(path):
 
 
 def reset():
+    warning = "WARNING: This will delete all processed data, classifications, and progress files."
+    print(warning)
+
+    print("All processing will need to start from the beginning.")
+    if not next_step("Are you sure you want to reset all data?"):
+        print("Reset cancelled.")
+        return False
+
+    print("Proceeding with reset...")
+
     for dir in os.listdir("./out"):
-        # for each directory
-        # delete the file called `processed_articles.txt`
-        # delete the file called `failed_articles.txt`
-        # delete the directory called `classifications`
-
-        # create new directory called `classifications`
-        # create new file called `processed_articles.txt`
-        # create new file called `failed_articles.txt`
-
         dir_path = os.path.join("./out", dir)
         if os.path.isdir(dir_path):
             # delete the file called `processed_articles.txt`

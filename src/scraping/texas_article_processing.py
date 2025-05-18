@@ -6,7 +6,7 @@ import json
 from bs4 import BeautifulSoup
 from datetime import datetime as dt
 from urllib.parse import urljoin
-from utils import write_to_file, ERROR, OK
+from utils.utils import write_to_file, ERROR, OK
 
 
 BASE_URL = "https://www.texastribune.org"

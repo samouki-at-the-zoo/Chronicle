@@ -17,8 +17,8 @@ def write_to_file(output_filename: str, response_text: str):
     print(f"Successfully saved HTML to {output_filename}")
 
 
-def next_step():
-    action = input("\ncontinue? y/n\t").strip()
+def next_step(message="continue?"):
+    action = input(f"\{message} y/n\t").strip()
     print()
     while action not in ["y", "n"]:
         print("Invalid choice: ")

@@ -1,13 +1,13 @@
 import os
 import json
 import time
-import tiktoken
-from utils import next_step, OK, ERROR
 from dotenv import load_dotenv
-from prompt import SYSTEM_PROMPT
 import openai
 from openai import OpenAI
-from output_errors import OpenaiError as E
+import tiktoken
+from utils.utils import next_step, OK, ERROR
+from classification.prompt import SYSTEM_PROMPT
+from classification.output_errors import OpenaiError as E
 
 load_dotenv()
 
@@ -98,9 +98,7 @@ def filter_article_fields(article):
     }
 
 
-def process_articles_in_batches(
-    config, token_buffer=200, resume=True, interactive=False
-):
+def classify_in_batches(config, token_buffer=200, resume=True, interactive=False):
     """
     Process articles in dynamically sized batches based on token limits.
 

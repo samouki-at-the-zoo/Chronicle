@@ -35,7 +35,7 @@ to_labels = lambda x: {
 }
 
 
-def process_classifications(config):
+def export_classification_results(config):
     with open(config.DATA_FILE, "r") as f:
         all_articles = json.load(f)
 
