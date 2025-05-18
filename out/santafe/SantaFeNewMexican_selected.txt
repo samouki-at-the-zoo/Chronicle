@@ -1,13 +1,15 @@
+<<Start of Document>>
 'Deadliest single place on the border'
 The Santa Fe New Mexican
 March 16, 2025 Sunday
 
 
-Copyright 2025 The Santa Fe New Mexican All Rights Reserved
-Section: A; Pg. 5
-Length: 577 words
-Byline: Margaret O'Hara , mohara@sfnewmexican.com
-Body
+<<Copyright>>
+2025 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½A; Pg. 5
+Length:ï¿½577 words
+Byline:ï¿½Margaret O'Hara , mohara@sfnewmexican.com
+<<Body>>
 
 
 Migrants crossing through the El Paso Sector of the U.S. border, 264 miles along West Texas and New Mexico, often face rough terrain in remote, arid stretches, with myriad dangers.
@@ -20,26 +22,28 @@ Each red dot on the map represents a migrant's death.
 There's one near Albuquerque, one near Alamogordo, one near Truth or Consequences.
 They grow more prevalent in New Mexico's southwestern corner, speckling parts of Hidalgo, Grant and Luna counties.
 And they morph into a solid line of red along the Rio Grande, from Sunland Park to the eastern outskirts of El Paso.
-All told, the El Paso Sector Migrant Death Database includes 599 deaths from 2008 to late 2024, with more than 300 in Doña Ana County. The database logs more than 80 sets of skeletal remains, including dozens in Doña Ana, Luna and Hidalgo counties.
+All told, the El Paso Sector Migrant Death Database includes 599 deaths from 2008 to late 2024, with more than 300 in Doï¿½a Ana County. The database logs more than 80 sets of skeletal remains, including dozens in Doï¿½a Ana, Luna and Hidalgo counties.
 The map represents "thousands of hours of work," said Bryce Peterson, a volunteer with No More Deaths and one of the map's primary data gatherers.
 It's updated regularly. Though the database contains migrant deaths from more than a decade ago, its most recent additions come from late 2024.
 When compared to data from other sections of the U.S.-Mexico border, the El Paso database reveals a worrisome pattern, Peterson said: The area is "the deadliest single place on the border."
 "It's this very small area that's essentially just the suburbs of El Paso where just unbelievable amounts of people are dying," he said.
 Most of the deaths - nearly half - are the result of environmental exposure, according to the data. Nearly 100 stemmed from water-related incidents, while more than two dozen more were the result of falls from border barriers.
-A little over half of the deaths were among young adults, people ages 18 to 35. Overall, men outnumber women 3-to-2, though the numbers are close to even in Doña Ana County, where search groups have discovered an increasing number of migrant remains in the desert near Santa Teresa.
+A little over half of the deaths were among young adults, people ages 18 to 35. Overall, men outnumber women 3-to-2, though the numbers are close to even in Doï¿½a Ana County, where search groups have discovered an increasing number of migrant remains in the desert near Santa Teresa.
 Peterson attributed the area's high death count to desperation, a high number of migrants - especially women and people from countries other than Mexico - who planned to apply for legal asylum but had to change course.
 "It seems like a place where people get sick of waiting," he said.
 El Paso Sector by the numbers
 264 Miles of border
 176 Deaths logged in fiscal year 2024
 599 Deaths logged since 2008
-300+ Deaths logged in Doña Ana County since 2008
+300+ Deaths logged in Doï¿½a Ana County since 2008
 80+ Skeletal remains discovered
 
-Load-Date: March 16, 2025
 
 
-End of Document
+
+
+<<Start of Document>>
+
 
 
 
@@ -48,75 +52,76 @@ The Santa Fe New Mexican
 March 16, 2025 Sunday
 
 
-Copyright 2025 The Santa Fe New Mexican All Rights Reserved
-Section: A; Pg. 1
-Length: 3707 words
-Byline: André Salkin and Margaret O'Hara , asalkin@sfnewmexican.commohara@sfnewmexican.com
-Body
+<<Copyright>>
+2025 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½A; Pg. 1
+Length:ï¿½3707 words
+Byline:ï¿½Andrï¿½ Salkin and Margaret O'Hara , asalkin@sfnewmexican.commohara@sfnewmexican.com
+<<Body>>
 
 
 Dead in the Desert Unrecovered remains in New Mexico's borderlands
-Volunteers have found dozens of sites with human remains near the border in Doña Ana County, but after reporting sightings to authorities, many of the bones — likely from migrants who died seeking a better life — are still there
+Volunteers have found dozens of sites with human remains near the border in Doï¿½a Ana County, but after reporting sightings to authorities, many of the bones ï¿½ likely from migrants who died seeking a better life ï¿½ are still there
 SANTA TERESA
 The rosary hung from a branch of mesquite, its light blue beads swaying in the breeze.
 The site was a few miles from the U.S.-Mexico border. It wasn't far from paved roads, a truck stop, the city of El Paso.
 But amid the sand and shrubs - all of them too short, too scrawny or too dense to offer any shelter - the populated world seemed to melt away.
-The blue rosary marked a spot in the desert where searchers found an identification card. It spelled out a woman's name in thick black letters: Ada Guadalupe López Montoya, 33, born in El Salvador.
+The blue rosary marked a spot in the desert where searchers found an identification card. It spelled out a woman's name in thick black letters: Ada Guadalupe Lï¿½pez Montoya, 33, born in El Salvador.
 A team of volunteers from Arizona-based Battalion Search and Rescue, which combs the borderlands of Arizona and New Mexico for lost and missing migrants as well as human remains, found bones nearby.
 Nearly two months later, many of the bones were still there.
-It's a troublingly common occurrence, said James Holeman, 59, a part-time Silver City resident and one of the leaders of Battalion Search and Rescue, which organizes monthly searches. In just over a year, the organization found more than two dozen such sites in the Southern New Mexico desert - enough to make Holeman call the area "an open graveyard" - and reported them to the Doña Ana County Sheriff's Office.
-The remains, believed to be those of migrants, would be among hundreds of migrant deaths logged in the El Paso region since 2008, including more than 300 in Doña Ana County. It's an area that has seen at least a hundred migrant deaths annually in recent years, according to humanitarian aid groups and U.S. Customs and Border Protection.
+It's a troublingly common occurrence, said James Holeman, 59, a part-time Silver City resident and one of the leaders of Battalion Search and Rescue, which organizes monthly searches. In just over a year, the organization found more than two dozen such sites in the Southern New Mexico desert - enough to make Holeman call the area "an open graveyard" - and reported them to the Doï¿½a Ana County Sheriff's Office.
+The remains, believed to be those of migrants, would be among hundreds of migrant deaths logged in the El Paso region since 2008, including more than 300 in Doï¿½a Ana County. It's an area that has seen at least a hundred migrant deaths annually in recent years, according to humanitarian aid groups and U.S. Customs and Border Protection.
 Bryce Peterson, a volunteer with the nonprofit No More Deaths, helps gather data to track migrant deaths in the region. With 599 fatalities recorded since 2008 and 176 in fiscal year 2024 alone, he calls it the deadliest stretch of the southern U.S. border.
-His group's El Paso Sector Migrant Death Database logged more than 80 sets of skeletal remains between 2008 and 2024, including dozens in Doña Ana, Luna and Hidalgo counties.
+His group's El Paso Sector Migrant Death Database logged more than 80 sets of skeletal remains between 2008 and 2024, including dozens in Doï¿½a Ana, Luna and Hidalgo counties.
 Battalion Search and Rescue doesn't directly report its findings to No More Deaths' database, Holeman said, though its reports to OMI could be included in the source data.
 Holeman believes "there are hundreds and hundreds and hundreds more out there yet undiscovered."
 He and other searchers say the local sheriff's office and the New Mexico Office of the Medical Investigator haven't done enough to collect, catalog and - to the extent possible - identify the remains they have discovered so far. They are deeply troubled by what they see as inaction by authorities to properly address the scattered human remains and raise concerns about whether the lives lost - those of migrants - are considered a low priority by state and local officials.
 "Is there a distinction here between these bones and ... Santa Fe bones?" Holeman wondered.
 Chris Ramirez, an OMI spokesperson, wrote in an email that field investigators and transport teams "do their very best" to properly collect and convey remains to Albuquerque for postmortem medical examinations.
 But, he noted, the rugged, remote landscape and abundant wildlife pose challenges for the agency.
-Meanwhile, Doña Ana County Sheriff Kim Stewart, in an email to The New Mexican, acknowledged tension between her office and Battalion searchers.
+Meanwhile, Doï¿½a Ana County Sheriff Kim Stewart, in an email to The New Mexican, acknowledged tension between her office and Battalion searchers.
 She takes issue with the group's methods, saying it "has not been cooperative or very forthcoming with information" and has contributed to the "contamination of these sites."
 "Battalion SAR is not a highly trained, reputable group," Stewart wrote.
-She also accused Battalion Search and Rescue of planting human remains in the Doña Ana County desert.
+She also accused Battalion Search and Rescue of planting human remains in the Doï¿½a Ana County desert.
 "Frankly, we don't know if a bone or bones have been brought from other locations and photographed after being deposited randomly," she wrote.
 A journey ends in tragedy
-For Holeman, López Montoya's identification card was the latest in a string of grim discoveries.
+For Holeman, Lï¿½pez Montoya's identification card was the latest in a string of grim discoveries.
 But it ultimately led to OMI collecting some of the remains at the site, which the searchers believe may have been hers.
-After López Montoya went missing, her loved ones reached out to Armadillos Ni Un Migrante Menos, a California-based humanitarian organization that amplifies families' searches for missing loved ones online and searches for migrants' remains.
+After Lï¿½pez Montoya went missing, her loved ones reached out to Armadillos Ni Un Migrante Menos, a California-based humanitarian organization that amplifies families' searches for missing loved ones online and searches for migrants' remains.
 Missing persons posters are a regular sight on the Armadillos' Facebook page, as are photos and videos depicting human remains. Spectators cheer on the group from the comments section and express support for families, offering written condolences and prayer emojis.
-Armadillos posted a missing person flyer on Facebook featuring López Montoya in July 2023.
+Armadillos posted a missing person flyer on Facebook featuring Lï¿½pez Montoya in July 2023.
 Battalion Search and Rescue - which had found the site containing her identification, a cellphone and other personal items, along with a set of human remains in August 2024 - had learned of Armadillos' effort and saw the post about the missing Salvadoran woman.
 "I heard about this missing persons thing," Holeman said. He reached out to Cesar Ortigoza, the Armadillos' leader, and provided information about the Santa Teresa discovery. "I said, 'This is your woman,' you know. ... We found this two months ago. September, October, November. They didn't pick it up. It's still out there."
-Ortigoza, 51, of San Diego was determined to ensure authorities properly responded to the report of human remains that could be López Montoya's; he booked a Nov. 15 flight to El Paso.
+Ortigoza, 51, of San Diego was determined to ensure authorities properly responded to the report of human remains that could be Lï¿½pez Montoya's; he booked a Nov. 15 flight to El Paso.
 He arrived at the Southern New Mexico site outside El Paso on Nov. 16 and notified OMI again about the remains, and waited for investigators to arrive.
 "We were gonna stay there until [OMI] came over and picked them up. So that's what we did," Ortigoza said, adding they showed up a few hours later.
 It took most of the day, he said, for the team to recover most of the site's remains.
 Ortigoza livestreamed a video of the operation on the Armadillos' Facebook page, something the group commonly does.
-He left the blue rosary in López Montoya's memory.
-Her family tuned in to the live video and reacted with disbelief at López Montoya's personal effects, such as a pair of pants draped over a mesquite shrub.
+He left the blue rosary in Lï¿½pez Montoya's memory.
+Her family tuned in to the live video and reacted with disbelief at Lï¿½pez Montoya's personal effects, such as a pair of pants draped over a mesquite shrub.
 "What did you do to get those - those belongings - and put them there to make a video?" they asked Ortigoza on the live video.
 "[They] said that we had planted this - the evidence," he said.
-The New Mexican had hoped to contact López Montoya's family members, but Ortigoza said they objected to the release of their information.
-López Montoya initially had no intention of crossing the border through New Mexico's desert corridor, Ortigoza said. The family's Facebook post, written in Spanish, noted she had planned to cross the border at Ciudad Juárez and go to El Paso.
+The New Mexican had hoped to contact Lï¿½pez Montoya's family members, but Ortigoza said they objected to the release of their information.
+Lï¿½pez Montoya initially had no intention of crossing the border through New Mexico's desert corridor, Ortigoza said. The family's Facebook post, written in Spanish, noted she had planned to cross the border at Ciudad Juï¿½rez and go to El Paso.
 This was at least her second attempt to enter the U.S. - though her reasons for embarking on the journeys remain unclear.
 Documents from the First Court of Judgment in Santa Ana, El Salvador, allege she was the victim of human trafficking in 2012, when she and a person suspected of being a "coyote" were stopped while trying to cross into Guatemala, with a final destination of the U.S.
 Her family reportedly had paid a coyote, or border guide, to help her make the journey. Still, he initially faced a criminal charge of trafficking.
-The case ultimately was dismissed due to lack of evidence; López Montoya might have refused to testify, fearing she would become the target of criminal gangs in El Salvador for identifying the man.
+The case ultimately was dismissed due to lack of evidence; Lï¿½pez Montoya might have refused to testify, fearing she would become the target of criminal gangs in El Salvador for identifying the man.
 Her trek from El Salvador likely wasn't an easy one. Evidence suggests she was a victim of extortion along the way: Her family received a call saying she would be killed if they didn't transfer money, Ortigoza said.
-Migrants - particularly women - are often targeted for extortion, sexual violence and other crimes, said Gabriela Romero, an attorney with Derechos Humanos Integrales en Acción, a Ciudad Juárez-based organization that provides migrants with free legal representation.
+Migrants - particularly women - are often targeted for extortion, sexual violence and other crimes, said Gabriela Romero, an attorney with Derechos Humanos Integrales en Acciï¿½n, a Ciudad Juï¿½rez-based organization that provides migrants with free legal representation.
 Romero said criminal groups have found profit potential in the extortion of migrants' families - especially relatives in the U.S. - making threats of torture, sexual violence and death of their loved one.
-As many as 6 in 10 migrant women face extortion in Mexico, said Miriam González Sánchez, a spokesperson for El Instituto para las Mujeres en la Migración, a Mexico-based organization that advocates for migrant women.
+As many as 6 in 10 migrant women face extortion in Mexico, said Miriam Gonzï¿½lez Sï¿½nchez, a spokesperson for El Instituto para las Mujeres en la Migraciï¿½n, a Mexico-based organization that advocates for migrant women.
 Sexual violence, too, is on the rise against migrants, Romero said.
 Doctors Without Borders, a nonprofit that provides international crisis medical care, documented such a rise in a February 2024 report. Its teams in the border cities of Matamoros and Reynosa found a 70% increase in sexual assault consultations in the last three months of 2023 compared to the three months prior. January 2024's caseload was higher than in any month in 2023, the report said.
-But so few crimes against women end in a conviction, González Sánchez said. "If you add the layer of being a migrant, it becomes a complete lack of access to justice for migrant women" in Mexico.
+But so few crimes against women end in a conviction, Gonzï¿½lez Sï¿½nchez said. "If you add the layer of being a migrant, it becomes a complete lack of access to justice for migrant women" in Mexico.
 Slow to collect 'field of remains'
 Battalion Search and Rescue maintains a binder of paperwork documenting each of its finds, noting the discovery date, GPS coordinates and descriptions of the remains. Volunteers mark each of the deaths they encounter with ribbons, affixing the pink strips to nearby foliage.
 Most searches lead the group to the same sight: an open expanse of desert floor with what the volunteers believe are human bones and personal items strewn about by scavenging and predatory wildlife.
 It's not unusual to find a "field of remains," said Abbey Carpenter, a Battalion Search and Rescue leader and Holeman's partner.
 "You don't always find the whole body. It depends on the birds, the animals, the time," she said.
-One particular field of remains was discovered in late August within a network of dirt roads, about 10 minutes by car from a Santa Teresa truck stop and a few miles as the bird flies from where López Montoya's belongings were found.
+One particular field of remains was discovered in late August within a network of dirt roads, about 10 minutes by car from a Santa Teresa truck stop and a few miles as the bird flies from where Lï¿½pez Montoya's belongings were found.
 Here, a hip bone. There, a scapula and clavicle. A dozen feet away, shards of vertebrae. And at the center of it all, a skull, missing its front teeth.
-The searchers affixed pink ribbons to shrubs near many of the bones before reporting the remains - and their GPS coordinates - to the Doña Ana County Sheriff's Office.
+The searchers affixed pink ribbons to shrubs near many of the bones before reporting the remains - and their GPS coordinates - to the Doï¿½a Ana County Sheriff's Office.
 The remains were still there in February.
 Searches on Sept. 21 and 22 yielded several finds: "about 10-12 rib bones in the area, jaw bone, other assorted bone fragments" in just one of the discoveries, according to the organization's reports, as well as hygiene items, women's clothing and a pair of small Nike tennis shoes.
 While most members of Battalion Search and Rescue aren't trained forensic experts, the search team does have a forensic anthropologist on staff to better help identify the age and gender of a set of remains.
@@ -131,7 +136,7 @@ In the case of a death with an unknown cause, the law requires "anyone who becom
 Once notified of a death, state medical investigators are required, "without delay," to "view and take legal custody of the body."
 "This is a crime scene, and this is their job - and they're trained for it," Carpenter said. "When we can go back and find a femur, that's not a little bone. And so, just to sort of brush it off with, 'Oh, it's just part of the desert.' That's not good enough. They're professionals. This is their job. They're trained. They're paid for this."
 'Treated as potential homicides'
-Stewart, the Doña Ana County sheriff, initially declined a request for an interview about Battalion Search and Rescue's allegations and human bones lying in the sand within her jurisdiction.
+Stewart, the Doï¿½a Ana County sheriff, initially declined a request for an interview about Battalion Search and Rescue's allegations and human bones lying in the sand within her jurisdiction.
 But she later defended her agency, writing in an email her deputies follow a response process for reports of remains, one that includes detectives and crime scene technicians as well as state OMI personnel.
 Her office receives reports of skeletal human remains from U.S. Border Patrol agents and, less frequently, civilians, she wrote.
 "Many times, the remains recovered are not complete skeletons and may be only partial remains such as ribs, leg or arm bones, skull, or only fragments of such bones. Either way the process remains the same," Stewart wrote.
@@ -150,8 +155,8 @@ Carpenter noted it's unlikely many of the remains she and her team have found wi
 'Out of respect for the decedent'
 At times, Holeman said, Battalion Search and Rescue returns to a reported site of human remains to find rubber gloves - indicating a visit from New Mexico medical investigators.
 The trouble is, investigators don't always pick up all the remains, he said.
-At the site where López Montoya's belongings were found, for instance, he said, OMI left behind both unrecovered bones and medical investigators' rubber gloves in December.
-The OMI's Ramirez did not respond to The New Mexican's requests for information on the agency's investigation into the remains found near López Montoya's ID card.
+At the site where Lï¿½pez Montoya's belongings were found, for instance, he said, OMI left behind both unrecovered bones and medical investigators' rubber gloves in December.
+The OMI's Ramirez did not respond to The New Mexican's requests for information on the agency's investigation into the remains found near Lï¿½pez Montoya's ID card.
 However, unlike Stewart, Ramirez expressed an interest in working more effectively with groups like Battalion and acknowledged difficulties investigators face when responding to reports of scattered remains in remote areas, where they have seen an increasing number of deaths.
 The agency is working to identify technology that would allow such volunteer search organizations to report accurate data about the location of possible human remains, Ramirez wrote in an email.
 "OMI works diligently to collect all known pieces of human remains, both for a complete and thorough medical examination, and out of respect for the decedent and their family," he wrote.
@@ -159,11 +164,11 @@ Rugged terrain like that of the state's border with Mexico - where Ramirez said 
 "The field investigator and transport team do their very best, following certain protocols that they have trained on, to ensure all parts of a decedent are properly collected," Ramirez wrote.
 But, he added, "This geography of New Mexico is extremely rugged, sandy, filled with wildlife, and is often extremely difficult to access. Additionally, some decedents are found weeks or even months after their death often causing remains to scatter across the desert due to wind, floods, and wildlife."
 Pushed toward 'hostile terrain'
-López Montoya's belongings, and likely her bones, were found nearly 20 miles from El Paso, where her family believes she was headed.
+Lï¿½pez Montoya's belongings, and likely her bones, were found nearly 20 miles from El Paso, where her family believes she was headed.
 How did she end up in the desert scrub of Southern New Mexico?
 Part of the answer could lie in a decades-old Border Patrol policy.
 Officers patrol the remote desert region, but the large majority of the agency's personnel and surveillance systems are concentrated in urban areas. This stems from a policy known as "prevention through deterrence" in a 1994 document detailing the agency's strategy for the future.
-The document, approved by then-Border Patrol Commissioner Doris Meissner, states urban areas pose the greatest concerns - especially "twin cities" like El Paso and Ciudad Juárez, which she named as the greatest risks for illegal entry.
+The document, approved by then-Border Patrol Commissioner Doris Meissner, states urban areas pose the greatest concerns - especially "twin cities" like El Paso and Ciudad Juï¿½rez, which she named as the greatest risks for illegal entry.
 The plan emphasizes the importance of controlling urban areas so "illegal traffic" is forced onto rural roads with less anonymity and less access to public transportation and nationwide travel.
 "The prediction is that with traditional entry and smuggling routes disrupted, illegal traffic will be deterred, or forced over more hostile terrain, less suited for crossing and more suited for enforcement," the plan states.
 These days, though, migrants have little choice in their final destination, U.S. Customs and Border Protection officials said.
@@ -179,20 +184,22 @@ The choice to push an emergency beacon's red button, then, is not an easy one to
 "I completely understand the difficulties of wanting to have a better life, a better future for your loved ones," Herrera Baeza said.
 But he issued a plea for those considering the treacherous trip through the El Paso Sector: "Please don't cross," he said. "Don't come over illegally."
 About this series
-“Dead in the Desert,” a two-day series, explores a growing number of human remains discovered — and left unrecovered — near New Mexico’s southern border and a U.S. immigration system many say is broken, leading to these tragic results.
+ï¿½Dead in the Desert,ï¿½ a two-day series, explores a growing number of human remains discovered ï¿½ and left unrecovered ï¿½ near New Mexicoï¿½s southern border and a U.S. immigration system many say is broken, leading to these tragic results.
 Sunday
     Volunteer searchers say authorities are failing to respond to reports of migrant remains.
     A sharply rising backlog of applications for legal residency drives illegal immigration.
-    The El Paso Sector is known as the ‘deadliest single place on the border.
+    The El Paso Sector is known as the ï¿½deadliest single place on the border.
     A grisly finding guides an inquiry into a larger borderlands crisis.
 Monday
-    Arizona search group leader is driven to ensure every lost migrant’s life is counted.
+    Arizona search group leader is driven to ensure every lost migrantï¿½s life is counted.
     California organization has a mission to find and memorialize the missing and dead.
 
-Load-Date: March 16, 2025
 
 
-End of Document
+
+
+<<Start of Document>>
+
 
 
 Our View: 'Dead in the Desert': We can do better
@@ -200,17 +207,18 @@ The Santa Fe New Mexican
 March 16, 2025 Sunday
 
 
-Copyright 2025 The Santa Fe New Mexican All Rights Reserved
-Section: B; Pg. 2
-Length: 706 words
-Byline: The New Mexican
-Body
+<<Copyright>>
+2025 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½B; Pg. 2
+Length:ï¿½706 words
+Byline:ï¿½The New Mexican
+<<Body>>
 
 
 It is a sign of how desperate migrants are that, when traditional pathways to the U.S. from Mexico are blocked, they take to the dangerous desert to reach their destinations.Too many of them never make it out alive.
 They die in the desert, victims of starvation or dehydration, extreme weather, violence or other factors. Their bodies lie there, decomposing until only bones remain. Bleached by the sun and resembling rocks, the bones are scattered across the barren expanse as a result of wildlife tearing through intact skeletons.
 Thousands of people have lost their lives attempting the crossing - the International Organization for Migration has called the U.S.-Mexico migration path the deadliest land route for migrants anywhere in the world. Since 2014, the organization estimates more than 5,400 individuals have died or disappeared along the route, a number that likely undercounts the human toll of land migration through the southern border of the U.S.
-Reporters Margaret O'Hara and André Salkin and photographer Michael G. Seamans from The New Mexican have been working since last year to understand what is happening on our borderlands, both the loss of life in the desert and the unwillingness on the part of state and local authorities in New Mexico to address the situation.
+Reporters Margaret O'Hara and Andrï¿½ Salkin and photographer Michael G. Seamans from The New Mexican have been working since last year to understand what is happening on our borderlands, both the loss of life in the desert and the unwillingness on the part of state and local authorities in New Mexico to address the situation.
 The result is "Dead in the Desert," an examination of how the desperation of human beings for a better life for themselves and their families - in a country unwilling to welcome them by safe, legal means - has lead to unimaginable losses.
 In the series, you will meet search and rescue volunteers who comb the desert in search of human remains, seeking to bring them proper burial and identification. There are no heartwarming reunions for the dead migrants, but if they can be identified, there is closure for waiting family members.
 You also will meet county officials who don't want to be bothered with the bodies. Yet for all people, dealing with the dead is a sacred responsibility, one we are neglecting in our borderlands.
@@ -219,11 +227,11 @@ Without immigration reform that allows legal migration from any country where pe
 It doesn't have to be that way.
 Federal policy can change so that legal immigration is a fair and less expensive process. Such reform would include creating visas that allow individuals to work in the U.S. legally for a time before returning home. Employers, especially in the agriculture and construction industries, are clamoring for workers. People who can apply to come to the United States in a process that doesn't take years are less likely to cross illegally.
 With such reform unlikely right now, we are still left with death in the desert.
-And despite those deaths, our team found a disinclination to help find, identify and bury the dead. We cannot change federal immigration policy from New Mexico, but state officials - including Gov. Michelle Lujan Grisham and Attorney General Raúl Torrez - can push border county officials to cooperate more fully with search and rescue groups that find human remains. That means directing state resources to the effort, ensuring we honor the dead.
+And despite those deaths, our team found a disinclination to help find, identify and bury the dead. We cannot change federal immigration policy from New Mexico, but state officials - including Gov. Michelle Lujan Grisham and Attorney General Raï¿½l Torrez - can push border county officials to cooperate more fully with search and rescue groups that find human remains. That means directing state resources to the effort, ensuring we honor the dead.
 After the Treaty of Guadalupe Hidalgo was signed, there was confusion along the border because Mexican and U.S. government officials brought different maps to the table. Apparently some residents didn't know if they were Mexican or American, depending upon which side of the Lower Rio Grande they lived.
 This isn't simply a border issue when people die in New Mexico. This should be about humanity.
 
-Load-Date: March 16, 2025
+
 
 
 End of Documen
@@ -232,17 +240,18 @@ The Santa Fe New Mexican
 March 16, 2025 Sunday
 
 
-Copyright 2025 The Santa Fe New Mexican All Rights Reserved
-Section: B; Pg. 2
-Length: 706 words
-Byline: The New Mexican
-Body
+<<Copyright>>
+2025 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½B; Pg. 2
+Length:ï¿½706 words
+Byline:ï¿½The New Mexican
+<<Body>>
 
 
 It is a sign of how desperate migrants are that, when traditional pathways to the U.S. from Mexico are blocked, they take to the dangerous desert to reach their destinations.Too many of them never make it out alive.
 They die in the desert, victims of starvation or dehydration, extreme weather, violence or other factors. Their bodies lie there, decomposing until only bones remain. Bleached by the sun and resembling rocks, the bones are scattered across the barren expanse as a result of wildlife tearing through intact skeletons.
 Thousands of people have lost their lives attempting the crossing - the International Organization for Migration has called the U.S.-Mexico migration path the deadliest land route for migrants anywhere in the world. Since 2014, the organization estimates more than 5,400 individuals have died or disappeared along the route, a number that likely undercounts the human toll of land migration through the southern border of the U.S.
-Reporters Margaret O'Hara and André Salkin and photographer Michael G. Seamans from The New Mexican have been working since last year to understand what is happening on our borderlands, both the loss of life in the desert and the unwillingness on the part of state and local authorities in New Mexico to address the situation.
+Reporters Margaret O'Hara and Andrï¿½ Salkin and photographer Michael G. Seamans from The New Mexican have been working since last year to understand what is happening on our borderlands, both the loss of life in the desert and the unwillingness on the part of state and local authorities in New Mexico to address the situation.
 The result is "Dead in the Desert," an examination of how the desperation of human beings for a better life for themselves and their families - in a country unwilling to welcome them by safe, legal means - has lead to unimaginable losses.
 In the series, you will meet search and rescue volunteers who comb the desert in search of human remains, seeking to bring them proper burial and identification. There are no heartwarming reunions for the dead migrants, but if they can be identified, there is closure for waiting family members.
 You also will meet county officials who don't want to be bothered with the bodies. Yet for all people, dealing with the dead is a sacred responsibility, one we are neglecting in our borderlands.
@@ -251,11 +260,11 @@ Without immigration reform that allows legal migration from any country where pe
 It doesn't have to be that way.
 Federal policy can change so that legal immigration is a fair and less expensive process. Such reform would include creating visas that allow individuals to work in the U.S. legally for a time before returning home. Employers, especially in the agriculture and construction industries, are clamoring for workers. People who can apply to come to the United States in a process that doesn't take years are less likely to cross illegally.
 With such reform unlikely right now, we are still left with death in the desert.
-And despite those deaths, our team found a disinclination to help find, identify and bury the dead. We cannot change federal immigration policy from New Mexico, but state officials - including Gov. Michelle Lujan Grisham and Attorney General Raúl Torrez - can push border county officials to cooperate more fully with search and rescue groups that find human remains. That means directing state resources to the effort, ensuring we honor the dead.
+And despite those deaths, our team found a disinclination to help find, identify and bury the dead. We cannot change federal immigration policy from New Mexico, but state officials - including Gov. Michelle Lujan Grisham and Attorney General Raï¿½l Torrez - can push border county officials to cooperate more fully with search and rescue groups that find human remains. That means directing state resources to the effort, ensuring we honor the dead.
 After the Treaty of Guadalupe Hidalgo was signed, there was confusion along the border because Mexican and U.S. government officials brought different maps to the table. Apparently some residents didn't know if they were Mexican or American, depending upon which side of the Lower Rio Grande they lived.
 This isn't simply a border issue when people die in New Mexico. This should be about humanity.
 
-Load-Date: March 16, 2025
+
 
 
 End of Documen
@@ -264,11 +273,12 @@ The Santa Fe New Mexican
 March 17, 2025 Monday
 
 
-Copyright 2025 The Santa Fe New Mexican All Rights Reserved
-Section: A; Pg. 1
-Length: 1288 words
-Byline: André Salkin , asalkin@sfnewmexican.com
-Body
+<<Copyright>>
+2025 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½A; Pg. 1
+Length:ï¿½1288 words
+Byline:ï¿½Andrï¿½ Salkin , asalkin@sfnewmexican.com
+<<Body>>
 
 
 SANTA TERESA
@@ -287,7 +297,7 @@ What haunts Holeman most is what he doesn't understand.
 He doesn't know, for example, why so many reported sites of human bones are left unrecovered by state and local authorities for months - and it's hard for him to hide his frustration.
 "We found six sites in September - in six [expletive] hours. You know, we're incorporating the previously reported sites from previous years into our routes, so we're stopping by those to check on them - and ... almost all the time we're finding bones," he said.
 Another of Holeman's frustrations: He and the rest of the Battalion team are facing heightened scrutiny from authorities over what they view as humanitarian work.
-In an email to The New Mexican, Doña Ana County Sheriff Kim Stewart described the group as not "reputable." She accused the searchers of contaminating sites and implied they might be depositing remains from other locations.
+In an email to The New Mexican, Doï¿½a Ana County Sheriff Kim Stewart described the group as not "reputable." She accused the searchers of contaminating sites and implied they might be depositing remains from other locations.
 Holeman disputes this.
 "We don't have an agenda," he said. "We're helping out, and they are refusing to go to these sites. We would love for our government to be doing it. Honestly. And I could be at the beach. But there is nobody doing it. It's completely unreported."
 Lately, Holeman said, he's been viewing the searches as an act of protest against U.S. policies that he views as pushing migrants into areas where they're "hunted down" and "disappeared" by the desert.
@@ -332,10 +342,12 @@ Facebook: facebook.com/BattalionSAR
 Instagram: instagram.com/
 battalionsearchandrescue
 
-Load-Date: March 17, 2025
 
 
-End of Document
+
+
+<<Start of Document>>
+
 
 
 'Impossible' system
@@ -343,11 +355,12 @@ The Santa Fe New Mexican
 March 16, 2025 Sunday
 
 
-Copyright 2025 The Santa Fe New Mexican All Rights Reserved
-Section: A; Pg. 7
-Length: 1860 words
-Byline: André Salkin , asalkin@sfnewmexican.com
-Body
+<<Copyright>>
+2025 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½A; Pg. 7
+Length:ï¿½1860 words
+Byline:ï¿½Andrï¿½ Salkin , asalkin@sfnewmexican.com
+<<Body>>
 
 
 Dead in the Desert Unrecovered remains in New Mexico's borderlands
@@ -418,26 +431,29 @@ Backlog in family pathway green card requests in November 2022; wait times vary 
 Backlog in employment pathway green cards in March 2023; wait times vary widely and also hit hardest countries of high immigration: For the more than 1 million Indian nationals attempting to migrate with an EB-2, or advanced degree visa, the wait was 134 years in March 2023, while those from some other countries might see virtually no wait time.
 Sources: U.S. Citizenship and Immigration Services, Transactional Records Access Clearinghouse and the Cato Institute
 
-Load-Date: March 16, 2025
 
 
-End of Document
+
+
+<<Start of Document>>
+
 
 Caught in the middle
 The Santa Fe New Mexican
 September 18, 2023 Monday
 
 
-Copyright 2023 The Santa Fe New Mexican All Rights Reserved
-Section: A; Pg. 1
-Length: 2076 words
-Byline: Daniel J. Chacón , dchacon@sfnewmexican.com
-Body
+<<Copyright>>
+2023 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½A; Pg. 1
+Length:ï¿½2076 words
+Byline:ï¿½Daniel J. Chacï¿½n , dchacon@sfnewmexican.com
+<<Body>>
 
 
 SUNLAND PARK
 The whup-whup-whup sound of a helicopter flying overhead reverberates almost nightly in this city of more than 17,000 people on the border with Texas and Mexico.
-Located at the very tip of the south-central region of the state, with the city of El Paso to the east and Ciudad Juárez to the south, Sunland Park bills itself as the Gateway to the Land of Enchantment.
+Located at the very tip of the south-central region of the state, with the city of El Paso to the east and Ciudad Juï¿½rez to the south, Sunland Park bills itself as the Gateway to the Land of Enchantment.
 In recent years, though, this nondescript city has turned into a gateway for undocumented immigrants trying to enter the U.S. illegally - sometimes with deadly consequences.
 "Within the municipal limits, we've found about 25 bodies this year alone in the desert,"
 Sunland Park Mayor Javier Perea said in a recent interview at City Hall.
@@ -457,7 +473,7 @@ Sunland Park is among the safest and fastest-growing cities in New Mexico, he sa
 The mayor said the city projects about 5,000 to 10,000 new homes over the next decade. Plans for two new entertainment venues are underway, and the city is making progress, albeit slowly, on a long-planned border crossing the mayor said would spur development in Sunland Park. Known as a bedroom community of El Paso, Sunland Park of late has been dubbed "Little Amsterdam" for its high concentration of marijuana dispensaries, many of which are booming with customers from neighboring Texas, where marijuana is illegal.
 Perea called Sunland Park "a diamond in the rough - with a lot of potential."
 Still, he said, Sunland Park's close proximity to Mexico also presents challenges unique to a border city.
-"Actually, from my office I can walk over to El Paso, Texas, or I can walk into Juárez, Mexico," Perea told lawmakers. "But just as easily as I can walk over there, we have the issue of immigrants crossing over into the United States. ... We do get people who are trying to access this country through the improper channels, and in that particular sector, it's one of the highest crossing points."
+"Actually, from my office I can walk over to El Paso, Texas, or I can walk into Juï¿½rez, Mexico," Perea told lawmakers. "But just as easily as I can walk over there, we have the issue of immigrants crossing over into the United States. ... We do get people who are trying to access this country through the improper channels, and in that particular sector, it's one of the highest crossing points."
 Sunland Park is part of the Border Patrol's El Paso Sector, which has seen an explosion of border crossings in recent years, though encounters have decreased significantly in recent months since the end of Title 42, a pandemic-era policy used to turn away hundreds of thousands of undocumented immigrants, including asylum-seekers.
 "Since the beginning of FY23, migrant encounters for the El Paso Sector are 364,092, up 59% compared to FY22," according to a news release the Border Patrol issued last month.
 Fidel Baca, a Border Patrol agent and agency spokesman, said the 264-mile El Paso Sector, which covers New Mexico and far West Texas, has about 2,000 agents across 11 stations. But not everybody is standing guard at the border, he said.
@@ -467,11 +483,11 @@ Across the entire sector, migrant deaths doubled to 140 in fiscal year 2023. Sun
 "The humanity of this is they come with a boyfriend or brother or husband and that [person] stays behind with them as one would, and they are the ones that end up calling 911," he said.
 Medrano said Sunland Park is often saddled with costs he believes are the responsibility of the federal government, such as retrofitting off-road vehicles to reach desolate areas to treat patients or recover bodies. The fire department, he said, is summoned weekly, if not daily, making it harder to respond to emergency calls from Sunland Park residents.
 "The reason we're helping is that the Office of the Medical Investigator or the sheriff's department don't have the four-wheel-drive capabilities that we have to carry a body, a deceased person," he said. Neither, he added, does Border Patrol.
-"Border Patrol will usually find the body [and] alert either Sunland Park Police Department or Doña Ana County Sheriff's Department. They'll do the investigation. They call OMI, the Office of Medical Investigator. They do their investigation. They tag, bag the body and call us out for assistance."
+"Border Patrol will usually find the body [and] alert either Sunland Park Police Department or Doï¿½a Ana County Sheriff's Department. They'll do the investigation. They call OMI, the Office of Medical Investigator. They do their investigation. They tag, bag the body and call us out for assistance."
 Concertina wire
 Baca, the agency spokesman, said the infrastructure along the border varies by location.
 "For example, in the El Paso metropolitan area where you have one major city right next to another major city; you're going to have different types of infrastructure [compared to] the Bootheel of New Mexico, where there's nowhere for hours," he said.
-There are cameras and a lighting system along the border of El Paso and Juárez. In El Paso, some sections of fence visible from the interstate are topped with concertina wire.
+There are cameras and a lighting system along the border of El Paso and Juï¿½rez. In El Paso, some sections of fence visible from the interstate are topped with concertina wire.
 "In Sunland Park, we have different types of cameras that are movable," Baca said, adding the city was among the first to receive "autonomous surveillance towers" powered by artificial intelligence.
 "The computer and the technology is monitoring what's going on on the screen," he said.
 During his 14-year tenure with Border Patrol, Baca said, there have been vast security improvements.
@@ -503,9 +519,9 @@ The two were not necessarily migrants waiting for nightfall to try to sneak into
 "Usually you'll see two males that are together," Medrano said. "Those are lookouts. If you're seeing them and you're at the base of the mountain, they're already in the United States."
 Lookouts wait for the perfect time to send signals to the ground, he said.
 "They'll wave in the migrants when they think Border Patrol is either not looking or they moved or whatever," he said. "It's a constant cat-and-mouse game."
-Follow Daniel J. Chacón on Twitter @danieljchacon.
+Follow Daniel J. Chacï¿½n on Twitter @danieljchacon.
 
-Load-Date: September 18, 2023
+
 
 
 End of Document
@@ -514,16 +530,17 @@ The Santa Fe New Mexican
 March 16, 2025 Sunday
 
 
-Copyright 2025 The Santa Fe New Mexican All Rights Reserved
-Section: A; Pg. 5
-Length: 65 words
-Byline: Sources: El Paso Sector Migrant Death Database, Google Maps  The New Mexican
-Body
+<<Copyright>>
+2025 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½A; Pg. 5
+Length:ï¿½65 words
+Byline:ï¿½Sources: El Paso Sector Migrant Death Database, Google Maps  The New Mexican
+<<Body>>
 
 
-The El Paso Sector Migrant Death Database has tracked the remains found near the border between the U.S. and Mexico in the New Mexico borderlands. From 2008 to late 2024, 599 deaths have been recorded, over 300 of which occurred in Doña Ana County in New Mexico. Each red marker represents a migrant's death. Explore an interactive version of this map on our website at santafenewmexican.com
+The El Paso Sector Migrant Death Database has tracked the remains found near the border between the U.S. and Mexico in the New Mexico borderlands. From 2008 to late 2024, 599 deaths have been recorded, over 300 of which occurred in Doï¿½a Ana County in New Mexico. Each red marker represents a migrant's death. Explore an interactive version of this map on our website at santafenewmexican.com
 
-Load-Date: March 16, 2025
+
 
 
 End of Document
@@ -532,11 +549,12 @@ The Santa Fe New Mexican
 March 17, 2025 Monday
 
 
-Copyright 2025 The Santa Fe New Mexican All Rights Reserved
-Section: A; Pg. 1
-Length: 983 words
-Byline: Margaret O'Hara , mohara@sfnewmexican.com
-Body
+<<Copyright>>
+2025 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½A; Pg. 1
+Length:ï¿½983 words
+Byline:ï¿½Margaret O'Hara , mohara@sfnewmexican.com
+<<Body>>
 
 
 Cesar Ortigoza's devotion to searching for migrants who have died near the U.S. border with Mexico started at a swap meet about 15 years ago.
@@ -544,9 +562,9 @@ He came across a vendor tent stocked with photos that were tough to look at, man
 Ortigoza, who immigrated from Puebla, Mexico, nearly four decades ago and now lives in San Diego, signed up to join the group the next time it combed areas near the border in search of human remains.
 "I've been doing this work since then," he said. "It's something really, really sad, but it's something that I'm really satisfied with. I'm going to keep on doing it."
 These days, Ortigoza, 51, leads a different organization, Armadillos Ni Un Migrante Menos, which conducts searches for migrants on both sides of the U.S.-Mexico border, coordinates via social media with families who have missing loved ones and memorializes the deceased.
-His organization helped find answers last year for a Salvadoran family whose loved one had vanished on her trek to the United States. Through a combined effort with another humanitarian group, Arizona-based Battalion Search and Rescue, Armadillos learned that what are likely the bones and belongings of Ada Guadalupe López Montoya, 33, had been found in the Southern New Mexico desert.
+His organization helped find answers last year for a Salvadoran family whose loved one had vanished on her trek to the United States. Through a combined effort with another humanitarian group, Arizona-based Battalion Search and Rescue, Armadillos learned that what are likely the bones and belongings of Ada Guadalupe Lï¿½pez Montoya, 33, had been found in the Southern New Mexico desert.
 The remains and personal effects were discovered near the woman's Salvadoran identification card.
-López Montoya was one of more than 300 migrants who have died in Doña Ana County after crossing the southern U.S. border since 2008, when groups began closely tracking such numbers. Many of their bones lie scattered in the desert. While state officials sent a team to recover López Montoya's remains - at Ortigoza's urging - there are still some bones at the site where her ID was found.
+Lï¿½pez Montoya was one of more than 300 migrants who have died in Doï¿½a Ana County after crossing the southern U.S. border since 2008, when groups began closely tracking such numbers. Many of their bones lie scattered in the desert. While state officials sent a team to recover Lï¿½pez Montoya's remains - at Ortigoza's urging - there are still some bones at the site where her ID was found.
 Desert memorials
 Established in 2015, Armadillos Ni Un Migrante Menos was named for a childhood pet. While growing up in Mexico, brothers Cesar and Alejandro Ortigoza received an armadillo from their father.
 The armadillo was a familiar after-school sight for the two boys - until it wasn't. One day, the armadillo was gone, seemingly having dug its way out.
@@ -560,14 +578,14 @@ The desert memorials have become the Armadillos' standard procedure, relieving a
 The Armadillos also operate an extensive online presence. On the organization's Facebook page, the group posts photos of migrants reported missing, often with the caption "Me haz visto ... ??" - have you seen me?
 Members celebrate when a missing migrant is found safe; they mourn when family members recognize the belongings of a missing migrant near human remains.
 A forced response
-The Armadillos in July 2023 posted a missing persons flyer featuring López Montoya on its Facebook page, at the behest of her family.
+The Armadillos in July 2023 posted a missing persons flyer featuring Lï¿½pez Montoya on its Facebook page, at the behest of her family.
 More than a year later, Ortigoza received word from Battalion Search and Rescue about her ID card. After months had passed with no response from authorities - the bones left unrecovered - Ortigoza flew to El Paso in November. He planned to go to the site in New Mexico outside nearby Santa Teresa to ensure her remains were properly handled.
 "We're going to Texas in search of our migrant sisters and brothers," the Armadillos announced in Spanish in a Facebook post Nov. 15. "We hope to find information for families that still don't have answers."
 He arrived at the site around midmorning Nov. 16 and called authorities, who showed up a few hours later and took most of the day to recover remains. He began livestreaming their operation after night had fallen.
-The 12-minute video shows investigators clustered around a leg bone, taking measurements and snapping photos. Ortigoza warns them important documents are sitting next to the bone, possibly identifying the remains as those of López Montoya.
+The 12-minute video shows investigators clustered around a leg bone, taking measurements and snapping photos. Ortigoza warns them important documents are sitting next to the bone, possibly identifying the remains as those of Lï¿½pez Montoya.
 "We just wanted to stay there because we wanted to make sure that they come over and picked up everything," he said in an interview.
 "If we leave, then nothing's going to happen, you know?" he added. "They might leave those remains there 15 days, one month, two months."
-Ortigoza said he had wanted to place a cross at the site where López Montoya's belongings were found, but he couldn't bring the wooden materials on his flight.
+Ortigoza said he had wanted to place a cross at the site where Lï¿½pez Montoya's belongings were found, but he couldn't bring the wooden materials on his flight.
 Instead, he left a blue rosary on a branch of mesquite.
 "It has to be really, really hard for someone to be out there and not have the opportunity or chance to come here and search for them," he said of family members of missing migrants, waiting back in their home countries for information about their relatives.
 "That's why we keep on doing this work," Ortigoza said. "Because if I was [in] that place, I'd wish somebody could be here to help me search for my loved one."
@@ -578,7 +596,7 @@ Facebook: facebook.com/Armadillos
 NiUnMigranteMenos/photos
 Instagram: instagram.com/armadillos_niunmigrantemenos/?hl=en
 
-Load-Date: March 17, 2025
+
 
 
 End of Document
@@ -587,11 +605,12 @@ The Santa Fe New Mexican
 November 1, 2023 Wednesday
 
 
-Copyright 2023 The Santa Fe New Mexican All Rights Reserved
-Section: A; Pg. 1
-Length: 1010 words
-Byline: Daniel J. Chacón , dchacon@sfnewmexican.com
-Body
+<<Copyright>>
+2023 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½A; Pg. 1
+Length:ï¿½1010 words
+Byline:ï¿½Daniel J. Chacï¿½n , dchacon@sfnewmexican.com
+<<Body>>
 
 
 U.S. Rep. Gabe Vasquez is demanding the immediate removal of a razor wire fence the Texas National Guard installed on the banks of the Rio Grande along the border with New Mexico as part of a highly politicized effort to keep undocumented immigrants out of the Lone Star State.
@@ -620,9 +639,9 @@ Pearce on Tuesday accused Vasquez, who has been labeled one of the most vulnerab
 "Instead of condemning Governor Abbott for taking measures to stop illegal crossings into his state through our border, he and the Democratic politicians in New Mexico should get to work on even more substantial border reinforcements than the wire fencing Texas installed," Pearce said in a statement. "New Mexicans in the [2nd Congressional District] are tired of soft-on-crime, open-border Democrats like Gabe Vasquez."
 Vasquez, meanwhile, accused Abbott of approaching immigration on the southern border in a "very political way."
 "I remember the governor first putting up an illegal border wall with shipping containers in Texas," he said. "I remember him conning immigrants into taking buses to other states without their clear consent and then he put up that series of buoys, which was essentially a death trap on the Rio Grande ... that drowned innocent migrants seeking asylum. And now this latest stunt is putting up a barrier between two united states, Texas and New Mexico, and so it is, you know, incredibly harmful."
-Follow Daniel J. Chacón on Twitter @danieljchacon.
+Follow Daniel J. Chacï¿½n on Twitter @danieljchacon.
 
-Load-Date: November 3, 2023
+
 
 
 End of Document
@@ -631,11 +650,12 @@ The Santa Fe New Mexican
 March 16, 2025 Sunday
 
 
-Copyright 2025 The Santa Fe New Mexican All Rights Reserved
-Section: A; Pg. 6
-Length: 743 words
-Byline: Margaret O'Hara , mohara@sfnewmexican.com
-Body
+<<Copyright>>
+2025 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½A; Pg. 6
+Length:ï¿½743 words
+Byline:ï¿½Margaret O'Hara , mohara@sfnewmexican.com
+<<Body>>
 
 
 About this report
@@ -643,27 +663,29 @@ There is no right way to react to a human hip bone lying in the desert.
 My reaction, when I saw that flash of white in the soil a few feet from my boots, was a sharp inhale.
 That moment - that breath - is where "Dead in the Desert" really began for me. It came during a visit to a remote stretch of desert near Santa Teresa in December with members of an Arizona-based organization that searches for migrant remains.
 James Holeman, one of the leaders of the group, had reached out to The New Mexican a few months earlier, urging us in a September email to look into a shocking problem the group had discovered: unrecovered bodies in the New Mexico borderlands and little action to address them by state and local authorities.
-Holeman followed up about a week later with photos from a recent search, including one showing a Salvadoran identification card for Ada Guadalupe López Montoya; the ID was discovered near human remains. Here was a face, a name, someone whose story had been documented by Holeman's Battalion Search and Rescue and in Facebook posts by another humanitarian group, Armadillos Ni Un Migrante Menos, based in California.
-López Montoya - and her belongings found in the desert - served as our guide in this story. Parts of her story became the story.
-"It's reasserting that this was a human being with a story, with a family," New Mexican reporter André Salkin said. "It's not just a set of bones, and it's not just a nameless dead person in the desert with no tie to this world."
-Salkin and I started piecing together "Dead in the Desert" - conducting interviews with search and rescue volunteers and humanitarian aid workers; questioning the New Mexico Office of the Medical Investigator, state Department of Justice and Doña Ana County Sheriff's Office; and sifting through sheriff's office reports and other records.
-It was particularly difficult to get a response from Doña Ana County Sheriff Kim Stewart. Though her perspective was essential to this story - we wanted to ensure she had an opportunity to respond to Battalion Search and Rescue's accusations her agency had not properly responded to reports of human remains - the county staff declined my requests for an interview or information, stating Stewart was "not available" or "doesn't have any information to share at this time."
+Holeman followed up about a week later with photos from a recent search, including one showing a Salvadoran identification card for Ada Guadalupe Lï¿½pez Montoya; the ID was discovered near human remains. Here was a face, a name, someone whose story had been documented by Holeman's Battalion Search and Rescue and in Facebook posts by another humanitarian group, Armadillos Ni Un Migrante Menos, based in California.
+Lï¿½pez Montoya - and her belongings found in the desert - served as our guide in this story. Parts of her story became the story.
+"It's reasserting that this was a human being with a story, with a family," New Mexican reporter Andrï¿½ Salkin said. "It's not just a set of bones, and it's not just a nameless dead person in the desert with no tie to this world."
+Salkin and I started piecing together "Dead in the Desert" - conducting interviews with search and rescue volunteers and humanitarian aid workers; questioning the New Mexico Office of the Medical Investigator, state Department of Justice and Doï¿½a Ana County Sheriff's Office; and sifting through sheriff's office reports and other records.
+It was particularly difficult to get a response from Doï¿½a Ana County Sheriff Kim Stewart. Though her perspective was essential to this story - we wanted to ensure she had an opportunity to respond to Battalion Search and Rescue's accusations her agency had not properly responded to reports of human remains - the county staff declined my requests for an interview or information, stating Stewart was "not available" or "doesn't have any information to share at this time."
 Stewart later responded promptly to questions emailed directly to her, making accusations of her own against Battalion.
-Members of Battalion Search and Rescue led us in December to several sites with human remains near Santa Teresa, including the location where searchers found López Montoya's ID card. Photographer Michael G. Seamans joined us on the trip, and he returned to the area a few more times in the months afterward to document the group's searches in photos and video.
+Members of Battalion Search and Rescue led us in December to several sites with human remains near Santa Teresa, including the location where searchers found Lï¿½pez Montoya's ID card. Photographer Michael G. Seamans joined us on the trip, and he returned to the area a few more times in the months afterward to document the group's searches in photos and video.
 What we saw at these desert sites was troubling. Battalion members pointed to shards of what they believe were vertebrae, jaw bones, skulls lying in the dirt.
 Many of the photos that accompany this report are graphic; they show human skulls and bones. These photographs were published as documentation of the realities behind this report, not for shock value.
 As Seamans said, they're "visual evidence."
 "Hard evidence of what's being found is necessary, I think, to jolt people into action. I think there's a power to a picture," he said.
-This isn't a comprehensive report on issues at the border. Rather, our goal is to bring to light what Holeman calls "an open graveyard" - where human remains, considered sacred in almost every culture worldwide, have been woefully neglected, and to provide some answers on why migrants like López Montoya choose to leave their home countries and encounter the sometimes-deadly conditions they find upon their arrival in the U.S.
+This isn't a comprehensive report on issues at the border. Rather, our goal is to bring to light what Holeman calls "an open graveyard" - where human remains, considered sacred in almost every culture worldwide, have been woefully neglected, and to provide some answers on why migrants like Lï¿½pez Montoya choose to leave their home countries and encounter the sometimes-deadly conditions they find upon their arrival in the U.S.
 "What started as, for us, reporting on ... an insular story ended up becoming kind of a pathway into much larger questions around federal policy, around what women are experiencing in the process of migration," Salkin said.
 None of that is to say these photographs are easy to look at, these descriptions easy to read. This project will leave a lasting imprint on us, the reporters and photographer who pieced it together.
 "You expect to see the normal stuff - like a cow carcass or an animal carcass or, you know, things that belong in nature - not human remains, partially clothed," Seamans said.
 He added, "It kind of sucks the wind out of you at first because you're not expecting to see that."
 
-Load-Date: March 16, 2025
 
 
-End of Document
+
+
+<<Start of Document>>
+
 
 
 
@@ -674,11 +696,12 @@ The Santa Fe New Mexican
 November 17, 2024 Sunday
 
 
-Copyright 2024 The Santa Fe New Mexican All Rights Reserved
-Section: A; Pg. 4
-Length: 1085 words
-Byline: Daniel J. Chacón , dchacon@sfnewmexican.com
-Body
+<<Copyright>>
+2024 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½A; Pg. 4
+Length:ï¿½1085 words
+Byline:ï¿½Daniel J. Chacï¿½n , dchacon@sfnewmexican.com
+<<Body>>
 
 
 Oct. 30, 2016: Just nine days before the presidential election, Donald Trump, then the Republican nominee, rouses a diverse crowd at a rally in Albuquerque. He draws some of his biggest cheers of the night when he reiterates his promise to build a wall on the state's southern border.
@@ -687,7 +710,7 @@ Nov. 9, 2016: Republican Gov. Susana Martinez, whose relationship with Trump was
 Nov. 17, 2016: The late Javier Gonzales, then mayor of Santa Fe, goes on the national media circuit as the face and voice of sanctuary cities. Sanctuary cities such as Santa Fe had drawn the ire of Trump, who had vowed to "cancel all federal funding" to such cities the day he takes office.
 Jan. 18, 2017: The Santa Fe City Council considers a resolution that would denounce many of Trump's policies, from his proposal to build a wall along the border with Mexico to his plans to gut the Affordable Care Act. The resolution, called divisive, dies in a tie vote.
 Jan. 23, 2017: State Rep. Patricia Roybal Caballero, D-Albuquerque, introduces a bill that would prohibit state and local police from arresting people based solely on their immigration status.
-Jan. 29, 2017: A trio of Democratic lawmakers invite then-Mexican President Enrique Peña Nieto to visit the United States after he cancels a trip to Washington in response to Trump's plans to build a border wall.
+Jan. 29, 2017: A trio of Democratic lawmakers invite then-Mexican President Enrique Peï¿½a Nieto to visit the United States after he cancels a trip to Washington in response to Trump's plans to build a border wall.
 Feb. 6, 2017: Hundreds of people pack into the Rotunda of the state Capitol to protest Trump's clampdown on illegal immigration and his vow to build a wall between the United States and Mexico.
 March 2017: A federal judge in Albuquerque approves a settlement that prohibits the San Juan County jail from holding inmates past their release date at the request of federal agents based only on their immigration status - an order advocates say is a direct rebuke of the Trump administration.
 May 1, 2017: More than 100 people gather in the parking lot of the Somos Un Pueblo Unido office, an immigrant advocacy group, off St. Michael's Drive to march for labor and immigrant rights.
@@ -712,12 +735,14 @@ May 4, 2024: In an op-ed published in The New Mexican, Republican state Reps. Ji
 May 21, 2024: During a CNN interview, Lujan Grisham calls Republican presidential candidate Trump "the candidate of chaos" on the border for pushing to block a border security bill stalled in Congress due to Republican opposition.
 Oct. 31, 2024: Trump, the GOP nominee, attacks Vice President Kamala Harris, the Democratic nominee, on border security during a boisterous rally in Albuquerque in which he accuses Democrats of lax border enforcement that has allowed "criminals and terrorists [to] flood in your towns with deadly drugs and death [and] given your jobs to illegal migrants."
 Nov. 5, 2024: Trump wins the presidential race.
-Daniel J. Chacón,
+Daniel J. Chacï¿½n,
 The New Mexican
 
-Load-Date: November 17, 2024
 
-End of Document
+
+
+<<Start of Document>>
+
 
 
 
@@ -726,16 +751,17 @@ The Santa Fe New Mexican
 December 13, 2024 Friday
 
 
-Copyright 2024 The Santa Fe New Mexican All Rights Reserved
-Section: Z; Pg. 28
-Length: 1034 words
-Byline: Brian Sandford
-Body
+<<Copyright>>
+2024 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½Z; Pg. 28
+Length:ï¿½1034 words
+Byline:ï¿½Brian Sandford
+<<Body>>
 
 
-When Adrian Aguirre's father was a child, he walked back and forth between Ciudad Juárez and El Paso, Texas, without documentation or harassment. One generation later, as Aguirre himself was growing up, he watched as barbed wire was installed and guards proliferated at the border that separated his city from El Paso, while vehicle waits to enter the United States grew from minutes to hours.
+When Adrian Aguirre's father was a child, he walked back and forth between Ciudad Juï¿½rez and El Paso, Texas, without documentation or harassment. One generation later, as Aguirre himself was growing up, he watched as barbed wire was installed and guards proliferated at the border that separated his city from El Paso, while vehicle waits to enter the United States grew from minutes to hours.
 Aguirre, now based in Las Cruces and El Paso, is keenly aware he possessed a perspective that the vast majority of both Americans and Mexicans don't have: He could actually see what was happening at the border and didn't rely on people with a vested interest in influencing his opinion describing it to him. In his teens, he crossed the border more than 100 times a year to attend high school in El Paso. Frontecijada, an exhibition of his work at Strata Gallery, is aimed at sharing that intimate perspective with a wider audience.
-"I like to address these misconceptions about the 'open border,' because it's actually very difficult to cross; people end up dying when crossing," says Aguirre, who earned a Master of Fine Arts degree at the University of North Texas in Denton in 2009. "I grew up in Juárez in the '80s and '90s, and I went to high school in El Paso. I remember the progression of the militarization of the border. Every few years they would add more barricades, more walls. This idea that it's an open border is just ridiculous and shows how effective the propaganda has been."
+"I like to address these misconceptions about the 'open border,' because it's actually very difficult to cross; people end up dying when crossing," says Aguirre, who earned a Master of Fine Arts degree at the University of North Texas in Denton in 2009. "I grew up in Juï¿½rez in the '80s and '90s, and I went to high school in El Paso. I remember the progression of the militarization of the border. Every few years they would add more barricades, more walls. This idea that it's an open border is just ridiculous and shows how effective the propaganda has been."
 In Pana, a 38-by-50-inch charcoal-on-paper created this year, four Hispanic men gaze directly at the viewer, flashing both smiles and gestures of openness such as a finger point and a thumbs-up. One wears a shirt seemingly patterned after the U.S. flag, while another's T-shirt is emblazoned with "Texas." The men appear to share a kinship with both the viewer and one another. In Abrazada, a 50-by-38-inch charcoal-on-paper created this year, a girl gazes at the viewer impassively. She holds a stuffed animal, and an adult's arms are draped over her shoulders; both stand out as abstract compared with the detail of the girl's face and hair, a technique that further humanizes her.
 Poukisa, a 51-by-80-inch oil-and-charcoal-on-paper created this year, mines history at the other end of the humanity spectrum. It depicts a person on horseback confronting two men, one of whom is gesturing in frustration. The other man, shown in less detail, seems to be disappearing as he's walking out of the frame.
 "Usually they show migrants coming in caravans so it's like a massive group, to add to the fearmongering," Aguirre says of news media with an agenda. "One of the things that really drew me [to this project] was the news photography that came out of Del Rio, Texas, back in 2021, when Border Patrol agents on horseback started chasing Haitian refugees."
@@ -755,7 +781,7 @@ He took part in a reception for Frontecijada on December 6 and is enthusiastic a
  125 Lincoln Avenue, Suite 105
  505-780-5403; stratagallerysantafe.com
 
-Load-Date: December 14, 2024
+
 
 
 End of Document
@@ -764,26 +790,27 @@ The Santa Fe New Mexican
 April 18, 2021 Sunday
 
 
-Copyright 2021 The Santa Fe New Mexican All Rights Reserved
-Section: A; Pg. 1
-Length: 2165 words
-Byline: Dillon Mullan , dmullan@sfnewmexican.com
-Body
+<<Copyright>>
+2021 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½A; Pg. 1
+Length:ï¿½2165 words
+Byline:ï¿½Dillon Mullan , dmullan@sfnewmexican.com
+<<Body>>
 
 
-CIUDAD JUÁREZ, Mexico
+CIUDAD JUï¿½REZ, Mexico
 A local gang threatened the life of Leti Baires Ventura, so the Salvadoran woman fled.
 The trek from El Salvador to the U.S. border with her 5-year-old son by foot, motorcycle and cramped bus took less than two weeks.
 On a bridge to El Paso, she had planned to ask for asylum by telling U.S. immigration officials about violence back home and the family members waiting for her in New Jersey.
 Instead, a Border Patrol agent took her picture and fingerprints and dropped her off in Mexico without any further questions.
-"I wanted to ask for asylum, but I didn't have an opportunity to talk. They didn't ask why I came," Baires Ventura, 25, said in Spanish during an interview last week at an immigrant shelter in Ciudad Juárez. "Now I don't know. We're waiting here for something to change so we can cross."
+"I wanted to ask for asylum, but I didn't have an opportunity to talk. They didn't ask why I came," Baires Ventura, 25, said in Spanish during an interview last week at an immigrant shelter in Ciudad Juï¿½rez. "Now I don't know. We're waiting here for something to change so we can cross."
 Baires Ventura and her son, Franklin Jose, were two of more than 101,800 people expelled upon arrival in the U.S. in March under a provision in a public health code known as Title 42. Under an order last year from the Centers for Disease Control and Prevention, Customs and Border Protection has been using the 1946 law to deny entry to those who potentially pose a health risk during the coronavirus pandemic - effectively closing the border to immigrants hoping to lawfully request asylum. The practice began under the Trump administration and has continued under President Joe Biden.
-"Anybody who comes to the border, they can just expel," said Fernando García, executive director of the El Paso-based Border Network for Human Rights.
-As a result, immigrant shelters in Las Cruces and El Paso remain largely empty while those in Juárez are filled beyond capacity.
+"Anybody who comes to the border, they can just expel," said Fernando Garcï¿½a, executive director of the El Paso-based Border Network for Human Rights.
+As a result, immigrant shelters in Las Cruces and El Paso remain largely empty while those in Juï¿½rez are filled beyond capacity.
 Baires Ventura and her son are living at the Pan de Vida shelter, where 290 people awaiting entry to the U.S. share 15 houses. Children play soccer on a dirt field while their parents do laundry and cut hair on porches furnished with old theater seats.
 While families - most from El Salvador, Guatemala and Honduras - are being expelled under Title 42, the CDC has exempted unaccompanied minors, which immigration attorneys say has led to an increase in children and teens being taken into U.S. custody at the border.
 "Families are trying to cross and are being expelled, so then families are becoming desperate and sending kids on their own," said Hector Ruiz, an attorney for the nonprofit Santa Fe Dreamers Project who works in El Paso.
-"Title 42 is resulting in all these kids on their own and causing a lot of anguish and confusion," he said, "with folks being returned to dangerous situations in Juárez or other border towns."
+"Title 42 is resulting in all these kids on their own and causing a lot of anguish and confusion," he said, "with folks being returned to dangerous situations in Juï¿½rez or other border towns."
 Officials have said the U.S. government detained a record 19,000 unaccompanied children and teens at the border in March, double the number from the previous month.
 According to Customs and Border Protection, more than 20,000 immigrant minors - an all-time high - are now being held by that agency and the Health and Human Services Department, through its Unaccompanied Refugee Minors program, which works with churches and nonprofits around the country to connect them with sponsors and family members.
 Earlier this month, more than 2,000 teenage boys were rumored to be headed to Glorieta Camps, a Christian mountain retreat south of Santa Fe, for temporary housing through a federal contract. The camp had quickly mobilized volunteers, prepared to hire dozens of workers to care for the kids and launched a supply donation campaign before the plan was halted.
@@ -796,14 +823,14 @@ On Thursday, staff and volunteers of El Calvario Methodist Church in Las Cruces 
 In 2019, El Calvario hosted its own shelter, serving around 10,000 meals to 2,000 immigrants before helping the families find bus and plane tickets to their destinations in the U.S. Pins in a hallway map show locations across the country. Typically, every kid received a stuffed animal and a hug upon arrival.
 This year, the church's shelter has been empty.
 In the large room where women and children would sleep, volunteers prepared feminine hygiene bags last week for women staying at Pan de Vida.
-"It's sad. We could share what we have," Lupe Ortiz, who migrated to Las Cruces from Mexico as a young mother, said in Spanish. She now cooks, organizes and enforces rules at El Calvario. "I've been back to Juárez and seen families living in the tents in the street," she added. "I'm a sensitive person, but I know because of the pandemic I can't hug the babies whenever they do get here."
+"It's sad. We could share what we have," Lupe Ortiz, who migrated to Las Cruces from Mexico as a young mother, said in Spanish. She now cooks, organizes and enforces rules at El Calvario. "I've been back to Juï¿½rez and seen families living in the tents in the street," she added. "I'm a sensitive person, but I know because of the pandemic I can't hug the babies whenever they do get here."
 Annunciation House, an immigrant shelter in El Paso, has been taking in 100 to 150 people per day who are released across the border through Migrant Protection Protocols, a Trump administration policy commonly known as "Remain in Mexico" that's being phased out under Biden. The program still has some 20,000 asylum-seekers waiting in Mexico for a court date, rather than in the U.S.
 Annunciation House Director Ruben Garcia said the shelter welcomed over 400 people per day in fiscal year 2019, before the CDC enacted Title 42.
 "Our numbers are down. We are under capacity," Garcia said. "Title 42 is pushing everyone back. Everyone is getting expelled."
-Among them are Honduran high school biology and chemistry teacher Ruth Cartagena and her 19-year-old daughter, Nicole. They have been waiting in Juárez for two years due to Migrant Protection Protocols. They are now at Pan de Vida, their third shelter.
+Among them are Honduran high school biology and chemistry teacher Ruth Cartagena and her 19-year-old daughter, Nicole. They have been waiting in Juï¿½rez for two years due to Migrant Protection Protocols. They are now at Pan de Vida, their third shelter.
 In Honduras, one of Cartagena's students joined a gang and threatened her. On her commute to work the next morning, she said, she received the same death threat from a motorcycle taxi driver.
 She and her daughter left their home country hoping to live with her brother in Boca Raton, Fla. He has a room ready.
-A smuggler led the mother and daughter to the Mexican border town of Ojinaga, and after they crossed the Rio Grande - with water up to their knees - Border Patrol agents picked them and took them to El Paso. There, Nicole Cartagena said, they were detained for four days in a metal cage in a room with no windows. She told time by the guards changing shifts before they were dropped off in Juárez.
+A smuggler led the mother and daughter to the Mexican border town of Ojinaga, and after they crossed the Rio Grande - with water up to their knees - Border Patrol agents picked them and took them to El Paso. There, Nicole Cartagena said, they were detained for four days in a metal cage in a room with no windows. She told time by the guards changing shifts before they were dropped off in Juï¿½rez.
 Now they wait for a phone call.
 "Every time the phone buzzes, I go a little crazy," said Nicole Cartagena, speaking in Spanish. "I really just want to see the beaches in Florida."
 She wants to study to be a nurse.
@@ -813,10 +840,10 @@ Lujan Grisham refused.
 Johana Bencomo, a Las Cruces city councilor and community organizer who immigrated to the city from Mexico as a kid, doesn't see the recent numbers of border crossers and asylum-seekers as a crisis requiring a military response.
 "Groups of migrants have been coming to the U.S. in mass numbers for a really long time," she said. "It's a pattern. We always talk in terms of push and pull. The U.S. keeps demanding cheap labor. That work pulls people in. Then there is a push factor: civil unrest in many of these countries and climate refugees."
 She said, "We're trying to create a counternarrative to this militarized crisis. We want better border governance, not security."
-Fernando García, with the Border Network for Human Rights, believes the nation needs a new approach to ease the flow of asylum-seekers - such as new economic recovery initiative, like the 1948 Marshall Plan, for the Central American nations of Guatemala, Honduras and El Salvador. He also envisions new "Ellis Islands" in border towns like El Paso; Brownsville, Texas; and San Diego to connect asylum-seekers to sponsors and family - a job frequently left to churches and nonprofits.
-"The real crisis is a lack of infrastructure other than cages and jails," García said. "That's what we have. That's what we've invested in. All the infrastructure here is punitive and criminal-oriented. We need infrastructure that is humanitarian and service-oriented."
+Fernando Garcï¿½a, with the Border Network for Human Rights, believes the nation needs a new approach to ease the flow of asylum-seekers - such as new economic recovery initiative, like the 1948 Marshall Plan, for the Central American nations of Guatemala, Honduras and El Salvador. He also envisions new "Ellis Islands" in border towns like El Paso; Brownsville, Texas; and San Diego to connect asylum-seekers to sponsors and family - a job frequently left to churches and nonprofits.
+"The real crisis is a lack of infrastructure other than cages and jails," Garcï¿½a said. "That's what we have. That's what we've invested in. All the infrastructure here is punitive and criminal-oriented. We need infrastructure that is humanitarian and service-oriented."
 Regional immigrant review centers could offer "legal support, vaccinations, information about rights, and basic things like help finding family and traveling there," he said. "Finding sponsors for children."
-García said he spoke with Homeland Security Secretary Alejandro Mayorkas during a visit to El Paso earlier this month and urged him to include funding for new immigration centers in Biden's infrastructure plan.
+Garcï¿½a said he spoke with Homeland Security Secretary Alejandro Mayorkas during a visit to El Paso earlier this month and urged him to include funding for new immigration centers in Biden's infrastructure plan.
 U.S. Sen. Martin Heinrich, D-N.M., who visited El Calvario Methodist Church last week, is pushing for similar reforms. He has introduced legislation that would set up refugee processing centers in Central America's Northern Triangle and Mexico and expand funding and services for unaccompanied minors.
 'Reform with pardons,
 not punishments'
@@ -827,7 +854,7 @@ Immigrants in New Mexico and Texas say, however, they want a less means-tested p
 Across the border at Pan de Vida, some sent back to Mexico under Migrant Protection Protocols have been waiting over two years for a court date in their asylum cases.
 Others, like Baires Ventura, are waiting for the U.S. to end its use of Title 42 so they can begin to seek asylum.
 "The best I can do is be patient," Baires Ventura said.
-Shelter residents can come and go as they please, but they say Central American accents are targeted in Juárez, and many have been assaulted on the streets and kidnapped in taxis for ransom.
+Shelter residents can come and go as they please, but they say Central American accents are targeted in Juï¿½rez, and many have been assaulted on the streets and kidnapped in taxis for ransom.
 Those who left a career back home describe leaving in a rush, facing denial at the border and now feeling stuck.
 Rojelio Hernandez said he worked on construction sites as a civil engineer before surviving two gunshots to the torso in a street robbery in Santa Barbara, Honduras.
 "I lived really well. I never ever thought I would emigrate," said Hernandez, who has been at Pan de Vida for over a year with his wife and five kids, who range in age from 2 to 18. "I don't have any money or any way of making money here, so we're just waiting," he said, speaking Spanish.
@@ -836,52 +863,55 @@ Joel Martinez worked in a state tourism department in Tegucigalpa, Honduras. His
 They were likely to be dropped off by Customs and Border Protection at Annunciation House, with hopes of eventually reaching the rest of the family.
 "The truth is, I really don't know how I will get there. Someone will have to help me," Martinez said. "It seems really unjust to make people wait here instead of with families in the United States."
 
-Load-Date: April 18, 2021
 
 
-End of Document
+
+
+<<Start of Document>>
+
 
 New Mexico's graveyard: Unburied, ignored
 The Santa Fe New Mexican
 March 16, 2025 Sunday
 
 
-Copyright 2025 The Santa Fe New Mexican All Rights Reserved
-Section: C; Pg. 1
-Length: 854 words
-Byline: Bill Church , bchurch@sfnewmexican.com
-Body
+<<Copyright>>
+2025 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½C; Pg. 1
+Length:ï¿½854 words
+Byline:ï¿½Bill Church , bchurch@sfnewmexican.com
+<<Body>>
 
 
 The New Mexico Project is a volunteer-driven effort of the NMGenWeb Project that tracks genealogical information, along with historical asides, for every county in New Mexico.
-Doña Ana County in Southern New Mexico has 30 cemeteries, many small, historic and connected to surrounding communities. Cemeteries started to become part of the rural landscape in the 1800s, and Doña Ana County shows that history exudes from its dusty landscape.
+Doï¿½a Ana County in Southern New Mexico has 30 cemeteries, many small, historic and connected to surrounding communities. Cemeteries started to become part of the rural landscape in the 1800s, and Doï¿½a Ana County shows that history exudes from its dusty landscape.
 The Rodey Cemetery in Hatch used to be known as the Old Colorado Cemetery. About 50 people are buried there, the first in 1881 and the last recorded in 1993. The family names reflect New Mexico's heritage: Ramos. Silva. Apodaca. Fajardo. Pena. Benavidez.
 For families, burials are part of the grieving, remembrance and spiritual process.
 For communities, cemeteries have environmental, planning and historic impact, including the social notion that they serve as outdoor museums.
 "Cemeteries are places that make us reflect upon not just the mortality of those who are buried there, but on our own mortality. These are not scary, creepy places but moving, rich, provocative places, with really powerful and positive meanings," said Keith Eggener, author of Cemeteries, in a 2011 Atlantic interview.
-Sadly, the largest burial site in Doña Ana County is the county itself. It is scary.
+Sadly, the largest burial site in Doï¿½a Ana County is the county itself. It is scary.
 You won't find this cemetery listed on the NMGenWeb Project site.
 You'll realize that grieving and remembrances from family members has been silent anguish.
 Their loved ones - many immigrants here illegally - are unburied and ignored in what's become a public graveyard where local and state officials seem reluctant to be the sextons.
 Please spend time with "Dead in the Desert," The Santa Fe New Mexican's special report on the growing number of human remains being discovered - and left uncovered - in the southern borderlands. The report will challenge your sense of normalcy.
 If you're horrified to see images of a skull, be horrified at why body parts are readily visible as part of our New Mexico landscape. Remains have been found miles north of Las Cruces, a college town with breweries and coffee shops.
-If you're prone to quick solutions, expect to be frustrated. Responses from the Doña Ana County Sheriff's Department and New Mexico Office of the Medical Investigator can diplomatically be described as passive-aggressively vague. Nor has this public-policy dilemma made headlines during the 2025 legislative session at the Roundhouse.
+If you're prone to quick solutions, expect to be frustrated. Responses from the Doï¿½a Ana County Sheriff's Department and New Mexico Office of the Medical Investigator can diplomatically be described as passive-aggressively vague. Nor has this public-policy dilemma made headlines during the 2025 legislative session at the Roundhouse.
 If you insist a strong border policy fixes the problem, read that there were more than 8,000 border-crossing apprehensions in February. That doesn't include those who crossed the border without getting caught.
 This isn't a story about politics or failed public policy.
 It's about humanity.
 It's about morality.
 It's about silence.
-The story starts in Doña Ana County, near a Love's Travel Stop. You can gas up there, stretch your legs and stock up on snacks, water or energy drinks.
+The story starts in Doï¿½a Ana County, near a Love's Travel Stop. You can gas up there, stretch your legs and stock up on snacks, water or energy drinks.
 Within walking distance, not far from a road filled with 18-wheelers and SUVs, is the unplatted, unrecognized county graveyard that stretches more than 3,800 square miles.
 James Holeman, a part-time resident of Silver City, is one of the leaders of the volunteer Battalion Search and Rescue. The Love's Travel Stop parking lot has become a gathering place for the volunteers. Each search reveals stories of suffering and a prevailing question: How can the remains of human beings be ignored?
-Holeman emailed The New Mexican in September. That's how reporters Maggie O'Hara and André Salkin got involved in what turned into a six-month project. Photojournalist Michael G. Seamans joined our staff in November and quickly became part of the team. (Much applause to Cynthia Miller, Brian Barker and Matt Dahlseid for their behind-the-scenes leadership.)
+Holeman emailed The New Mexican in September. That's how reporters Maggie O'Hara and Andrï¿½ Salkin got involved in what turned into a six-month project. Photojournalist Michael G. Seamans joined our staff in November and quickly became part of the team. (Much applause to Cynthia Miller, Brian Barker and Matt Dahlseid for their behind-the-scenes leadership.)
 "This project was an emotionally difficult one for me. I'm not used to seeing human remains on assignment, and I understand it's a difficult thing to see depicted in The New Mexican. But I encourage readers to keep looking. Examine these words and photographs closely. Think about what it means to find human remains in the desert, reported but unrecovered," Maggie says.
-André covered immigration issues in Boston when a temporary protection program for primarily Venezuelan and Haitian immigrants got rescinded.
-"I remember it threw me off how happy many - not all - but many people in the migrant shelters seemed. They had these stories of profound suffering on their journeys and in their home countries at the hands of governments and criminals. But they had this brief moment of safety - there in Chelsea, Mass. - even if it was uncertain," André says.
+Andrï¿½ covered immigration issues in Boston when a temporary protection program for primarily Venezuelan and Haitian immigrants got rescinded.
+"I remember it threw me off how happy many - not all - but many people in the migrant shelters seemed. They had these stories of profound suffering on their journeys and in their home countries at the hands of governments and criminals. But they had this brief moment of safety - there in Chelsea, Mass. - even if it was uncertain," Andrï¿½ says.
 "It's not to idealize migrants - to say that they all have pure intentions of improving themselves and the country. But buried beneath the sands of the desert and the thousands of remains therein, there lies at least a few shriveled up American Dreams ... a few mythologies of hope, of enterprise for good, old fashioned hard work ... that died invisibly beside those scattered skulls and vertebrae. That's a takeaway for me."
 Bill Church is executive editor at The Santa Fe New Mexican.
 
-Load-Date: March 16, 2025
+
 
 
 End of Document
@@ -890,11 +920,12 @@ The Santa Fe New Mexican
 May 5, 2024 Sunday
 
 
-Copyright 2024 The Santa Fe New Mexican All Rights Reserved
-Section: B; Pg. 1
-Length: 797 words
-Byline: Jim Townsend and Randall Pettigrew
-Body
+<<Copyright>>
+2024 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½B; Pg. 1
+Length:ï¿½797 words
+Byline:ï¿½Jim Townsend and Randall Pettigrew
+<<Body>>
 
 
 Recently, most of the Republican caucus of the New Mexico House of Representatives met with many New Mexico sheriffs and representatives of the United States Border Patrol.
@@ -909,10 +940,12 @@ At the Santa Teresa Border Patrol station, which covers 55 miles of the border, 
 We are dedicated to fixing this problem and intend to address it with legislation during the upcoming special session and 60-day session. We hope the governor will work with us during the special session in July to immediately address this catastrophe. Our ignoring the issue has put millions of dollars in the hands of the cartels. Our ignoring the situation has enhanced the value of the cartel's operations. Our ignoring the situation has cost thousands of lives in America. We must not allow this to continue.
 GOP Reps. Jim Townsend and Randall Pettigrew serve in the New Mexico House of Representantives. Townsend - running unopposed for the state Senate - represents District 54, made up of Chaves, Otero and Eddy counties, while Pettigrew hails from District 61 in Lea County.
 
-Load-Date: May 6, 2024
 
 
-End of Document
+
+
+<<Start of Document>>
+
 
 
 Demons' balanced attack keys win
@@ -920,11 +953,12 @@ The Santa Fe New Mexican
 December 22, 2018 Saturday
 
 
-Copyright 2018 The Santa Fe New Mexican All Rights Reserved
-Section: SPORTS; Pg. B-3
-Length: 654 words
-Byline: James Barron , jbarron@sfnewmexican.com
-Body
+<<Copyright>>
+2018 The Santa Fe New Mexican All Rights Reserved
+Section:ï¿½SPORTS; Pg. B-3
+Length:ï¿½654 words
+Byline:ï¿½James Barron , jbarron@sfnewmexican.com
+<<Body>>
 
 
 In response to actions taken or neglected by U.S. Border Patrol employees and federal troops in our state of New Mexico, and neighboring border states, I trust that Gov. Susana Martinez and Gov.-elect Michelle Lujan Grisham make it unmistakably clear that we expect humane, civil and dignified treatment of all human beings within our state boundaries regardless of nationality, citizenship status, gender, age, color and any other condition.
@@ -980,7 +1014,7 @@ This fun activity was introduced by a Republican congressional inquiry of Google
 Bernardo C' de Baca
 Santa Fe
 
-Load-Date: December 24, 2018
+
 
 
 
