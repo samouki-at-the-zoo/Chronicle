@@ -1,5 +1,6 @@
 from article_classification import ClassificationConfig, process_articles_in_batches
 from match import MatchConfig, process_classifications
+from reset import reset
 
 texas__classification_config = ClassificationConfig(
     data_file="./out/texas/article_content.json",
@@ -44,12 +45,35 @@ sandiego__match_config = MatchConfig(
 )
 
 if __name__ == "__main__":
+    # Reset the output directories
+    reset()
+
+    # Process articles in batches
+    print("Starting article classification")
+
+    print(f"Processing {texas__classification_config.NEWSPAPER} articles")
     process_articles_in_batches(texas__classification_config)
+
+    print(f"Processing {arizona__classification_config.NEWSPAPER} articles")
     process_articles_in_batches(arizona__classification_config)
+
+    print(f"Processing {sandiego__classification_config.NEWSPAPER} articles")
     process_articles_in_batches(sandiego__classification_config)
 
-    process_classifications(texas__classification_config)
-    process_classifications(arizona__classification_config)
+    print("Finished article classification")
+
+    # After processing articles, we now process classifications
+    print("Starting classification processing")
+
+    print(f"Processing {texas__match_config.NEWSPAPER} classifications")
+    process_classifications(texas__match_config)
+
+    print(f"Processing {arizona__match_config.NEWSPAPER} classifications")
+    process_classifications(arizona__match_config)
+
+    print(f"Processing {sandiego__match_config.NEWSPAPER} classifications")
     process_classifications(sandiego__match_config)
+
+    print("Finished classification processing")
 
     print("ok")
