@@ -1,0 +1,24 @@
+[
+    {
+        "ID": 6,
+        "Classifications": [
+            7,
+            8
+        ]
+    },
+    {
+        "ID": 8,
+        "Classifications": [
+            7,
+            8
+        ]
+    },
+    {
+        "ID": 9,
+        "Classifications": [
+            2,
+            3,
+            5
+        ]
+    }
+]
