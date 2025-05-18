@@ -85,7 +85,8 @@ If you need to restart from scratch, you can reset all data:
 python src/reset.py
 ```
 
-**Warning**: This will prompt for confirmation since it's a destructive action that deletes all processed data and classifications.
+>[!Warning]
+>This will prompt for confirmation since it's a destructive action that deletes all processed data and classifications.
 
 ### Running Individual Components
 
