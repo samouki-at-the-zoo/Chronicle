@@ -6,7 +6,7 @@ May 31, 2014 Saturday
 Section:�Main News; Pg. A-1
 Length:�903 words
 Byline:�GREG MORAN, U-T
-Body
+<<Body>>
 
 
 
@@ -41,7 +41,7 @@ greg.moran@utsandiego.com (619) 293-1236 Twitter @GregMoran
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 
@@ -55,7 +55,7 @@ October 8, 2012 Monday
 Section:�Local; Pg. B-4
 Length:�336 words
 Byline:�MIKE LEE, U-T
-Body
+<<Body>>
 
 
 
@@ -80,7 +80,7 @@ Iredale is doing his own investigation, which he said raised serious questions a
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 SMUGGLERS GET PRISON TIME; Coyotes doubted woman could withstand rugged border trek
@@ -92,7 +92,7 @@ Section:�Local; Pg. NI-5
 Length:�735 words
 Byline:�KRISTINA DAVIS, U-T
 Dateline:�San Diego 
-Body
+<<Body>>
 
 
 
@@ -128,7 +128,7 @@ Razo is working to gain legal status so he can remain in the U.S. with his child
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 Politicians, groups blast Trump and border wall
@@ -141,7 +141,7 @@ Section:�NEWS; A; Pg. 6
 Length:�585 words
 Byline:�Teri Figueroa;& David Hernandez
 Highlight:�Rep. Juan Vargas told the crowd at Barrio Logan's Chicano Park on Monday that the proposed border wall "will lead to absolutely nothing but more deaths."John Gibbins U-T
-Body
+<<Body>>
 
 
 
@@ -170,7 +170,7 @@ teri.figueroa@sduniontribune.com
 
 ?
 
-End of Document
+<<End of Document>>
 Fact-checking president's comments on immigration
 The San Diego Union Tribune
 February 6, 2019 Wednesday
@@ -180,7 +180,7 @@ Final Edition
 Section:�NEWS; A; Pg. 6
 Length:�855 words
 Highlight:�In his State of the Union address, President Donald Trump again urged Congress to address what he called "an urgent national crisis" on the southern border.Hayne Palmour IV U-T
-Body
+<<Body>>
 
 
 
@@ -220,7 +220,7 @@ Staff writer Kristina Davis, The Associated Press and The New York Times contrib
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 Man gets 5 years prison in deaths of 3 immigrants; He admitted driving them from Mexico in trunk of car in 2019
@@ -233,7 +233,7 @@ Section:�LOCAL; Part B; Pg. 1
 Length:�503 words
 Byline:�Alex Riggins
 Dateline:� SAN DIEGO  
-Body
+<<Body>>
 
 
 
@@ -260,7 +260,7 @@ PHOTO: Neil Edwin Valera uses his Sentri pass as he enters the U.S. from Tijuana
 
 ?
 
-End of Document
+<<End of Document>>
 
 BORDER PATROL SUED BY FAMILY OVER KILLING BY AGENT; Woman shot while attempting to flee in car; officer�s past disciplinary problems raised
 The San Diego Union-Tribune
@@ -271,7 +271,7 @@ Section:�Local; Pg. B-4
 Length:�541 words
 Byline:�GREG MORAN, U-T
 Dateline:�San Diego 
-Body
+<<Body>>
 
 
 
@@ -294,7 +294,7 @@ The Border Patrol declined to say what Tackett�s current status is. A statemen
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 Border agency fires 4 over posts; Dozens disciplined, suspended in probe of social media abuses
@@ -307,7 +307,7 @@ Section:�NEWS; Part A; Pg. 1
 Length:�715 words
 Byline:�Molly O'Toole
 Dateline:� WASHINGTON  
-Body
+<<Body>>
 
 
 
@@ -338,7 +338,7 @@ O'Toole writes for the Los Angeles Times.
 
 ?
 
-End of Document
+<<End of Document>>
 
 Demonstrators gather at border to protest death
 The San Diego Union-Tribune
@@ -348,7 +348,7 @@ June 4, 2010 Friday
 Section:�Our Region; Pg. B-2
 Length:�850 words
 Byline:�SANDRA DIBBLE | TANYA MANNES | SUSAN SHRODER | LEONEL SANCHEZ
-Body
+<<Body>>
 
 
 
@@ -385,7 +385,7 @@ LEONEL SANCHEZ
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 
@@ -397,7 +397,7 @@ June 3, 2010 Thursday
 Section:�Our Region; Pg. B-4
 Length:�467 words
 Byline:�By Leslie Berestein, STAFF WRITER
-Body
+<<Body>>
 
 
 
@@ -418,7 +418,7 @@ Staff writer Kristina Davis contributed to this report. Leslie Berestein: (619) 
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 MAN COLLAPSES, DIES AT BORDER INSPECTION
@@ -428,7 +428,7 @@ February 18, 2013 Monday
 ?Copyright 2013 The San Diego Union-Tribune
 Section:�Local; Pg. B-2
 Length:�726 words
-Body
+<<Body>>
 
 
 
@@ -475,7 +475,7 @@ Sandra Dibble � U-T
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 college Students protest Border Patrol, Chick-fil-A
@@ -488,7 +488,7 @@ Section:�LOCAL; B; Pg. 3
 Length:�543 words
 Byline:�GARY WARTH
 Highlight:�Students protest at Cal State San Marcos Thursday.Misael VirgenU-T
-Body
+<<Body>>
 
 
 
@@ -517,7 +517,7 @@ gary.warth@sduniontribune.com
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 Operation Gatekeeper cited 25 years later for deaths, distress at border
@@ -530,7 +530,7 @@ Section:�LOCAL; B; Pg. 1
 Length:�729 words
 Byline:�Kristina Davis
 Highlight:�A field in Holtville holds the graves of more than 200 unidentified migrants who died trying to cross the desert since Operation Gatekeeper began.U-T file
-Body
+<<Body>>
 
 
 
@@ -566,7 +566,7 @@ kristina.davis@sduniontribune.com
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 MEXICO CONDEMNS FATAL BORDER INCIDENT; Man threw rocks at agent, who shot him
@@ -577,7 +577,7 @@ February 21, 2014 Friday
 Section:�Local; Pg. B-5
 Length:�503 words
 Byline:�LYNDSAY WINKLEY, U-T
-Body
+<<Body>>
 
 
 
@@ -611,7 +611,7 @@ Mexican government officials and the San Diego consulate are trying to locate fa
 
 ?
 
-End of Document
+<<End of Document>>
 
 Largest of 3 caravans splintering?Smaller groups break off as bus vow broken, migrants trudge through 'route of death'
 The San Diego Union Tribune
@@ -622,7 +622,7 @@ Final Edition
 Section:�NEWS; A; Pg. 8
 Length:�486 words
 Highlight:�Central American migrants ride in the trunk of a taxi in Acayucan, Veracruz state, Mexico, Saturday.Marco Ugarte AP
-Body
+<<Body>>
 
 
 
@@ -646,7 +646,7 @@ Another caravan, also of about 1,000 to 1,500 people, entered Mexico earlier in 
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 WRONGFUL DEATH CLAIM AGAINST BORDER PATROL; Agent who fatally shot woman suspended while serving as Imperial deputy
@@ -657,7 +657,7 @@ October 13, 2012 Saturday
 Section:�Main News; Pg. A-1
 Length:�942 words
 Byline:�PAULINE REPARD, U-T
-Body
+<<Body>>
 
 
 
@@ -695,7 +695,7 @@ Staff writer Greg Moran contributed to this report. pauline.repard@utsandiego.co
 
 ?
 
-End of Document
+<<End of Document>>
 BORDER PATROL SHOOTING REPORT SOUGHT BY ACLU
 The San Diego Union-Tribune
 May 23, 2014 Friday
@@ -704,7 +704,7 @@ May 23, 2014 Friday
 Section:�Local; Pg. B-2
 Length:�216 words
 Dateline:�SAN DIEGO 
-Body
+<<Body>>
 
 
 
@@ -720,7 +720,7 @@ roxana popescu � U-T
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 CRIME, COURTS & PUBLIC SAFETY; Driver suspected of auto theft arrested after chase
@@ -731,7 +731,7 @@ Final Edition
 ?Copyright 2023 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; Part B; Pg. 1
 Length:�697 words
-Body
+<<Body>>
 
 
 
@@ -773,7 +773,7 @@ City News Service
 
 ?
 
-End of Document
+<<End of Document>>
 
 Homeland Security implements its updated use-of-force policy; Critics say changes mandated by Biden fall short of real reform
 The San Diego Union-Tribune
@@ -784,7 +784,7 @@ Final Edition
 Section:�NEWS; Part A; Pg. 1
 Length:�1887 words
 Byline:�Alex Riggins
-Body
+<<Body>>
 
 
 
@@ -845,7 +845,7 @@ PHOTO: The changes to the Department of Homeland Security's use-of-force policy 
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 The realities of the wall
@@ -858,7 +858,7 @@ Section:�NEWS; A; Pg. 1
 Length:�2486 words
 Byline:�Peter Rowe
 Highlight:�In Jacumba, border fencing changes from steel poles to welded surplus helicopter landing pads, placed sideways. Gaps in border fencing between California and Mexico include a section south of Campo between Jacumba and Tecate. In San Diego County, fencing exists for 46 of 60 miles. Some portions have more than one layer of reinforcement. The San Ysidro Port of Entry is the busiest land border crossing in the world, with nearly 21 million people entering the U.S. annually. A U.S. Border Patrol agent looks west near San Diego. The county border sector once was overrun with illegal crossers from Mexico until Operation Gatekeeper in 1994. The U.S. border fence with Mexico extends to the Pacific Ocean at Tijuana's Las Playas and near the Bullring by the Sea. Another fence runs parallel to the left next to San Diego's Friendship Park near the coast. A Border Patrol unit moves next to the fence east of Calexico last week. Improved fencing in the Imperial Valley pushed illegal crossers east to risky treks in the desert and mountains.Peggy Peattie U-T john Gibbins U-T John Gibbins U-T U-T FILE John Gibbins U-T John Gibbins U-T
-Body
+<<Body>>
 
 
 
@@ -957,7 +957,7 @@ peter.rowe@sduniontribune.com
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 MAN AGREES TO PLEA DEAL IN SMUGGLING DEATHS OF 2 MEXICANS IN CAR TRUNK
@@ -967,7 +967,7 @@ January 28, 2015 Wednesday
 ?Copyright 2015 The San Diego Union-Tribune
 Section:�Local; Pg. NI-2
 Length:�862 words
-Body
+<<Body>>
 
 
 
@@ -1022,7 +1022,7 @@ dana littlefield � U-T
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 Man shot with Taser in fight at border dies; Victim had been in country illegally
@@ -1034,7 +1034,7 @@ Section:�Our Region; Pg. B-3
 Length:�455 words
 Byline:�By Leslie Berestein and Kristina Davis, STAFF WRITERS
 Dateline:�SAN YSIDRO 
-Body
+<<Body>>
 
 
 
@@ -1058,7 +1058,7 @@ Leslie Berestein: (619) 542-4579; leslie.berestein@uniontrib.com Kristina Davis:
 
 ?
 
-End of Document
+<<End of Document>>
 
 BORDER PATROL CLARIFIES USE OF FORCE POLICY; Action comes after incidents in which agents fatally shot rock-throwers
 The San Diego Union-Tribune
@@ -1068,7 +1068,7 @@ March 8, 2014 Saturday
 Section:�Main News; Pg. A-1
 Length:�1081 words
 Byline:�ROXANA POPESCU & SANDRA DIBBLE, U-T
-Body
+<<Body>>
 
 
 
@@ -1111,7 +1111,7 @@ Source: Border Patrol directives issued Friday
 
 ?
 
-End of Document
+<<End of Document>>
 
 PRISON FOR SMUGGLER WHO LET 2 DIE IN TRUNK; 7-year term for role in fatal border crossing in 2014
 The San Diego Union-Tribune
@@ -1122,7 +1122,7 @@ Section:�Local; Pg. NI-4
 Length:�469 words
 Byline:�BY KRISTINA DAVIS
 Dateline:�SAN DIEGO 
-Body
+<<Body>>
 
 
 
@@ -1147,7 +1147,7 @@ kristina.davis@sduniontribune.com � (619) 293-1391 Twitter: @kristinadavis
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 BORDER RIGHTS AFFIRMED; What happened to me was wrong; The federal government has settled a lawsuit filed by the ACLU, affirming that border crossers have the right to record video and take photos. Below, ACLU officials and the two U.S. citizens from the region who were plaintiffs in the case comment on the matter. Also, Customs and Border Protection provides a statement on its response to the settlement.
@@ -1159,7 +1159,7 @@ Final Edition
 Section:�OPINION; Part B; Pg. 1
 Length:�771 words
 Byline:�Christian Ramirez
-Body
+<<Body>>
 
 
 
@@ -1186,7 +1186,7 @@ Ramirez is a community activist and policy director with SEIU USWW who lives in 
 
 ?
 
-End of Document
+<<End of Document>>
 
 PRISON FOR SMUGGLER WHO LET 2 DIE IN TRUNK; 7-year term for fatal 2014 border crossing
 The San Diego Union-Tribune
@@ -1197,7 +1197,7 @@ Section:�Local; Pg. B-3
 Length:�469 words
 Byline:�BY KRISTINA DAVIS
 Dateline:�SAN DIEGO 
-Body
+<<Body>>
 
 
 
@@ -1222,7 +1222,7 @@ kristina.davis@sduniontribune.com � (619) 293-1391 Twitter: kristinadavis
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 
@@ -1236,7 +1236,7 @@ Section:�NEWS; A; Pg. 1
 Length:�1174 words
 Byline:�Kate Morrissey
 Highlight:�The last "immigrant crossing" sign along Interstate 5 near the San Ysidro border crossing has disappeared and is assumed stolen. Caltrans officials stopped replacing the signs years ago. The last immigrant sign, before disappearing, was posted between the interstates in San Ysidro.U-T file John Gastaldo
-Body
+<<Body>>
 
 
 
@@ -1286,7 +1286,7 @@ Twitter: @bgirledukate
 
 ?
 
-End of Document
+<<End of Document>>
 
 DATA ON USE OF FORCE IS SCARCE; Border Patrol and Customs records called incomplete
 The San Diego Union-Tribune
@@ -1296,7 +1296,7 @@ September 18, 2013 Wednesday
 Section:�Local; Pg. B-1
 Length:�618 words
 Byline:�GREG MORAN, U-T
-Body
+<<Body>>
 
 
 
@@ -1321,7 +1321,7 @@ The Associated Press contributed to this report. greg.moran@utsandiego.com (619)
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 Trump's policies
@@ -1334,7 +1334,7 @@ Section:�NEWS; A; Pg. 1
 Length:�1271 words
 Byline:�Sandra Dibble
 Highlight:�At the international border, an Immigration and Customs Enforcement agent releases handcuffs on a woman being deported to Mexico, as a Mexican official in the background reads paperwork for a man who also is being deported. Maria Robles, 38, a single mother who left twin adolescent daughters behind when she was deported on Feb. 7, is staying with relatives in Tijuana. Fencing enclosing a small yard along the international border on the San Ysidro side includes a gate through which deportees are transferred into the hands of Mexican repatriation officials.U-T photo David Maung U-T file
-Body
+<<Body>>
 
 
 
@@ -1371,7 +1371,7 @@ Twitter: @sandradibble
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 Students rally against Border Patrol, eatery
@@ -1384,7 +1384,7 @@ Section:�LOCAL; B; Pg. 1
 Length:�649 words
 Byline:�GARY WARTH
 Highlight:�MiraCosta student Jacky De Los Santos joins MEChA, The Gay/Straight Alliance and the Black Student Union in protests Thursday.Misael VirgenU-T
-Body
+<<Body>>
 
 
 
@@ -1421,7 +1421,7 @@ protest
 
 ?
 
-End of Document
+<<End of Document>>
 
 MAN AGREES TO PLEA DEAL IN SMUGGLING DEATHS OF 2 MEXICANS IN CAR TRUNK
 The San Diego Union-Tribune
@@ -1430,7 +1430,7 @@ January 28, 2015 Wednesday
 ?Copyright 2015 The San Diego Union-Tribune
 Section:�Local; Pg. B-2
 Length:�862 words
-Body
+<<Body>>
 
 
 
@@ -1485,7 +1485,7 @@ dana littlefield � U-T
 
 ?
 
-End of Document
+<<End of Document>>
 
 Suspected migrant smuggler arrested in deadly crash; Man accused of organizing crossing that led to 13 deaths
 The San Diego Union-Tribune
@@ -1496,7 +1496,7 @@ Final Edition
 Section:�NEWS; Part A; Pg. 1
 Length:�690 words
 Byline:�Kristina Davis
-Body
+<<Body>>
 
 
 
@@ -1528,7 +1528,7 @@ PHOTO: An investigator looks over an SUV involved in a crash in Holtville on Mar
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 
@@ -1540,7 +1540,7 @@ June 30, 2013 Sunday
 Section:�Main News; Pg. A-4
 Length:�286 words
 Byline:�GREG MORAN
-Body
+<<Body>>
 
 
 
@@ -1555,7 +1555,7 @@ Iredale then said in a June 21 letter he will file his upcoming motions with the
 
 ?
 
-End of Document
+<<End of Document>>
 
 Migrant deaths on U.S.-Mexico border
 The San Diego Union-Tribune
@@ -1564,7 +1564,7 @@ January 23, 2011 Sunday
 ?Copyright 2011 The San Diego Union-Tribune
 Section:�Local; Pg. B-5
 Length:�22 words
-Body
+<<Body>>
 
 
 
@@ -1580,7 +1580,7 @@ Source: U.S. Customs and Border Protection
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 Death a black mark for customs agency
@@ -1591,7 +1591,7 @@ Final Edition
 ?Copyright 2017 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; B; Pg. 5
 Length:�218 words
-Body
+<<Body>>
 
 
 
@@ -1603,7 +1603,7 @@ The officers continue to work for the customs agency. In the lawsuit, their lawy
 
 ?
 
-End of Document
+<<End of Document>>
 
 Border agent to be retried in teen's death
 The San Diego Union Tribune
@@ -1613,7 +1613,7 @@ Final Edition
 ?Copyright 2018 The San Diego Union-Tribune All Rights Reserved
 Section:�NEWS; A; Pg. 12
 Length:�291 words
-Body
+<<Body>>
 
 
 
@@ -1634,7 +1634,7 @@ Elena Rodriguez was killed when Swartz fired 16 shots through a 20-foot fence on
 
 ?
 
-End of Document
+<<End of Document>>
 
 CHANGING THE NARRATIVE; Time for Latinos to stand up, speak up and be heard
 The San Diego Union-Tribune
@@ -1645,7 +1645,7 @@ Final Edition
 Section:�OPINION; Part B; Pg. 1
 Length:�709 words
 Byline:�ENRIQUE MORONES
-Body
+<<Body>>
 
 
 
@@ -1671,7 +1671,7 @@ Morones is founder of Gente Unida, House of Mexico and Border Angels and a commi
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 2 SUSPECTED SMUGGLERS ARRESTED; WOMAN DIED
@@ -1682,7 +1682,7 @@ September 4, 2014 Thursday
 Section:�Local; Pg. NI-2
 Length:�291 words
 Dateline:�SAN DIEGO 
-Body
+<<Body>>
 
 
 
@@ -1702,7 +1702,7 @@ Kristina Davis � U-T
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 DATA ON USE OF FORCE IS SCARCE; Border Patrol and Customs records called incomplete
@@ -1713,7 +1713,7 @@ September 18, 2013 Wednesday
 Section:�Local; Pg. NI-1
 Length:�618 words
 Byline:�GREG MORAN, U-T
-Body
+<<Body>>
 
 
 
@@ -1738,7 +1738,7 @@ The Associated Press contributed to this report. greg.moran@utsandiego.com (619)
 
 ?
 
-End of Document
+<<End of Document>>
 
 The smell of death
 The San Diego Union Tribune
@@ -1749,7 +1749,7 @@ Final Edition
 Section:�LOCAL; B; Pg. 5
 Length:�789 words
 Byline:�Eugene Robinson
-Body
+<<Body>>
 
 
 
@@ -1774,7 +1774,7 @@ Robinson can be reached at eugenerobinson@washpost.com
 
 ?
 
-End of Document
+<<End of Document>>
 
 Not guilty pleaS IN poway shooting?Suspect in synagogue attack faces 109 federal charges
 The San Diego Union Tribune
@@ -1785,7 +1785,7 @@ Final Edition
 Section:�LOCAL; B; Pg. 1
 Length:�1003 words
 Byline:�Kristina Davis
-Body
+<<Body>>
 
 
 
@@ -1821,7 +1821,7 @@ kristina.davis@sduniontribune.com
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 ON THE OUTSIDE LOOKING IN; Order, wall help beef up our border; Will the Biden administration end a Trump-era program used to limit asylum seekers called Title 42? It's unclear. Today and Tuesday, we publish five different perspectives on how the federal government should process asylum seekers at the U.S. border. Below, you will hear from a CEO whose nonprofit was actively involved in sheltering migrants in San Diego during the pandemic, a public health professor and an advocate for effective border security.
@@ -1833,7 +1833,7 @@ Final Edition
 Section:�LOCAL; Part B; Pg. 1
 Length:�896 words
 Byline:�Ted Hilton
-Body
+<<Body>>
 
 
 
@@ -1853,7 +1853,7 @@ Hilton is an advocate for effective border security who lives in San Diego.
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 20 rescued from flooded PIPES?They were caught in drainage network along border; person found dead at river mouth
@@ -1866,7 +1866,7 @@ Section:�LOCAL; B; Pg. 1
 Length:�331 words
 Byline:�Joshua Emerson Smith
 Highlight:�Two of the 20 people rescued after being trapped in a culvert during Thursday night's storm.Doug Aguilard On Scene TV
-Body
+<<Body>>
 
 
 
@@ -1884,7 +1884,7 @@ joshua.smith@sduniontribune.com
 
 ?
 
-End of Document
+<<End of Document>>
 
 MEXICAN MAN, WOMAN DIED OF HYPOTHERMIA
 The San Diego Union-Tribune
@@ -1894,7 +1894,7 @@ February 23, 2011 Wednesday
 Section:�Local; Pg. B-2
 Length:�305 words
 Byline:�Pauline Repart
-Body
+<<Body>>
 
 
 
@@ -1913,7 +1913,7 @@ Pauline Repard � U-T
 
 ?
 
-End of Document
+<<End of Document>>
 
 Agent fatally shoots man near San Ysidro mall; Victim was allegedly attempting to enter U.S. illegally
 The San Diego Union-Tribune
@@ -1925,7 +1925,7 @@ Section:�NEWS; Part A; Pg. 1
 Length:�763 words
 Byline:�Alex Riggins
 Dateline:� SAN YSIDRO  
-Body
+<<Body>>
 
 
 
@@ -1952,7 +1952,7 @@ alex.riggins@sduniontribune.com
 
 ?
 
-End of Document
+<<End of Document>>
 
 MANY RIVERS TO CROSS; We were blessed to make it to the United States
 The San Diego Union-Tribune
@@ -1963,7 +1963,7 @@ Final Edition
 Section:�LOCAL; Part B; Pg. 1
 Length:�803 words
 Byline:�Jean Pierre
-Body
+<<Body>>
 
 
 
@@ -1987,7 +1987,7 @@ Pierre is a native of Croix des Bouquets, Haiti. He is married with a 3-month-ol
 
 ?
 
-End of Document
+<<End of Document>>
 
 3 killed in crash after truck flees U.S. border patrol agents?8 others in pickup injured after high-speed chase on I-8 ends near Boulevard
 The San Diego Union Tribune
@@ -1998,7 +1998,7 @@ Final Edition
 Section:�NEWS; A; Pg. 1
 Length:�291 words
 Byline:�Alex Riggins
-Body
+<<Body>>
 
 
 
@@ -2020,7 +2020,7 @@ Twitter: @Alex_Riggins
 
 ?
 
-End of Document
+<<End of Document>>
 
 9 die in immigrant-smuggling attempt
 The San Diego Union Tribune
@@ -2032,7 +2032,7 @@ Section:�NEWS; A; Pg. 1
 Length:�1401 words
 Byline:�ERIC GAY; & WILL WEISSERT
 Highlight:�Law enforcement officers in San Antonio inspect the big rig in which the migrants' bodies were found. A hearse sits in the parking lot of a Walmart in San Antonio, where nine people died after being packed into a big rig.EDWARD A. ORNELAS TNS ERIC GAY AP
-Body
+<<Body>>
 
 
 
@@ -2084,7 +2084,7 @@ Gay and Weissert write for The Associated Press. The New York Times contributed 
 
 ?
 
-End of Document
+<<End of Document>>
 
 Trial raises issue about border aid: criminal or charitable??Volunteer groups awaiting?  outcome for migrant helper charged with conspiracy
 The San Diego Union Tribune
@@ -2096,7 +2096,7 @@ Section:�NEWS; A; Pg. 1
 Length:�1882 words
 Byline:�Kristina Davis
 Highlight:�Volunteer Scott Warren is on trial in Tucson after providing food, water and beds to two migrants last year. Volunteers for the humanitarian aid organization No More Deaths carry food and water for border-crossing migrants last month near Ajo, Ariz. The volunteers distribute the aid along trails in remote areas where migrants pass after crossing from Mexico. A flag draws attention to water bottles at a station for illegal border crossers in the desert west of Calexico. The stations are permitted by the Bureau of Land Management.John Moore Getty Images John Moore Getty Images David McNew Getty Images
-Body
+<<Body>>
 
 
 
@@ -2168,7 +2168,7 @@ kristina.davis@sduniontribune.com
 
 ?
 
-End of Document
+<<End of Document>>
 
 'La Bestia' victims warn of dangerous journey
 The San Diego Union Tribune
@@ -2178,7 +2178,7 @@ Final Edition
 ?Copyright 2016 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; B; Pg. 2
 Length:�335 words
-Body
+<<Body>>
 
 
 
@@ -2197,7 +2197,7 @@ tatiana.sanchez@sduniontribune.com
 
 ?
 
-End of Document
+<<End of Document>>
 
 Smugglers thwarted after cutting hole in border fence
 The San Diego Union Tribune
@@ -2208,7 +2208,7 @@ Final Edition
 Section:�LOCAL; B; Pg. 5
 Length:�418 words
 Byline:�Karen Kucher
-Body
+<<Body>>
 
 
 
@@ -2230,7 +2230,7 @@ karen.kucher@sduniontribune.com
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 
@@ -2244,7 +2244,7 @@ Section:�NEWS; A; Pg. 6
 Length:�518 words
 Byline:�MIHIR ZAVERI
 Highlight:�The bodies of Salvadoran �scar Alberto Mart�nez Ram�rez and his nearly 2-year-old daughter, Valeria.JULIA LE DUC AP
-Body
+<<Body>>
 
 
 
@@ -2271,7 +2271,7 @@ Zaveri writes for The New York Times.
 
 ?
 
-End of Document
+<<End of Document>>
 
 
 20 rescued from flooded drain pipes at border; one found dead
@@ -2284,7 +2284,7 @@ Section:�LOCAL; B; Pg. 1
 Length:�332 words
 Byline:�Joshua Emerson Smith
 Highlight:�Two of the 20 people rescued after being trapped in a culvert during Thursday night's storm.Doug Aguilard On Scene TV
-Body
+<<Body>>
 
 
 
@@ -2302,7 +2302,7 @@ joshua.smith@sduniontribune.com
 
 ?
 
-End of Document
+<<End of Document>>
 
 Hospitals report 58 percent increase in border wall trauma falls
 The San Diego Union-Tribune
@@ -2313,7 +2313,7 @@ Distributed by Tribune Content Agency
 Section:�STATE AND REGIONAL NEWS
 Length:�1497 words
 Byline:�Paul Sisson, The San Diego Union-Tribune
-Body
+<<Body>>
 
 
 
@@ -2356,7 +2356,7 @@ UCSD does receive some reimbursement for patient care, though it falls short of 
 
 ?
 
-End of Document
+<<End of Document>>
 
 BORDER AGENT KILLS MAN AT FENCE; Rocks were thrown at officers trying to make arrests
 The San Diego Union-Tribune
@@ -2366,7 +2366,7 @@ June 23, 2011 Thursday
 Section:�Main News; Pg. A-1
 Length:�801 words
 Byline:�DEBBI BAKER & SANDRA DIBBLE, U-T
-Body
+<<Body>>
 
 
 
@@ -2410,7 +2410,7 @@ CAPTIONS: John Frey of the American Friends Service Committee films the spot on 
 
 ?
 
-End of Document
+<<End of Document>>
 
 BORDER:; Trek reveals risks some migrants take
 The San Diego Union-Tribune
@@ -2421,7 +2421,7 @@ Final Edition
 Section:�LOCAL; Part B; Pg. 1
 Length:�1174 words
 Byline:�Kate Morrissey
-Body
+<<Body>>
 
 
 
@@ -2468,4 +2468,4 @@ PHOTO: Customs and Border Protection spokeswoman Jacqueline Wasiluk climbs north
 
 ?
 
-End of Document
+<<End of Document>>

@@ -9,7 +9,7 @@ Copyright 2018 The San Diego Union-Tribune All Rights Reserved
 Section:�NEWS; A; Pg. 5
 Length:�1226 words
 Byline:�Kate Morrissey
-Body
+<<Body>>
 
 
 The Department of Justice is implementing new performance metrics for immigration judges to speed up rulings and get rid of the court's growing backlog of hundreds of thousands of cases. It's a move that the judges union, worried that the fast pace will affect their ability to decide cases fairly, has pushed back on since it was proposed last year. 
@@ -50,7 +50,7 @@ Twitter: @bgirledukate
 Load-Date:�April 5, 2018
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -63,7 +63,7 @@ Copyright 2011 The San Diego Union-Tribune
 Section:�Local; Pg. B-2
 Length:�285 words
 Dateline:�SAN DIEGO 
-Body
+<<Body>>
 
 
 SAN DIEGO
@@ -81,7 +81,7 @@ elizabeth aguilera � U-T
 Load-Date:�November 11, 2011
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -98,7 +98,7 @@ Copyright 2019 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; B; Pg. 3
 Length:�732 words
 Byline:�Alex Riggins
-Body
+<<Body>>
 
 
 SAN DIEGO
@@ -131,7 +131,7 @@ alex.riggins@sduniontribune.com
 Load-Date:�April 16, 2019
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -147,7 +147,7 @@ Copyright 2021 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; Part B; Pg. 1
 Length:�878 words
 Byline:�Kate Morrissey
-Body
+<<Body>>
 
 
 When Carlitos, a 2-year-old boy from Guatemala, was finally allowed to enter the United States from Tijuana, it was in an ambulance.
@@ -185,7 +185,7 @@ PHOTO: Ana shows photos of her son, Carlitos, on her phone. The boy has a form o
 Load-Date:�October 25, 2021
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -200,7 +200,7 @@ Copyright 2018 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; B; Pg. 19
 Length:�515 words
 Byline:�Kristina Davis
-Body
+<<Body>>
 
 
 SAN DIEGO 
@@ -224,7 +224,7 @@ kristina.davis@sduniontribune.com
 Load-Date:�August 9, 2018
 
 
-End of Document
+<<End of Document>>
 
 
 TWO BODIES BELIEVED TO BE ILLEGAL BORDER CROSSERS'
@@ -235,7 +235,7 @@ February 22, 2011 Tuesday
 Copyright 2011 The San Diego Union-Tribune
 Section:�Local; Pg. B-2
 Length:�320 words
-Body
+<<Body>>
 
 
 east county
@@ -266,7 +266,7 @@ Graphic
 Load-Date:�March 2, 2011
 
 
-End of Document
+<<End of Document>>
 
 
 CRIME, COURTS, FIRE & PUBLIC SAFETY; Passenger killed, several people seriously injured in wrong-way crash on I-5
@@ -278,7 +278,7 @@ Final Edition
 Copyright 2021 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; Part B; Pg. 1
 Length:�985 words
-Body
+<<Body>>
 
 
 A man driving north in the southbound lanes of Interstate 5 near Carmel Valley collided with several cars early Tuesday, killing a 52-year-old passenger in one of the vehicles and seriously injuring several others.
@@ -329,7 +329,7 @@ City News Service
 Load-Date:�June 2, 2021
 
 
-End of Document
+<<End of Document>>
 
 
 2 killed in collision ID'd
@@ -341,7 +341,7 @@ Final Edition
 Copyright 2016 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; B; Pg. 2
 Length:�358 words
-Body
+<<Body>>
 
 
 SAN DIEGO
@@ -372,7 +372,7 @@ teri.figueroa@sduniontribune.com
 Load-Date:�September 5, 2016
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -388,7 +388,7 @@ Copyright 2021 The San Diego Union-Tribune All Rights Reserved
 Section:�NEWS; Part A; Pg. 1
 Length:�2519 words
 Byline:�Wendy Fry & David Hernandez, & David Hernandez
-Body
+<<Body>>
 
 
 On a Saturday in early May, Maria Eugenia Chavez Segovia phoned her youngest son to tell him she was coming home to Mexico City, and then to the remote village in south Queretaro where she was raised.
@@ -476,7 +476,7 @@ PHOTO: A woman holds an urn with incense and prays over the open casket of Chave
 Load-Date:�June 1, 2021
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -492,7 +492,7 @@ Final Edition
 Copyright 2022 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; Part B; Pg. 1
 Length:�999 words
-Body
+<<Body>>
 
 
 SAN DIEGO
@@ -553,7 +553,7 @@ emily.alvarenga@sduniontribune.com
 Load-Date:�May 26, 2022
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -569,7 +569,7 @@ Distributed by Tribune Content Agency
 Section:�STATE AND REGIONAL NEWS
 Length:�151 words
 Byline:�Caleb Lunetta, The San Diego Union-Tribune
-Body
+<<Body>>
 
 
 Local and federal officials are investigating what led to the death of a person who was found near the U.S.-Mexico border wall last week, according to Customs and Border Protection.
@@ -584,7 +584,7 @@ This story originally appeared in San Diego Union-Tribune.
 Load-Date:�March 26, 2024
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -592,8 +592,7 @@ End of Document
 
 
 
-CHASEs end in injuries, two deaths
-Two Border Patrol-related crashes happen within an hour of each other in E. County
+CHASEs end in injuries, two deaths Two Border Patrol-related crashes happen within an hour of each other in E. County
 The San Diego Union Tribune
 February 21, 2019 Thursday
 Final Edition
@@ -603,7 +602,7 @@ Copyright 2019 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; B; Pg. 1
 Length:�578 words
 Byline:�Alex Riggins
-Body
+<<Body>>
 
 
 EAST COUNTY
@@ -626,14 +625,13 @@ alex.riggins@sduniontribune.com
 Load-Date:�February 21, 2019
 
 
-End of Document
+<<End of Document>>
 
 
 
 
 
-Body in river ID'd as Mexican citizen
-Crime & Public Safety
+Body in river ID'd as Mexican citizen Crime & Public Safety
 The San Diego Union Tribune
 March 21, 2019 Thursday
 Final Edition
@@ -642,7 +640,7 @@ Final Edition
 Copyright 2019 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; B; Pg. 2
 Length:�558 words
-Body
+<<Body>>
 
 
 SAN DIEGO 
@@ -681,7 +679,7 @@ alex.riggins@sduniontribune.com
 Load-Date:�March 21, 2019
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -698,7 +696,7 @@ Copyright 2018 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; B; Pg. 7
 Length:�473 words
 Byline:�DULCE GARCIA
-Body
+<<Body>>
 
 
 This week San Diego shows solidarity with our immigrant community, shows love to our neighbors to the south and love for American values that include compassion, freedom, equality for all and family values. The purpose of President Donald Trump's visit is to see his prototypes for a wall. He is not here to engage the community and to ask how to revitalize our border community. Rather, the president is here to create even more fear and division. If he took a good look, he would know the wall is not needed, and if he listened carefully, he would know that we do not want it. 
@@ -711,7 +709,7 @@ Garcia is an immigration attorney and DACA recipient.
 Load-Date:�March 13, 2018
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -727,7 +725,7 @@ Copyright 2021 The San Diego Union-Tribune All Rights Reserved
 Section:�NEWS; Part A; Pg. 1
 Length:�953 words
 Byline:�Kate Morrissey
-Body
+<<Body>>
 
 
 The Tijuana plaza just outside of the San Ysidro Port of Entry has once again become a hub for asylum seekers looking for a chance at requesting refuge in the United States.
@@ -767,7 +765,7 @@ PHOTO: A family seeking asylum eats lunch in their tent in the Chaparral Plaza i
 Load-Date:�February 28, 2021
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -781,7 +779,7 @@ Copyright 2013 The San Diego Union-Tribune
 Section:�Local; Pg. NC-1; NI-1
 Length:�561 words
 Byline:�EDWARD SIFUENTES, U-T
-Body
+<<Body>>
 
 
 A play inspired by the experiences of local immigrant families is set to open April 17 at Cal State San Marcos.
@@ -812,13 +810,12 @@ Graphic
 Load-Date:�April 10, 2013
 
 
-End of Document
+<<End of Document>>
 
 
 
 
 U.S. AGENTS SUED IN DEADLY SMUGGLING BOAT CRASH Mexican woman died when Customs boat, panga collided
-
 The San Diego Union-Tribune
 August 27, 2015 Thursday
 
@@ -828,7 +825,7 @@ Section:�Local; Pg. B-1
 Length:�541 wordsN
 Byline:�BY KRISTINA DAVIS
 Dateline:�SAN DIEGO 
-Body
+<<Body>>
 
 
 SAN DIEGO
@@ -851,7 +848,7 @@ kristina.davis@ sduniontribune.com (619) 293-1391 � @kristinadavis
 Load-Date:�September 1, 2015
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -866,7 +863,7 @@ Copyright 2017 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; B; Pg. 4
 Length:�446 words
 Byline:�Kristina Davis
-Body
+<<Body>>
 
 
 SAN DIEGO
@@ -890,7 +887,7 @@ Twitter: @kristinadavis
 Load-Date:�August 4, 2017
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -905,7 +902,7 @@ Distributed by Tribune Content Agency
 Section:�STATE AND REGIONAL NEWS
 Length:�148 words
 Byline:�Caleb Lunetta, The San Diego Union-Tribune
-Body
+<<Body>>
 
 
 Local and federal officials are investigating what led to the death of a person who was found near the U.S.-Mexico border wall last week, according to Customs and Border Protection.
@@ -920,7 +917,7 @@ This story originally appeared in San Diego Union-Tribune.
 Load-Date:�March 26, 2024
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -937,7 +934,7 @@ Section:�Local; Pg. NI-2
 Length:�463 words
 Byline:�BY KRISTINA DAVIS
 Dateline:�SAN DIEGO 
-Body
+<<Body>>
 
 
 SAN DIEGO
@@ -957,13 +954,13 @@ A Customs spokesman said Wednesday that the agency does not comment on pending l
 Load-Date:�August 28, 2015
 
 
-End of Document
+<<End of Document>>
 
 
 
 
 Program led to cruel policies
-The San Diego Union Tribune
+The San Diego Union-Tribune
 October 4, 2019 Friday
 Final Edition
 
@@ -973,7 +970,7 @@ Section:�LOCAL; B; Pg. 7
 Length:�785 words
 Byline:�JENN BUDD
 Highlight:�DEAN ROHRER
-Body
+<<Body>>
 
 
 It is the 25th anniversary of President Clinton's Operation Gatekeeper, an immigration enforcement-only policy sold as "prevention through deterrence." Under this model, the administration hired thousands of agents, built the first walls, and established dozens of interior checkpoints up to 100 miles of all land and maritime borders. 
@@ -997,13 +994,12 @@ Budd is a former senior patrol agent and intelligence agent with the U.S. Border
 Load-Date:�October 4, 2019
 
 
-End of Document
+<<End of Document>>
 
 
 
 
-U.S. ends protections for migrant medical care
-Will face deportation while loved ones get lifesaving treatment
+U.S. ends protections for migrant medical care Will face deportation while loved ones get lifesaving treatment
 The San Diego Union Tribune
 August 27, 2019 Tuesday
 Final Edition
@@ -1016,7 +1012,7 @@ Byline:�PHILIP MARCELO
 
 Marcelo writes for The Associated Press.
 Highlight:�Mariela Sanchez, of Honduras, comforts her son, Jonathan, 16, who receives treatment for cystic fibrosis in Boston.ELISE AMENDOLA AP
-Body
+<<Body>>
 
 
 BOSTON
@@ -1044,13 +1040,12 @@ Marcelo writes for The Associated Press.
 Load-Date:�September 13, 2019
 
 
-End of Document
+<<End of Document>>
 
 
 
 
-Migrants face violence as they wait in Mexico
-Asylum seekers report assaults, police shakedowns
+Migrants face violence as they wait in Mexico Asylum seekers report assaults, police shakedowns
 The San Diego Union Tribune
 June 28, 2019 Friday
 Final Edition
@@ -1061,7 +1056,7 @@ Section:�NEWS; A; Pg. 11
 Length:�491 words
 Byline:�CEDAR ATTANASIO
 Highlight:�A migrant waiting to request asylum in the U.S., sleeps on the pavement at the entrance to the Puerta Mexico international bridge, in Matamoros, Mexico.REBECCA BLACKWELL AP
-Body
+<<Body>>
 
 
 CIUDAD JUAREZ, Mexico
@@ -1081,13 +1076,12 @@ Attanasio writes for The Associated Press.
 Load-Date:�June 28, 2019
 
 
-End of Document
+<<End of Document>>
 
 
 
 
-Trial ordered in fatal Border Patrol pursuit crash
-East County incident killed three, injured seven in November
+Trial ordered in fatal Border Patrol pursuit crash East County incident killed three, injured seven in November
 The San Diego Union Tribune
 June 5, 2019 Wednesday
 Final Edition
@@ -1097,7 +1091,7 @@ Copyright 2019 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; B; Pg. 3
 Length:�476 words
 Byline:�Pauline Repard
-Body
+<<Body>>
 
 
 It was dark and rainy in East County as the white pickup tore down Interstate 8 at 100 mph until it ran over a spike strip and overturned. Three of the 10 passengers being smuggled from Mexico died in the crash; the others were injured.
@@ -1117,7 +1111,7 @@ pauline.repard@sduniontribune.com
 Load-Date:�June 5, 2019
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -1132,7 +1126,7 @@ Section:�Local; Pg. B-4
 Length:�545 words
 Byline:�J. HARRY JONES, U-T
 Dateline:�San Diego 
-Body
+<<Body>>
 
 
 San Diego
@@ -1164,13 +1158,12 @@ Graphic
 Load-Date:�October 3, 2012
 
 
-End of Document
+<<End of Document>>
 
 
 
 
-Lawsuit challenges speedy reviews of asylum claims
-Alleges effort denies migrants' rights to consult attorneys
+Lawsuit challenges speedy reviews of asylum claims Alleges effort denies migrants' rights to consult attorneys
 The San Diego Union Tribune
 December 7, 2019 Saturday
 Final Edition
@@ -1181,7 +1174,7 @@ Section:�NEWS; A; Pg. 8
 Length:�554 words
 Byline:�ELLIOT SPAGAT
 Highlight:�A group of asylum seekers crosses the border into El Paso, Texas, in July. A lawsuit is challenging an effort to speed up initial reviews of asylum claims.Mark Lambie AP file
-Body
+<<Body>>
 
 
 A new effort to speed up initial reviews of asylum claims to within three days denies asylum seekers' rights to consult attorneys, according to the latest legal challenge to the Trump administration's immigration enforcement policies and practices.
@@ -1200,7 +1193,7 @@ Spagat writes for The Associated Press.
 Load-Date:�December 7, 2019
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -1214,7 +1207,7 @@ Copyright 2013 The San Diego Union-Tribune
 Section:�Main News; Pg. A-6
 Length:�482 words
 Byline:�GREG MORAN, U-T
-Body
+<<Body>>
 
 
 The Customs and Border Protection agency this week announced several steps it will take in response to criticism of the use of force by its agents and officers patrolling the nation�s border and ports of entry.
@@ -1238,7 +1231,7 @@ greg.moran@utsandiego.com (619) 293-1236 Twitter @gregmoran
 Load-Date:�September 28, 2013
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -1253,7 +1246,7 @@ Copyright 2017 The San Diego Union-Tribune All Rights Reserved
 Section:�NEWS; A; Pg. 9
 Length:�738 words
 Highlight:�Border Patrol officers question a group of immigrants in Edinburg, Texas, after they were found locked in a tractor-trailer.DELCIA LOPEZ AP
-Body
+<<Body>>
 
 
 EDINBURG, Texas
@@ -1277,7 +1270,7 @@ Tractor-trailers emerged as a popular smuggling method in the early 1990s amid a
 Load-Date:�August 15, 2017
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -1293,7 +1286,7 @@ Section:�Local; Pg. NI-1
 Length:�869 words
 Byline:�GREG MORAN, U-T
 Dateline:�San Diego 
-Body
+<<Body>>
 
 
 San Diego
@@ -1327,7 +1320,7 @@ Graphic
 Load-Date:�April 1, 2014
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -1341,7 +1334,7 @@ Copyright 2011 The San Diego Union-Tribune
 Section:�Main News; Pg. A-1
 Length:�773 words
 Byline:�GREG MORAN, U-T
-Body
+<<Body>>
 
 
 San Diego police expect to finish their investigation this week into the June 21 fatal shooting by a U.S. Border Patrol agent of a Mexican man who was hurling rocks and nail-studded wood during a confrontation along the international border.
@@ -1377,7 +1370,7 @@ Graphic
 Load-Date:�May 9, 2012
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -1392,7 +1385,7 @@ Copyright 2019 The San Diego Union-Tribune All Rights Reserved
 Section:�LOCAL; B; Pg. 5
 Length:�755 words
 Byline:�Ruben Navarrette
-Body
+<<Body>>
 
 
 The idea of America is wasted on most Americans. We don't know how good we have it. People are literally dying to get here.
@@ -1422,7 +1415,7 @@ Navarrette, a Carlsbad resident, writes a syndicated column for the Washington P
 Load-Date:�July 3, 2019
 
 
-End of Document
+<<End of Document>>
 
 
 
@@ -1436,7 +1429,7 @@ Copyright 2010 The San Diego Union-Tribune
 Section:�Main News; Pg. A-1
 Length:�760 words
 Byline:�By Kristina Davis, STAFF WRITER
-Body
+<<Body>>
 
 
 The furtive journey by sea was nearly over for about two dozen illegal immigrants crammed into a small fishing boat in the pre-dawn darkness.
@@ -1468,13 +1461,12 @@ Kristina Davis: (619) 542-4591; kristina.davis@uniontrib.com
 Load-Date:�January 19, 2010
 
 
-End of Document
+<<End of Document>>
 
 
 
 
-Migrant killed in Tijuana was dismembered
-Prosecutors say body of man was found in suitcases
+Migrant killed in Tijuana was dismembered Prosecutors say body of man was found in suitcases
 The San Diego Union Tribune
 December 14, 2019 Saturday
 Final Edition
@@ -1485,7 +1477,7 @@ Section:�NEWS; A; Pg. 10
 Length:�889 words
 Byline:�Wendy Fry
 Highlight:�Investigators said the man from El Salvador who was found slain on Nov. 20 worked in a pizzeria in Tijuana's Zona Norte. Employees declined to comment.Wendy Fry U-T
-Body
+<<Body>>
 
 
 TIJUANA
@@ -1520,56 +1512,7 @@ wendy.fry@sduniontribune.com
 Load-Date:�December 14, 2019
 
 
-End of Document
-
-
-
-
-
-
-
-
-
-
-
-
-Page 52 of 53
-
-
-
-
-
-
-
-
-
-
-
-
-
-Page 258 of 259
-CHASEs end in injuries, two deaths Two Border Patrol-related crashes happen within an hour of each other in E. County
-
-
-
-
-
-
-
-
-
-
-
-
-
-Page 300 of 301
-Visit a symbol of fear, division
-
-
-
-
-
-
+<<End of Document>>
 
 
 

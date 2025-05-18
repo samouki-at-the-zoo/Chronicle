@@ -54,30 +54,33 @@ def parse_documents_2(input_file, output_file):
     with open(input_file, "r", encoding="utf-8") as f:
         content = f.read()
 
-    documents = content.split("<<Start of Document>>")
+    documents = content.split("<<End of Document>>")
     documents = [doc for doc in documents if doc.strip()]
 
     results = []
 
     for idx, doc in enumerate(documents):
         try:
-            header_part = doc.split("<<Body>>")[0].strip()
-            body_part = doc.split("<<Body>>")[1].strip()
+            [header_part, body_part] = list(
+                map(lambda x: x.strip(), doc.split("<<Body>>"))
+            )
 
             header_lines = header_part.split("\n")
 
-            date_string = header_lines[2].strip()
-            date_object = datetime.strptime(date_string, "%B %d, %Y %A")
-
             headline = header_lines[0].strip()
-            newspaper = header_lines[1].strip()
 
-            print()
-            print(date_object.year)
+            date_string = header_lines[2].strip()
+            try:
+                date_object = datetime.strptime(date_string, "%B %d, %Y %A")
+                date = date_object.strftime("%Y-%m-%d")
+            except ValueError:
+                print(header_part)
+                print("\n\n\n\n")
+                date = "N/A"
 
             results.append(
                 {
-                    "Datetime": date_object.year,
+                    "Datetime": date,
                     "Headline": headline,
                     "Content": body_part,
                 }
@@ -94,6 +97,4 @@ def parse_documents_2(input_file, output_file):
 
 
 if __name__ == "__main__":
-    parse_documents_2(
-        "./out/santafe/SantaFeNewMexican_selected.txt", "./out/santafe/santafe.json"
-    )
+    parse_documents_2("./out/sandiego/Sandiego1.txt", "./out/sandiego/san_diego_1.json")
