@@ -1,5 +1,5 @@
-from match import MatchConfig, process_classifications
 from article_classification import ClassificationConfig, process_articles_in_batches
+from match import MatchConfig, process_classifications
 
 texas__classification_config = ClassificationConfig(
     data_file="./out/texas/article_content.json",
@@ -44,5 +44,12 @@ sandiego__match_config = MatchConfig(
 )
 
 if __name__ == "__main__":
-    # process_classifications(sandiego__match_config)
+    process_articles_in_batches(texas__classification_config)
+    process_articles_in_batches(arizona__classification_config)
+    process_articles_in_batches(sandiego__classification_config)
+
+    process_classifications(texas__classification_config)
+    process_classifications(arizona__classification_config)
+    process_classifications(sandiego__match_config)
+
     print("ok")

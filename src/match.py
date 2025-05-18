@@ -7,6 +7,8 @@ import unicodedata
 
 import pandas as pd
 
+NUMBER_OF_LABELS = 10
+
 
 class MatchConfig:
     def __init__(self, data_file, output_dir, newspaper):
@@ -28,9 +30,9 @@ def slugify(text):
     return text
 
 
-to_date = lambda x: datetime.strptime(x[:19], "%Y-%m-%dT%H:%M:%S").strftime("%d-%m-%Y")
-
-to_labels = lambda x: {f"Label_{i+1}": 1 if i in x else 0 for i in range(10)}
+to_labels = lambda x: {
+    f"Label_{i+1}": 1 if i in x else 0 for i in range(NUMBER_OF_LABELS)
+}
 
 
 def process_classifications(config):
@@ -38,10 +40,7 @@ def process_classifications(config):
         all_articles = json.load(f)
 
     article_map = {
-        article["ID"]: {
-            "Headline": article["Headline"],
-            "Date": to_date(article["Datetime"]),
-        }
+        article["ID"]: {"Headline": article["Headline"], "Date": article["Datetime"]}
         for article in all_articles
     }
 
@@ -53,6 +52,7 @@ def process_classifications(config):
                     batch_classifications = json.load(tmp)
                     if type(batch_classifications) == type([]):
                         all_classifications.extend(batch_classifications)
+
                 except json.JSONDecodeError:
                     print(f"Error decoding JSON from file: {file}")
                     continue
